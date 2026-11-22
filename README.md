@@ -1,4 +1,4 @@
-# Revisão bibliográfica — TCC II AMPARO
+# Revisão bibliográfica
 
 Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de Curso:
 
