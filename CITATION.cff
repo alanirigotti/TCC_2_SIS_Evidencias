@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se utilizar este material, cite-o conforme os metadados abaixo."
+type: dataset
+title: "Revisão bibliográfica — TCC II AMPARO: evidências e auditoria"
+abstract: >-
+  Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de
+  Curso "Agentes inteligentes para mitigação de phishing em população idosa:
+  arquitetura de inclusão e segurança digital diante de desafios demográficos,
+  econômicos e tecnológicos" (Sistemas de Informação, FURB, 2026), orientado
+  pelo Prof. Dr. Marcos Antônio Mattedi.
+authors:
+  - family-names: "Oliveira"
+    given-names: "Alani Rigotti de"
+    affiliation: "Universidade Regional de Blumenau (FURB)"
+license: CC-BY-4.0
+keywords:
+  - phishing
+  - QR Code
+  - quishing
+  - pessoas idosas
+  - revisão bibliográfica
+  - PRISMA
+date-released: "2026-11-21"
