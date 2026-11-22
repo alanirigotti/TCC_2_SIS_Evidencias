@@ -1,0 +1,1218 @@
+Aikaterini Kanta, Iwen Coisel, Mark Scanlon,
+A comprehensive evaluation on the benefits of context based password cracking for digital forensics,
+Journal of Information Security and Applications,
+Volume 84,
+2024,
+103809,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2024.103809.
+(https://www.sciencedirect.com/science/article/pii/S2214212624001121)
+Abstract: Password-based authentication systems have many weaknesses, yet they remain overwhelmingly used and their announced disappearance is still undated. The system admin overcomes the imperfection by skilfully enforcing a strong password policy and sane password management on the server side. But in the end, the user behind the password is still responsible for the password’s strength. A poor choice can have dramatic consequences for the user or even for the service behind, especially considering critical infrastructure. On the other hand, law enforcement can benefit from a suspect’s weak decisions to recover digital content stored in an encrypted format. Generic password cracking procedures can support law enforcement in this matter — however, these approaches quickly demonstrate their limitations. This article proves that more targeted approaches can be used in combination with traditional strategies to increase the likelihood of success when contextual information is available and can be exploited.
+Keywords: Password; Dictionary; Contextual information; Password cracking; Wordlist
+
+
+Contents,
+Procedia Computer Science,
+Volume 204,
+2022,
+Pages iii-ix,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(22)00863-8.
+(https://www.sciencedirect.com/science/article/pii/S1877050922008638)
+
+Ravi Prakash, V.S. Anoop, S. Asharaf,
+Blockchain technology for cybersecurity: A text mining literature analysis,
+International Journal of Information Management Data Insights,
+Volume 2, Issue 2,
+2022,
+100112,
+ISSN 2667-0968,
+https://doi.org/10.1016/j.jjimei.2022.100112.
+(https://www.sciencedirect.com/science/article/pii/S2667096822000556)
+Abstract: Blockchain, the technology infrastructure behind the famous cryptocurrency bitcoin, can take away the notion of trust from centralized organizations to a decentralized platform that is mathematically verifiable and cryptographically secure. It is gaining more significant momentum exponentially and disrupts the way businesses function beyond the digital currency aspects. This work presents a text mining literature analysis of research articles published in major digital libraries on blockchain technology and cybersecurity. This literature analysis employs automated text mining approaches such as topic modeling and keyphrase extraction for unearthing the themes from a vast body of literature. This analysis highlights the multidisciplinary nature of blockchain technology within the cybersecurity domain. The findings also show the cyber threats and vulnerabilities that evolve with blockchain technology developments. This analysis also showcases the computer security research community’s vulnerabilities and provides future research dimensions that are crucial for designing secure blockchain applications and platforms.
+Keywords: Blockchain technology; Cybersecurity; Vulnerability assessment; Text mining; Topic modeling; Literature analysis
+
+Indra Abeysekera,
+Accounting for secure software development: Status, trends and business focus: A scoping study,
+Array,
+Volume 30,
+2026,
+100754,
+ISSN 2590-0056,
+https://doi.org/10.1016/j.array.2026.100754.
+(https://www.sciencedirect.com/science/article/pii/S2590005626000779)
+Abstract: Secure software development is vital from both the developer and business perspectives. Although researchers have conducted studies examining specific aspects, no study has examined the overall status of, trends in and business focus regarding secure software development—a gap this study aims to fill. This study searched digital databases and identified 138 abstracts and 95 full articles. It conducted a scoping study and utilised NVivo software to generate themes, first from abstracts and then from source documents. It then analysed the top 25 themes to identify the current status of and trends in secure software development. The study then investigated the status of and trends in the business focus using the keyword ‘business’ alone. Results show a preponderance of themes that matched across the abstract and document analyses, with the most commonly discussed themes activities or processes related to secure software development. Although not present in the abstracts, source document analysis identified cybersecurity as one of the top 25 themes. There was minimal discussion on business focus, although it showed an upward trend over the project period. Journal articles and conference papers shared similar themes of significance; the book chapter themes differed, with cybersecurity the most frequently discussed theme.
+Keywords: Security; Software; Development; Software development
+
+Bin Luo, Liangguo Chen, Shuhua Ruan, Yonggang Luo,
+Detecting APT-Exploited Processes through Semantic Fusion and Interaction Prediction,
+Computers, Materials and Continua,
+Volume 78, Issue 2,
+2024,
+Pages 1731-1754,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.045739.
+(https://www.sciencedirect.com/science/article/pii/S1546221824000900)
+Abstract: Considering the stealthiness and persistence of Advanced Persistent Threats (APTs), system audit logs are leveraged in recent studies to construct system entity interaction provenance graphs to unveil threats in a host. Rule-based provenance graph APT detection approaches require elaborate rules and cannot detect unknown attacks, and existing learning-based approaches are limited by the lack of available APT attack samples or generally only perform graph-level anomaly detection, which requires lots of manual efforts to locate attack entities. This paper proposes an APT-exploited process detection approach called ThreatSniffer, which constructs the benign provenance graph from attack-free audit logs, fits normal system entity interactions and then detects APT-exploited processes by predicting the rationality of entity interactions. Firstly, ThreatSniffer understands system entities in terms of their file paths, interaction sequences, and the number distribution of interaction types and uses the multi-head self-attention mechanism to fuse these semantics. Then, based on the insight that APT-exploited processes interact with system entities they should not invoke, ThreatSniffer performs negative sampling on the benign provenance graph to generate non-existent edges, thus characterizing irrational entity interactions without requiring APT attack samples. At last, it employs a heterogeneous graph neural network as the interaction prediction model to aggregate the contextual information of entity interactions, and locate processes exploited by attackers, thereby achieving fine-grained APT detection. Evaluation results demonstrate that anomaly-based detection enables ThreatSniffer to identify all attack activities. Compared to the node-level APT detection method APT-KGL, ThreatSniffer achieves a 6.1% precision improvement because of its comprehensive understanding of entity semantics.
+Keywords: Advanced persistent threat; provenance graph; multi-head self-attention; graph neural network
+
+Wanmo Koo, Archana Kumar,
+Moderating Role of Perceived Staff-Replacement Likelihood on Self-Ordering Kiosk Adoption:,
+International Journal of Technology and Human Interaction,
+Volume 22, Issue 1,
+2026,
+,
+ISSN 1548-3908,
+https://doi.org/10.4018/IJTHI.402704.
+(https://www.sciencedirect.com/science/article/pii/S1548390826000018)
+Abstract: ABSTRACT
+The restaurant industry widely employs self-ordering kiosks (SOKs). However, the increased use of automation in restaurants is causing job displacement, raising concerns about the lack of sufficient human support in restaurants. The study examined variables influencing customer willingness to use SOKs while considering how staff replacement perceptions alter these effects. Partial least squares structural equation modeling reveals that performance expectancy, effort expectancy, social influence, and perceived security significantly influence behavioral intention to use SOKs, and behavioral intention strongly predicts actual kiosk usage behavior. Among the moderating effects, only perceived staff replacement likelihood significantly influences the relationship between perceived security and behavioral intention. Specifically, customers who believe SOKs are likely to replace human staff rely more heavily on the kiosk’s perceived security when deciding whether to use them. Based on the findings, the study suggests effective strategies for employing SOKs to enhance customer usage.
+Keywords: Self-Ordering Kiosks; The Unified Theory of Acceptance and Use of Technology (UTAUT); Perceived Security; Automation; Employment
+
+
+Editorial Board,
+ICT Express,
+Volume 10, Issue 1,
+2024,
+Pages i-ii,
+ISSN 2405-9595,
+https://doi.org/10.1016/S2405-9595(24)00013-4.
+(https://www.sciencedirect.com/science/article/pii/S2405959524000134)
+
+Vinay Gugueoth, Sunitha Safavat, Sachin Shetty, Danda Rawat,
+A review of IoT security and privacy using decentralized blockchain techniques,
+Computer Science Review,
+Volume 50,
+2023,
+100585,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2023.100585.
+(https://www.sciencedirect.com/science/article/pii/S1574013723000527)
+Abstract: IoT security is one of the prominent issues that has gained significant attention among the researchers in recent times. The recent advancements in IoT introduces various critical security issues and increases the risk of privacy leakage of IoT data. Implementation of Blockchain can be a potential solution for the security issues in IoT. This review deeply investigates the security threats and issues in IoT which deteriorates the effectiveness of IoT systems. This paper presents a perceptible description of the security threats, Blockchain based solutions, security characteristics and challenges introduced during the integration of Blockchain with IoT. An analysis of different consensus protocols, existing security techniques and evaluation parameters are discussed in brief. In addition, the paper also outlines the open issues and highlights possible research opportunities which can be beneficial for future research.
+Keywords: Internet of things; Blockchain; Security; Privacy; Consensus protocols
+
+Emad Ul Haq Qazi, Tanveer Zia, Areej Muqbil Alotibi, Salem Yahya Altaleedi,
+Examining the Behavior of Web Browsers Using Popular Forensic Tools,
+International Journal of Digital Crime and Forensics,
+Volume 16, Issue 1,
+2024,
+,
+ISSN 1941-6210,
+https://doi.org/10.4018/IJDCF.349218.
+(https://www.sciencedirect.com/science/article/pii/S1941621024000033)
+Abstract: ABSTRACT
+Mobile phones and computers are widely used devices these days, with almost everyone carrying a smartphone and multiple personal computing devices at their homes. Unfortunately, the perpetrator exploits these devices for their unlawful activities. They employ various tactics such as sending phishing emails, and malicious links to harvest confidential information and exploit users. The perpetrators often leave traces on search engines, where they search for illegal materials and weapons, or send threatening emails to victims. This paper primarily focuses on locating and retrieving browsers’ artifacts while considering the challenges posed by private browsing modes, which perpetrator may use to cover their tracks. The study also compares well-known search engines like Edge, Safari, and Firefox, analyzing the strengths and weaknesses of their directories. Moreover, it explores evidence extraction from smartphones, comparing the success rates between rooted or jailbroken phones and evidence obtained from browsers versus applications.
+Keywords: Browser Artifacts; Browser Normal Mode Analysis; Digital Investigations; Edge Analysis; Firefox Analysis; Safari Analysis; Web Browsers Forensics
+
+Blanca Cano-Camarero, Ángela Fernández, José R. Dorronsoro,
+Comparative analysis of kernel approximation methods and their ensemble architectures,
+Neurocomputing,
+Volume 678,
+2026,
+133202,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2026.133202.
+(https://www.sciencedirect.com/science/article/pii/S0925231226005990)
+Abstract: Kernel methods offer strong performance in supervised learning, but their scalability remains a key challenge. As a result, kernel approximation methods have emerged as promising alternatives, but their comparison and ensemble performance is still a field of study. Some open questions include how individual methods compare against each other, and whether ensembles could benefit from certain combinations of approximations. In this paper, we evaluate four methods: Nyström, Random Fourier Features, Kernel Thinning and Neural Orthogonal Random Features (NORF). NORF is presented as a new contribution. We evaluate each method in terms of balanced accuracy, training time, and prediction diversity based on the prediction correlations. In addition, we investigate their performance in voting ensemble architectures. As a result, we observe that the best model is Nyström, not only individually but also because of its potential improvement in ensemble settings. These ensembles do not differ significantly from Kernel Support Vector Machine in performance, but they reduce training time. Moreover, NORF stands out as an alternative that does not rely on a predefined kernel and increases prediction diversity.
+Keywords: Kernel approximation; Nyström; Random features; Kernel thinning; Ensemble
+
+Mohit Kumar, Hritu Raj, Nisha Chaurasia, Sukhpal Singh Gill,
+Blockchain inspired secure and reliable data exchange architecture for cyber-physical healthcare system 4.0,
+Internet of Things and Cyber-Physical Systems,
+Volume 3,
+2023,
+Pages 309-322,
+ISSN 2667-3452,
+https://doi.org/10.1016/j.iotcps.2023.05.006.
+(https://www.sciencedirect.com/science/article/pii/S2667345223000330)
+Abstract: A cyber-physical system is considered to be a collection of strongly coupled communication systems and devices that poses numerous security trials in various industrial applications including healthcare. The security and privacy of patient data is still a big concern because healthcare data is sensitive and valuable, and it is most targeted over the internet. Moreover, from the industrial perspective, the cyber-physical system plays a crucial role in the exchange of data remotely using sensor nodes in distributed environments. In the healthcare industry, Blockchain technology offers a promising solution to resolve most securities-related issues due to its decentralized, immutability, and transparency properties. In this paper, a blockchain-inspired secure and reliable data exchange architecture is proposed in the cyber-physical healthcare industry 4.0. The proposed system uses the BigchainDB, Tendermint, Inter-Planetary-File-System (IPFS), MongoDB, and AES encryption algorithms to improve Healthcare 4.0. Furthermore, blockchain-enabled secure healthcare architecture for accessing and managing the records between Doctors and Patients is introduced. The development of a blockchain-based Electronic Healthcare Record (EHR) exchange system is purely patient-centric, which means the entire control of data is in the owner's hand which is backed by blockchain for security and privacy. Our experimental results reveal that the proposed architecture is robust to handle more security attacks and can recover the data if 2/3 of nodes are failed. The proposed model is patient-centric, and control of data is in the patient's hand to enhance security and privacy, even system administrators can't access data without user permission.
+Keywords: Cyber-physical system; Blockchain security; Healthcare 4.0; Electronic health records; BigchainDB; Data privacy
+
+
+Contents,
+Procedia Computer Science,
+Volume 212,
+2022,
+Pages iii-v,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(22)01803-8.
+(https://www.sciencedirect.com/science/article/pii/S1877050922018038)
+
+Karel Kuchar, Radek Fujdiak,
+Analyzing anomalies in industrial networks: A data-driven approach to enhance security in manufacturing processes,
+Computers & Security,
+Volume 153,
+2025,
+104395,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104395.
+(https://www.sciencedirect.com/science/article/pii/S0167404825000847)
+Abstract: Industrial networks are adapted to their specific requirements, especially in terms of industrial processes. To ensure sufficient security in these networks, it is necessary to set and use security policies that complement government regulations, recommendations, and relevant security standards. This paper aims to provide an in-depth analysis of the anomalies occurring within the networks and propose a structure for collecting valuable data from the experimental site based on dividing anomalies into three main categories: security, operational, and service anomalies (and regular traffic recognition). We present a proof-of-concept solution/design aggregating data in industrial networks for advanced anomaly classification. Multiple data sources such as industrial communication, sensor data (additional sensors controlling device behavior), and HW status data are used as data sources. A total of three scenarios (using a physical testbed) were implemented, where we achieved an accuracy of 0.8541/0.9972 in advanced anomaly classification.
+Keywords: Neural networks (NN); Anomaly; Anomaly classification; Sensory data; Cybersecurity; Industrial Control System (ICS); Operational Technology (OT)
+
+Xiaoning Wang, Yi Tang, Anna Grazia Quaranta,
+Machine Learning-Driven Lending Decisions in Bank Consumer Finance,
+International Journal of Information Systems and Supply Chain Management,
+Volume 17, Issue 1,
+2024,
+,
+ISSN 1935-5726,
+https://doi.org/10.4018/IJISSCM.348337.
+(https://www.sciencedirect.com/science/article/pii/S1935572624000251)
+Abstract: ABSTRACT
+This paper investigates the bank lending decision process for internet consumer finance using machine learning. It focuses on microloans and compares Logistic Regression and GBDT models for credit risk assessment. Variables are filtered and recoded via Information Value and WoE methods to enhance discrimination between defaulting and performing users. Experimental results utilizing these models predict credit risk and optimize using AUC values. Additionally, it develops a fixed-effect regression model to explore how bank-specific factors affect systemic risk, revealing that larger banks reduce risk, while higher returns, non-performing loans, and equity volatility elevate it, with inconclusive effects from leverage ratio.
+Keywords: Machine Learning Algorithms; Bank Financing; Lending Decision Mechanism
+
+Khawla Bouafia, Mahammad Gulalov,
+Blockchain Solutions for Authorization and Authentication,
+Procedia Computer Science,
+Volume 237,
+2024,
+Pages 115-122,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.05.086.
+(https://www.sciencedirect.com/science/article/pii/S1877050924011025)
+Abstract: Recently, most people have been looking for smart services that allow them to do their daily services directly without having to visit local businesses and providers [1]. As observed in recent times, citizens can now apply to open their own commercial file or obtain a passport without having to visit the country's economic institution or the Immigration and Passports headquarters. Additionally, applying or opening accounts in virtual banks also added a lot of services and facilities for users and transactions between countries that can be rapidly provisioned with minimal effort [2]. All these transactions require the user's authentication and identity verification to avoid any personal fraud and save the user's rights Blockchain technology stands out as one of the most secure technologies available enabling secure transactions without the need for a central authority. Starting in 2009 1, with Bitcoin leveraging blockchain technology, there has been an increasing number of blockchain technology-based solutions. The significance of this work compared to its predecessors is that it uses an existing product and technology to prove the solutions offered by Blockchain and find a solution for authorization and authentication.
+Keywords: Blockchain Solutions; Authorization; Security risks; Authentication; Smart contract
+
+Ángel Díaz-Pacheco, Rafael Guerrero-Rodríguez, Miguel Á. Álvarez-Carmona, Ansel Y. Rodríguez-González, Ramón Aranda,
+A comprehensive deep learning approach for topic discovering and sentiment analysis of textual information in tourism,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 35, Issue 9,
+2023,
+101746,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2023.101746.
+(https://www.sciencedirect.com/science/article/pii/S1319157823003002)
+Abstract: Automatic discovery of underlying themes in a document collection is a valuable task across many disciplines. Advanced techniques can be challenging for non-experts in data science to understand. To address these challenges, this work proposes a comprehensive deep-learning-based method for gathering, preprocessing, analyzing, and classifying text data to discover topics in extensive collections of documents. This method produces results understandable to humans, which is especially valuable in fields outside of data science. We tested the proposed method on a corpus of all news articles (in English) from the USA and Canada about Cancun, a popular tourist destination in Mexico, published between July 2021 and July 2022. Despite negative media coverage, we discovered a positive attitude toward Cancun’s amenities. This information can help destination management organizations monitor the destination’s digital reputation and design effective communication campaigns for potential visitors who consult these sources of information.
+Keywords: Destination image; Online news articles; Deep learning; Topic modeling; Mexico
+
+Marthe R. Rogndokken, Petrus M.J. Delport, Johan van Niekerk,
+Facilitating Informed Cyberattack Attributions: The PACT Model,
+Procedia Computer Science,
+Volume 263,
+2025,
+Pages 399-409,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.07.049.
+(https://www.sciencedirect.com/science/article/pii/S187705092502099X)
+Abstract: Accurate cyberattack attribution is crucial in cybersecurity to prevent severe repercussions and improve mitigation strategies. Misattribution can lead to serious consequences, potentially escalating to kinetic warfare. However, attribution remains a significant challenge due to the lack of standardized procedures, limited use of criminal profiling, and the absence of a unified public database for threat actor data. This study developed two artefacts to address these issues: the PACT (Profiling Attributing Cyber Threats) model and a profiling database. PACT integrates principles from existing attribution models, criminal profiling techniques, and the ATT&CK framework. The profiling database features profiles of three known threat actors: Sandworm, Lapsus$, and NoN-ame057(16). These artefacts were created through an extensive investigation into attribution, the ATT&CK framework, criminal profiling, and threat actor literature. The effectiveness of PACT was assessed using a case study on the CrashOverride attack to verify its ability to identify perpetrators by matching findings against profiles in the database. Although the profiling database was not independently tested, it was evaluated through reflective discussion. Results showed that PACT correctly attributed the attack to Sandworm, however further refinement is needed for broader application. Despite its current limitations, PACT represents a significant contribution to cybersecurity. The literature review highlights PACT as the first practical attribution model of its kind, addressing key gaps in existing research. While not yet fully implementable, PACT lays the groundwork for a standardized attribution model, providing valuable insights into the attribution problem in cybersecurity.
+Keywords: Cybersecurity; Cyberattack Attribution; Criminal Profiling; PACT Model; MITRE ATT&CK Framework; Threat Actor Profiling
+
+Jaafer Al-Saraireh, Ala' Masarweh,
+A novel approach for detecting advanced persistent threats,
+Egyptian Informatics Journal,
+Volume 23, Issue 4,
+2022,
+Pages 45-55,
+ISSN 1110-8665,
+https://doi.org/10.1016/j.eij.2022.06.005.
+(https://www.sciencedirect.com/science/article/pii/S1110866522000470)
+Abstract: Cyber security has been drawing massive attention in recent years due to human reliance on new technology, and systems. Therefore, securing these systems against cyber-attacks has become an essential task nowadays. The advanced persistent threat is one of the most sophisticated cyber-attacks in which malicious actors gain unauthorized access to a network and remain undiscovered for a lengthy period of time. The number of recorded advanced persistent threat attacks and threats to organizations intensifies. One method used in detecting advanced persistent threat attacks is machine learning. However, this method has not been covered in many previous kinds of research due to the lack of datasets covering an entire advanced persistent threat attack lifecycle. Thus, this paper aims to build a new dataset that covers the complete life cycle of an advanced persistent threat attack to detect them in different stages such as normal, reconnaissance, initial compromise, lateral movement, and data exfiltration activities. The newly collected dataset is based on advanced persistent threat attacks using tactics, techniques, procedures, and indicators of compromise. Then, it is applied to a proposed machine learning model employing eXtreme gradient boosting and analysis of variance feature selection method. The model was compared to other traditional classifiers: random forest, decision tree, and K-nearest neighbor. Based on the accuracy score of the proposed model 99.89% using only 12 features, it proved to be more powerful and efficient than the other classifiers in detecting advanced persistent threat attacks. The dataset used in this research is newly built based on advanced persistent threat attack behaviors, which will aid organizations in detecting advanced persistent threat attack activity efficiently. The experimental evaluation proved that the proposed method effectively detects advanced persistent threat attacks at different stages.
+Keywords: Advanced persistent threat; Machine learning; eXtreme gradient boosting; Analysis of variance
+
+Weiwei Yi, Zihao Li,
+Mapping the scholarship of the regulation of dark patterns: A systematic review of concepts, regulatory paradigms, and solutions from law and HCI perspectives,
+Computer Law & Security Review,
+Volume 59,
+2025,
+106225,
+ISSN 2212-473X,
+https://doi.org/10.1016/j.clsr.2025.106225.
+(https://www.sciencedirect.com/science/article/pii/S2212473X25000975)
+Abstract: In recent years, dark patterns, which are interface designs that manipulate user decisions, have raised growing regulatory concern. Yet scholarship on their governance remains fragmented, particularly in how the concept is defined, the harms are understood, and legal responses are framed. This paper offers a systematic review of 65 studies from Law and Human–Computer Interaction, following PRISMA guidelines. It identifies five root problems and layered harms, critiques sectoral regulations for their theoretical and enforcement limits, and synthesises proposed solutions, from doctrinal refinements and accountability measures to technical design interventions. Building on these findings, the paper argues that regulatory progress is hindered by the elusive nature of dark patterns, the difficulty of pinpointing actionable harms, and the expanding scope of the concept. It concludes by advocating a paradigmatic shift towards a proactive framework centred on ‘diligent design’, and outlines directions for collaborative, transdisciplinary research.
+Keywords: Dark patterns; Manipulative design; HCI; Data protection; Consumer protection; Competition law
+
+Almaha Almuqren, Hanan Alsuwaelim, M M Hafizur Rahman, Adamu A. Ibrahim,
+A Systematic Literature Review on Digital Forensic Investigation on Android Devices,
+Procedia Computer Science,
+Volume 235,
+2024,
+Pages 1332-1352,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.04.126.
+(https://www.sciencedirect.com/science/article/pii/S1877050924008020)
+Abstract: Mobile forensics, particularly in the Android ecosystem, is a rapidly evolving field that demands continuous advancements to address the growing complexity and diversity of mobile devices. This article emphasizes the importance of developing techniques for digitally analyzing Android smartphones, which dominate the smartphone market. The primary objective of this research is to contribute to the development of effective forensic investigation strategies tailored specifically for Android mobile devices, providing insights into the tools and methods used for this purpose. The objective of this study is to improve the precision and effectiveness of forensic examinations pertaining to Android mobile phones. It discusses the fundamental functionality of mobile devices as a source of digital evidence and provides an overview of tools and methodologies for collecting and analyzing such evidence. The importance of comprehending the hardware and software architecture of Android handsets in order to choose the right forensic tools is also highlighted in the article. Furthermore, it proposes future enhancements for Andriller, a popular digital forensic tool, to improve its effectiveness in Android forensic investigations. These enhancements include advancements in data extraction techniques, compatibility with new Android versions, support for additional data types, integration with advanced analysis methods, and addressing identified limitations. Additionally, the paper stresses the need for robust methodologies for conducting cloud forensics on Android devices, particularly in the context of data stored in cloud storage services. The proposed work aims to enhance the capabilities of Andriller and improve the efficiency of digital forensic investigations on Android devices.
+Keywords: Forensic; Mobile devices; Mobile Forensic; Mobile Device Forensics; Andriller
+
+
+Contents,
+Procedia Computer Science,
+Volume 233,
+2024,
+Pages iii-viii,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(24)00664-1.
+(https://www.sciencedirect.com/science/article/pii/S1877050924006641)
+
+Tarunim Sharma, Aman Jatain, Shalini Bhaskar, Kavita Pabreja,
+Ensemble Machine Learning Paradigms in Software Defect Prediction,
+Procedia Computer Science,
+Volume 218,
+2023,
+Pages 199-209,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2023.01.002.
+(https://www.sciencedirect.com/science/article/pii/S1877050923000029)
+Abstract: Predicting faults in software aims to detect defects before the testing phase, allowing for better resource allocation and high-quality software development, which is a requisite for any organization. Machine learning techniques aid in the resolution of such issues and a variety of predictive models are being developed to categorize the software into defective modules and the one which is non-defective ones. Though applying these advanced machine learning techniques results in better utilization of time and other resources, there is still poor prediction as reported in many studies. This is because of several challenges that block defective software data, including redundancy, correlation, feature irrelevance, missing samples, and an imbalanced distribution between the faulty and non-faulty classes. Ensemble Machine learning has been adopted by practitioners and researchers globally to deal with such problems, and it is proven to demonstrate some improvement in defect prediction performance. In this review paper, all ensemble-based machine learning techniques developed for software defect prediction from 2018 to 2021 have been critically analyzed. The nucleus of this paper is to get a deep insight into why the various hybrid models still suffer from poor performance on the available datasets. A detailed review with a focus on multiple perspectives viz. faulty and non-defective datasets, performance evaluation criteria, and machine learning techniques have revealed certain gaps that can be addressed by developing more robust hyperparameter optimization algorithms, feature engineering, developing stacking and averaging models.
+Keywords: Software Bug Prediction; Ensemble Learning; Classification; Software Metrics; Machine Learning Models; Software Quality Assurance; Class Imbalance
+
+Muriel F. Franco, Fabian Künzler, Jan von der Assen, Chao Feng, Burkhard Stiller,
+RCVaR: An economic approach to estimate cyberattacks costs using data from industry reports,
+Computers & Security,
+Volume 139,
+2024,
+103737,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.103737.
+(https://www.sciencedirect.com/science/article/pii/S0167404824000385)
+Abstract: Digitization increases business opportunities and the risk of companies being victims of devastating cyberattacks. Therefore, managing risk exposure and cybersecurity strategies is essential for digitized companies that aim to survive in competitive markets. However, understanding company-specific risks and quantifying their associated costs is not trivial. Current approaches fail to approximate the individualized financial impact of cyber incidents with a monetary estimation. Additionally, due to limited resources and technical expertise, SMEs, but also large companies, struggle to quantify their cyberattack exposure. Therefore, novel approaches must be built to contribute to a better understanding of the financial loss associated with cyberattacks. This article introduces the Real Cyber Value at Risk (RCVaR), an economical approach for estimating cybersecurity costs using real-world information from public cybersecurity reports. RCVaR identifies the most significant cyber risk factors from various sources and combines their quantitative results to estimate specific cyberattack costs for companies. Furthermore, RCVaR extends current methods to achieve cost and risk estimations based on historical real-world data instead of only probability-based simulations. The evaluation of the approach on unseen data shows the high accuracy and efficiency of the RCVaR in predicting and managing cyber risks. Thus, we argue that the RCVaR is a valuable addition to cybersecurity planning and risk management processes.
+Keywords: Cybersecurity planning; Cybersecurity economics; Cost estimation; Risk management
+
+Agostino G. Bruzzone, Marina Massei, Kirill Sinelshichikov, Alberto De Paoli, Antonio Giovannetti, Francesco Longo, Gianfranco Fancello, Tommaso Vairo, Claudia Giliberti, Raffaele Mariconte,
+Promoting Safety, Security, Awareness and Productivity in Port Plants,
+Procedia Computer Science,
+Volume 232,
+2024,
+Pages 358-367,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.01.035.
+(https://www.sciencedirect.com/science/article/pii/S1877050924000358)
+Abstract: This paper focuses on the combined use of eXtended Reality and Simulation to improve awareness and confidence in Container Terminal Operations by tailoring a Simulation Systems. Experimentation is proposed as example of the benefits achievable by training virtually operators in this context. The complexity of Port Operations creates a quite dangerous environment where the highly competitive business sector push to increase speed of operations and flows. In additions Port Terminals involve many actors that have to work and interoperate within a multi domain environment, outdoor all around the clock along the year in an almost all- weather context. Ports are growing getting encapsulated within major city that over time turn to be megacities creating additional challenges especially in terms of Safety and Security that require to operate with high performance in a safe framework. The automation obviously is crucial to further increase operations, therefore up to know the human component is still quite critical for many ancillary activities as well as often on main and secondary ones due to the flexibility and reliability required. This aspect could suggest a big potential for Industry 4.0 and its future evolution in this field as well as a continuous struggling with the very conservative mentality of Shipping and Maritime Operations relying in Systems able to operate in the previous mentioned conditions. Indeed, Training and Education are crucial to face these challenges and make it possible to introduce new technologies, policies and approaches in the very strategic field of Port Activities. The authors propose an experimentation carried out to demonstrate the potential to move training and education on virtual interactive solutions based on MS2G paradigm (Modeling, interoperable Simulation and Serious Games) by tailoring a Simulation System on specific criticalities
+Keywords: Modeling & Simulation; IoT; Serious Games; Safety & Security; Port operations
+
+Morteza Safaei Pour, Christelle Nader, Kurt Friday, Elias Bou-Harb,
+A Comprehensive Survey of Recent Internet Measurement Techniques for Cyber Security,
+Computers & Security,
+Volume 128,
+2023,
+103123,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103123.
+(https://www.sciencedirect.com/science/article/pii/S0167404823000330)
+Abstract: As the Internet has transformed into a critical infrastructure, society has become more vulnerable to its security flaws. Despite substantial efforts to address many of these vulnerabilities by industry, government, and academia, cyber security attacks continue to increase in intensity, diversity, and impact. Thus, it becomes intuitive to investigate the current cyber security threats, assess the extent to which corresponding defenses have been deployed, and evaluate the effectiveness of risk mitigation efforts. Addressing these issues in a sound manner requires large-scale empirical data to be collected and analyzed via numerous Internet measurement techniques. Although such measurements can generate comprehensive and reliable insights, doing so encompasses complex procedures involving the development of novel methodologies to ensure accuracy and completeness. Therefore, a systematic examination of recently developed Internet measurement approaches for cyber security must be conducted to enable thorough studies that employ several vantage points, correlate multiple data sources, and potentially leverage past successful techniques for more recent issues. Unfortunately, performing such an examination is challenging, as the literature is highly scattered. In large part, this is due to each research effort only focusing on a small portion of the many constituent parts of the Internet measurement domain. Moreover, to the best of our knowledge, no studies have offered an in-depth examination of this critical research domain in order to promote future advancements. To bridge these gaps, we explore all pertinent facets of utilizing Internet measurement techniques for cyber security, ranging from threats within specific application domains to threats themselves. We provide a taxonomy of cyber security-related Internet measurement studies across two dimensions. One dimension relates to the many vertical layers (and components) of the Internet ecosystem, while the other relates to internal normal functions vs. the negative impact of external parties in the Internet and physical world. A comprehensive comparison of the gathered studies is also offered in terms of measurement technique, scope, measurement size, vantage size, and the analysis approach that was leveraged. Finally, a discussion of the roadblocks to performing effective Internet measurements and possible future research directions is elaborated.
+Keywords: Internet measurement; Cyber security; Large-scale analysis; Security threats
+
+Romil Rawat, Rajesh Kumar Chakrawarti, Piyush Vyas, José Luis Arias Gonzáles, Ranjana Sikarwar, Ramakant Bhardwaj,
+Intelligent Fog Computing Surveillance System for Crime and Vulnerability Identification and Tracing,
+International Journal of Information Security and Privacy,
+Volume 17, Issue 1,
+2023,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.317371.
+(https://www.sciencedirect.com/science/article/pii/S1930165023000067)
+Abstract: ABSTRACT
+IoT devices generate enormous amounts of data, which deep learning algorithms can learn from more effectively than shallow learning algorithms. The approach for threat detection may ultimately benefit fog computing or fog networking (fogging). The authors present a cutting-edge distributed DL method for detecting cyberattacks and vulnerability injection (CAVID) in this paper. In terms of the evaluation metrics tested in the tests, the DL model performs better than the SL models. They demonstrated a distributed DL-driven fog computing CAVID approach using the open-source NSL-KDD dataset. A pre-trained SAE was utilised for feature engineering, whereas Softmax was employed for categorization. They used parametric evaluation for system assessment to evaluate the model in comparison to SL techniques. For scalability, accuracy across several worker nodes was taken into consideration. In addition to the robustness, effectiveness, and optimization of distributed parallel learning among fog nodes for enhancing accuracy, the findings demonstrate DL models exceeding classic ML architectures.
+Keywords: Auto-Encoder; Cyber Threat; Cyber-Attack; Deep Learning; Fog Computing; IoT; Security; Shallow Learning
+
+Tanveer Khan, Antonis Michalas, Adnan Akhunzada,
+Fake news outbreak 2021: Can we stop the viral spread?,
+Journal of Network and Computer Applications,
+Volume 190,
+2021,
+103112,
+ISSN 1084-8045,
+https://doi.org/10.1016/j.jnca.2021.103112.
+(https://www.sciencedirect.com/science/article/pii/S1084804521001326)
+Abstract: Social Networks' omnipresence and ease of use has revolutionized the generation and distribution of information in today's world. However, easy access to information does not equal an increased level of public knowledge. Unlike traditional media channels, social networks also facilitate faster and wider spread of disinformation and misinformation. Viral spread of false information has serious implications on the behaviours, attitudes and beliefs of the public, and ultimately can seriously endanger the democratic processes. Limiting false information's negative impact through early detection and control of extensive spread presents the main challenge facing researchers today. In this survey paper, we extensively analyze a wide range of different solutions for the early detection of fake news in the existing literature. More precisely, we examine Machine Learning (ML) models for the identification and classification of fake news, online fake news detection competitions, statistical outputs as well as the advantages and disadvantages of some of the available data sets. Finally, we evaluate the online web browsing tools available for detecting and mitigating fake news and present some open research challenges.
+Keywords: Fake news; Fact checking; Machine learning; Tools; Datasets
+
+
+Contents,
+Procedia Computer Science,
+Volume 235,
+2024,
+Pages iii-xxi,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(24)01206-7.
+(https://www.sciencedirect.com/science/article/pii/S1877050924012067)
+
+Jean-Paul A. Yaacoub, Hassan N. Noura, Ola Salman, Ali Chehab,
+Ethical hacking for IoT: Security issues, challenges, solutions and recommendations,
+Internet of Things and Cyber-Physical Systems,
+Volume 3,
+2023,
+Pages 280-308,
+ISSN 2667-3452,
+https://doi.org/10.1016/j.iotcps.2023.04.002.
+(https://www.sciencedirect.com/science/article/pii/S2667345223000238)
+Abstract: In recent years, attacks against various Internet-of-Things systems, networks, servers, devices, and applications witnessed a sharp increase, especially with the presence of 35.82 billion IoT devices since 2021; a number that could reach up to 75.44 billion by 2025. As a result, security-related attacks against the IoT domain are expected to increase further and their impact risks to seriously affect the underlying IoT systems, networks, devices, and applications. The adoption of standard security (counter) measures is not always effective, especially with the presence of resource-constrained IoT devices. Hence, there is a need to conduct penetration testing at the level of IoT systems. However, the main issue is the fact that IoT consists of a large variety of IoT devices, firmware, hardware, software, application/web-servers, networks, and communication protocols. Therefore, to reduce the effect of these attacks on IoT systems, periodic penetration testing and ethical hacking simulations are highly recommended at different levels (end-devices, infrastructure, and users) for IoT, and can be considered as a suitable solution. Therefore, the focus of this paper is to explain, analyze and assess both technical and non-technical aspects of security vulnerabilities within IoT systems via ethical hacking methods and tools. This would offer practical security solutions that can be adopted based on the assessed risks. This process can be considered as a simulated attack(s) with the goal of identifying any exploitable vulnerability or/and a security gap in any IoT entity (end devices, gateway, or servers) or firmware.
+Keywords: Internet-of-things (IoT); IoT ethical hacking; IoT penetration testing; Internet of ethical hacking things (IoEHT); IoT cyber-security
+
+Tong Xin, Ying He, Efpraxia D. Zamani, Mark Evans, Cunjin Luo,
+A cyber risk economics model for organization-wide risk management (CYREM-ORM),
+Computers & Security,
+Volume 165,
+2026,
+104873,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.104873.
+(https://www.sciencedirect.com/science/article/pii/S0167404826000490)
+Abstract: The increasing sophistication of cyber risks has made it challenging for organizations to assess their business impacts. The key challenge is the technical and language “barrier” between cybersecurity teams and business teams who make strategic investment decisions on cybersecurity. This often leads to delays, budget issues that prevent timely responses to cyber incidents. Existing research lacks a transparent, traceable, and reproducible method to communicate cyber risks and their impacts on businesses. We introduce a novel cyber risk economics model for organization-wide risk management (CYREM-ORM) that captures complex cyber risks and expresses them using financial terms. This is achieved by mapping Cyber Threat Intelligence (CTI) to the Factor Analysis of Information Risk (FAIR) model, enriched by cyber cost typologies. CYREM-ORM provides a traceable workflow that links organisation-related CTI to FAIR factor estimation, cost breakdowns, and ultimately to monetary loss amounts and prioritised risk scenarios. This design improves transparency in risk management, helps organisations prioritise mitigations in line with strategic business objectives, and enables stakeholders to assess the rationale behind results when needed. By grounding risk parameters in CTI, the model also facilitates proactive screening of organisation-relevant threats, instead of reactive, control-gap reporting. We evaluate the CYREM-ORM through three complementary case studies: the 2017 Equifax breach case proves its feasibility with historical data and open-source CTI, while the Small and Medium Enterprise (SME) education company and the large retail company cases show its effectiveness in communicating cyber risks at an organizational-wide strategic level within real-world contexts.
+Keywords: Cyber threat intelligence; Fair; Cyber risk economics model; CYREM-ORM; Risk management
+
+J. Carrillo-Mondéjar, J.L. Martinez, G. Suarez-Tangil,
+On how VoIP attacks foster the malicious call ecosystem,
+Computers & Security,
+Volume 119,
+2022,
+102758,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102758.
+(https://www.sciencedirect.com/science/article/pii/S0167404822001535)
+Abstract: Switched telephone networks are a key and ubiquitous infrastructure. Recent technological advances have integrated modern and inexpensive systems into these networks in order to use the Internet to place calls via Voice over IP (VoIP). The evolution of this technology has also led to an increase in the number and sophistication of the techniques used by criminals to commit fraud. Specifically, with the emergence of VoIP, attackers can now adapt tools commonly used by cybercriminals, such as botnets, to make their attacks more complex and insidious. For example, through bots they can dial multiple numbers automatically, enabling them to target a greater number of victims, and do so more quickly. While recent studies have shed light on how certain parts of this ecosystem work, it is still unclear how attacks on VoIP systems contribute to this type of fraud. This paper presents a novel VoIP honeypot that captures voice interactions, in addition to employing low-level telemetry. With the study of how attackers obtain access to our honeypot and the actions they perform, we present an overview of the most prevalent types of fraud used in this ecosystem, including unique insights into the origin of the attacks and the destination of calls made through our architecture. Finally, we analyze in depth the actions taken to study the different types of telephony fraud.
+Keywords: Honeypots; VoIP; Cybercrime; Telephony fraud; Robocalls; Attacks; Underground economy
+
+Layla Boroon, Babak Abedin, Eila Erfani,
+The Dark Side of Using Online Social Networks:,
+Journal of Global Information Management,
+Volume 29, Issue 6,
+2021,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.20211101.oa34.
+(https://www.sciencedirect.com/science/article/pii/S1062737521000597)
+Abstract: ABSTRACT
+Research on online social networks (OSNs) has focused overwhelmingly on their benefits and potential, with their negative effects overlooked. This study builds on the limited existing work on the so-called ‘dark side’ of using OSNs. The authors conducted a systematic review of selected databases and identified 46 negative effects of using OSNs from the users’ perspective, which is a rich spectrum of users’ negative experiences. This article then proposed nomenclature and taxonomy for the dark side of using OSNs by grouping these negative effects into six themes: cost of social exchange, cyberbullying, low performance, annoying content, privacy concerns, and security threats. This study then conducted structured interviews with experts to confirm the sense-making and validity of the proposed taxonomy. This study discusses the confirmed taxonomy and outlines directions for future research.
+Keywords: Adverse Consequences; Dark Side; Negative Effects; Online Social Networks
+
+Nisrine Mokadem, Jan Treur, Peter H.M.P. Roelofsma,
+Enhancing cybersecurity through adaptive networks and AI-coaching: Organizational learning and risk management,
+Cognitive Systems Research,
+Volume 97,
+2026,
+101464,
+ISSN 1389-0417,
+https://doi.org/10.1016/j.cogsys.2026.101464.
+(https://www.sciencedirect.com/science/article/pii/S1389041726000318)
+Abstract: This article presents an adaptive network-oriented modeling approach incorporating an AI-coach to support cybersecurity teams in organizational learning and risk management scenarios. Four distinct scenarios within a hypothetical smart energy company were simulated, progressively introducing complexity through factors such as stress, incomplete knowledge, and team dynamics. By integrating second-order adaptive mechanisms and AI-driven coaching, the models reveal critical insights into how cognitive and social factors influence cybersecurity outcomes. A systematic What-If and risk assessment analysis further demonstrates the robustness and sensitivity of team performance under varying conditions. The findings underscore the importance of shared mental models, AI-enhanced knowledge retention, and collaborative dynamics in successfully addressing complex cybersecurity threats.
+Keywords: Adaptive network; AI-coach; Cybersecurity; Organizational learning; What-if analysis; Risk assessment; Social learning
+
+Adil El Mane, Khalid Tatane, Younes Chihab,
+Transforming agricultural supply chains: Leveraging blockchain-enabled java smart contracts and IoT integration,
+ICT Express,
+Volume 10, Issue 3,
+2024,
+Pages 650-672,
+ISSN 2405-9595,
+https://doi.org/10.1016/j.icte.2024.03.007.
+(https://www.sciencedirect.com/science/article/pii/S2405959524000316)
+Abstract: The proposed idea is to give all the agricultural stakeholders secure storage. We must automate several processes utilizing brilliant codes to reduce risks and errors. The suggested schema applies Blockchain, source codes, and IoT on a farm network to enhance the analysis of agrarian datasets and tracking products to raise the productivity of agro-based supply chains. The application’s architecture will fix the faults found in earlier research. In the suggested method, sensors give us information about the environment. The Blockchain ledger stores our data in blocks. We create special agricultural automated codes in the treatment layer to automate task decisions.
+Keywords: Blockchain; Java application; Smart contracts; Agriculture; IoT; Supply chain management
+
+Sara Hjelle, Patrick Mikalef, Najwa Altwaijry, Vinit Parida,
+Organizational decision making and analytics: An experimental study on dashboard visualizations,
+Information & Management,
+Volume 61, Issue 6,
+2024,
+104011,
+ISSN 0378-7206,
+https://doi.org/10.1016/j.im.2024.104011.
+(https://www.sciencedirect.com/science/article/pii/S0378720624000934)
+Abstract: Although analytics have become a widespread practice, we still have minimal knowledge about how dashboards influence decision-makers and through what mechanisms they enhance decision making. In this study, we built on an experiment-based approach with mock-up visualizations and recruited 524 participants, who were divided into two groups (A and B) with variations in their visualizations. We found that the format, currency, and completeness of information indirectly affect decision making quality by reducing the perceived task complexity and enhancing information satisfaction. Our results contribute to a better understanding of the role of visual representation of information quality on dashboard visualizations.
+Keywords: Decision-making; Experiment; Dashboards; Visualization
+
+
+Contents,
+Procedia Computer Science,
+Volume 219,
+2023,
+Pages iii-xvii,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(23)00531-8.
+(https://www.sciencedirect.com/science/article/pii/S1877050923005318)
+
+Shahriar Md Arman, Tao Yang, Shahadat Shahed, Alanoud Al Mazroa, Afraa Attiah, Linda Mohaisen,
+A Comprehensive Survey for Privacy-Preserving Biometrics: Recent Approaches, Challenges, and Future Directions,
+Computers, Materials and Continua,
+Volume 78, Issue 2,
+2024,
+Pages 2087-2110,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.047870.
+(https://www.sciencedirect.com/science/article/pii/S1546221824001383)
+Abstract: The rapid growth of smart technologies and services has intensified the challenges surrounding identity authentication techniques. Biometric credentials are increasingly being used for verification due to their advantages over traditional methods, making it crucial to safeguard the privacy of people’s biometric data in various scenarios. This paper offers an in-depth exploration for privacy-preserving techniques and potential threats to biometric systems. It proposes a noble and thorough taxonomy survey for privacy-preserving techniques, as well as a systematic framework for categorizing the field’s existing literature. We review the state-of-the-art methods and address their advantages and limitations in the context of various biometric modalities, such as face, fingerprint, and eye detection. The survey encompasses various categories of privacy-preserving mechanisms and examines the trade-offs between security, privacy, and recognition performance, as well as the issues and future research directions. It aims to provide researchers, professionals, and decision-makers with a thorough understanding of the existing privacy-preserving solutions in biometric recognition systems and serves as the foundation of the development of more secure and privacy-preserving biometric technologies.
+Keywords: Biometric modalities; biometric recognition; biometric security; privacy-preserving; security threats
+
+Nabeel Nasir, Raymond Lutui, Nurul I. Sarkar, Taniela Vaipulu,
+Adaptive machine learning based cyber threat intelligence in industrial control systems: A systematic literature review,
+International Journal of Critical Infrastructure Protection,
+Volume 54,
+2026,
+100874,
+ISSN 1874-5482,
+https://doi.org/10.1016/j.ijcip.2026.100874.
+(https://www.sciencedirect.com/science/article/pii/S1874548226000466)
+Abstract: The convergence of information and operational technology has rendered Industrial Control Systems (ICS) prime targets for sophisticated, multi-stage cyber attacks that exploit vulnerabilities across different layers of the industrial enterprise. Defending these critical systems necessitates a paradigm shift from static, isolated security controls to intelligent, adaptive, and holistic approaches. This Systematic Literature Review (SLR) synthesizes and critically analyzes 34 recent academic papers published between 2020–2025 to establish the foundational knowledge required to develop novel, adaptive Cyber Threat Intelligence (CTI) mechanisms that leverage Machine Learning (ML) for cross-layer defense. The review is guided by a central research goal: to understand how to build a unified, cross-layer CTI system capable of correlating threat data, managing performance impact, automating data translation, and overcoming significant adoption barriers. Our extensive analysis reveals that while numerous studies have proposed ML-based CTI and cross-layer defense mechanisms, no single existing approach fully integrates these concepts into a cohesive, adaptive system. Key findings highlight the promise of Deep Reinforcement Learning for adaptive defense orchestration, the critical performance efficiencies of lightweight models for edge deployment, the recognized importance of standardization (e.g., STIX/TAXII) for interoperability, and the persistent barriers of data scarcity, trust deficits, and the simulation-to-reality gap. Based on this comprehensive synthesis, we propose a detailed conceptual multi-tier architectural approach that addresses identified gaps and provides a blueprint for future research. This review concludes by outlining an extensive and actionable research agenda for realizing a truly adaptive, resilient, and intelligent cross-layer CTI system for next-generation ICS security. The findings contribute to both academic research and industrial practice by providing a roadmap for developing next-generation security solutions that can adapt to the evolving threat landscape while maintaining operational integrity in critical infrastructure systems.
+Keywords: Cyber threat intelligence (CTI); Industrial control systems (ICS); Machine learning; Cross-layer defense; Interoperability; Purdue model; Zero trust; Adaptive security; Threat correlation
+
+Mahmoud Ragab, Adel A. Bahaddad,
+Improved Harmony Search with Optimal Deep Learning Enabled Classification Model,
+Computers, Materials and Continua,
+Volume 73, Issue 1,
+2022,
+Pages 1783-1797,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2022.028055.
+(https://www.sciencedirect.com/science/article/pii/S1546221822016757)
+Abstract: Due to drastic increase in the generation of data, it is tedious to examine and derive high level knowledge from the data. The rising trends of high dimension data gathering and problem representation necessitates feature selection process in several machine learning processes. The feature selection procedure establishes a generally encountered issue of global combinatorial optimization. The FS process can lessen the number of features by the removal of unwanted and repetitive data. In this aspect, this article introduces an improved harmony search based global optimization for feature selection with optimal deep learning (IHSFS-ODL) enabled classification model. The proposed IHSFS-ODL technique intends to reduce the curse of dimensionality and enhance classification outcomes. In addition, the IHSFS-ODL technique derives an IHSFS technique by the use of local search method with traditional harmony search algorithm (HSA) for global optimization. Besides, ODL based classifier including quantum behaved particle swarm optimization (QPSO) with gated recurrent unit (GRU) is applied for data classification process. The utilization of HSA for the choice of features and QPSO algorithm for hyper parameter tuning processes helps to accomplish maximum classification performance. In order to demonstrate the enhanced outcomes of the IHSFS-ODL technique, a series of simulations were carried out and the results reported the betterment over its recent state of art approaches.
+Keywords: Data classification; feature selection; global optimization; deep learning; metaheuristics
+
+Winfred Yaokumah, Justice Kwame Appati, Daniel Kumah,
+Machine Learning Methods for Detecting Internet-of-Things (IoT) Malware,
+International Journal of Cognitive Informatics and Natural Intelligence,
+Volume 15, Issue 4,
+2021,
+,
+ISSN 1557-3958,
+https://doi.org/10.4018/IJCINI.286768.
+(https://www.sciencedirect.com/science/article/pii/S155739582100052X)
+Abstract: ABSTRACT
+This study aims to analyze the performance of machine learning models for detecting internet of things malware utilizing a recent IoT dataset. Experiments on the IoT dataset were conducted with nine well-known machine learning techniques, consisting of logistic regression (LR), naive bayes (NB), decision tree (DT), k-nearest neighbors (KNN), support vector machines (SVM), neural networks (NN), random forest (RF), bagging (BG), and stacking (ST). The results show that the proposed model attains 100% accuracy in detecting IoT malware for DT, SVM, RF, BG; about 99.9% percent for LR, NB, KNN, NN; and only 28.16% for ST classifier. This study also shows higher performance than other proposed machine learning models evaluated on the same dataset. Therefore, the results of this study can help both the researchers and application developers in designing and building intelligent malware detection systems for IoT devices.
+Keywords: Classification; Data Theft; Distributed Denial of Service; Internet of Things; IoT Dataset; Keylogging; Machine Learning Algorithm; Malware; OS Fingerprinting; Reconnaissance; Service Scanning
+
+Dlawar Qader Abbas, Avein Jabar AL-asadi,
+Cloud-based accounting with permissioned blockchain in a three-tier accounting information system,
+Blockchain: Research and Applications,
+2026,
+100524,
+ISSN 2096-7209,
+https://doi.org/10.1016/j.bcra.2026.100524.
+(https://www.sciencedirect.com/science/article/pii/S2096720926000862)
+Abstract: ABSTRACT
+This study investigates the integration of blockchain technology within cloud-based accounting information systems (AISs) and its potential impact on transaction validation, audit processes, and the roles of accounting professionals. Using a conceptual three-tier AIS architecture, the research addresses the following objectives: (i) to examine how a permissioned blockchain can enhance transparency, traceability, and auditability of financial transactions, (ii) to explore the evolving responsibilities of accounting professionals in managing validators and providing audit oversight, and (iii) to identify challenges in aligning immutable blockchain records with legal and regulatory reporting requirements. While blockchain can reduce errors and improve the efficiency of verification and reconciliation processes, it does not alone guarantee fully accurate financial reporting. This framework provides a structured foundation for future empirical studies evaluating the practical benefits and limitations of blockchain-enabled AIS in enterprise accounting environments.
+Keywords: Blockchain technology; Accounting revolution; Financial document verification; Digital validation process; Accounting information system (AIS); Accounting professionals
+
+Yutao Hu, Yuntao Zhao, Yongxin Feng, Xiangyu Ma,
+Double DQN Method For Botnet Traffic Detection System,
+Computers, Materials and Continua,
+Volume 79, Issue 1,
+2024,
+Pages 509-530,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.042216.
+(https://www.sciencedirect.com/science/article/pii/S1546221824004235)
+Abstract: In the face of the increasingly severe Botnet problem on the Internet, how to effectively detect Botnet traffic in real-time has become a critical problem. Although the existing deep Q network (DQN) algorithm in Deep reinforcement learning can solve the problem of real-time updating, its prediction results are always higher than the actual results. In Botnet traffic detection, although it performs well in the training set, the accuracy rate of predicting traffic is as high as%; however, in the test set, its accuracy has declined, and it is impossible to adjust its prediction strategy on time based on new data samples. However, in the new dataset, its accuracy has declined significantly. Therefore, this paper proposes a Botnet traffic detection system based on double-layer DQN (DDQN). Two Q-values are designed to adjust the model in policy and action, respectively, to achieve real-time model updates and improve the universality and robustness of the model under different data sets. Experiments show that compared with the DQN model, when using DDQN, the Q-value is not too high, and the detection model has improved the accuracy and precision of Botnet traffic. Moreover, when using Botnet data sets other than the test set, the accuracy and precision of the DDQN model are still higher than DQN.
+Keywords: DQN; DDQN; deep reinforcement learning; botnet detection; feature classification
+
+Vladimir Sobeslav, Pavel Cech, Josef Horalek, Daniela Ponce, Patrik Urbanik,
+An Ontology-Driven Knowledge-Based System for Modeling Cybersecurity Architectures in Smart Cities and Open Data Environments,
+Journal of Cases on Information Technology,
+Volume 28, Issue 1,
+2026,
+,
+ISSN 1548-7717,
+https://doi.org/10.4018/JCIT.399500.
+(https://www.sciencedirect.com/science/article/pii/S1548771726000102)
+Abstract: ABSTRACT
+Ensuring cybersecurity in smart cities (SCs) presents a complex, multidimensional challenge that requires robust methodologies for threat identification, risk assessment, and the development of effective countermeasures. This article presents a web-based expert system powered by ontologies, designed to assist cybersecurity architects in modeling and analyzing security scenarios in SC environments, with a particular emphasis on open data. The system employs formal ontologies to structure cybersecurity knowledge, including assets, threats, vulnerabilities, and countermeasures, and uses automated reasoning to support informed decision-making and risk mitigation. The case study is based on Business Process Model and Notation extended for Smart Cities (BPMN-SC), tailored to SC services and data flows. The results demonstrate that an ontology-driven expert system can enhance transparency, consistency, and formal rigor in cybersecurity governance within SC initiatives driven by open data.
+Keywords: Smart Cities; Cybersecurity; Ontologies; Risk Assessment; Decision-Making
+
+Agnieszka Ubowska, Tomasz Królikowski,
+Building a cybersecurity culture of public administration system in Poland,
+Procedia Computer Science,
+Volume 207,
+2022,
+Pages 1242-1250,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.09.180.
+(https://www.sciencedirect.com/science/article/pii/S1877050922010626)
+Abstract: The security of the state and its citizens depends on the security of information and IT systems. Cybercrime incidents are recorded every day in public administration units of all countries. The article presents the level of use of information technologies in public administration units in Poland. The principles of building a cybersecurity culture that can help ensure cyber resilience were discussed, especially in situations of dynamic changes in the functioning of public administration, such as the Covid-19 pandemic. Selected aspects of the Cybersecurity Strategy of the Republic of Poland for 2019-2024, which are to contribute to building a security culture in Poland, were also presented.
+Keywords: cybersecurity culture; information; communication technologies; covid-19; public administration
+
+R. Gurunath, Debabrata Samanta,
+A New 3-Bit Hiding Covert Channel Algorithm for Public Data and Medical Data Security Using Format-Based Text Steganography,
+Journal of Database Management,
+Volume 34, Issue 2,
+2023,
+,
+ISSN 1063-8016,
+https://doi.org/10.4018/JDM.324076.
+(https://www.sciencedirect.com/science/article/pii/S1063801623000068)
+Abstract: ABSTRACT
+The primary concern of every individual and organization is the security of sensitive information generated via authorized activities; nonetheless, illicit data drawing and extraction by attackers is prevalent, which may be mitigated by covert approaches. Although cypher techniques give excellent protection, they raise suspicion in the eyes of adversaries, resulting in both passive and active assaults on the information sent. Steganography, on the other hand, helps to reduce third-party suspicion. This method conceals sensitive information on cover data and transports it to the targets without skepticism. However, the issue depends entirely on the effectiveness of the embedding method; it must also satisfy other data concealing features such as embedding capacity. As payload grows, so does skepticism. This article handled this issue to lessen suspicion while maintaining embedding capacity. The article proposes a format-based text concealing algorithm, a traditional way for dealing with embedding capacity and invisibility. The authors compared our results to those of other similar current methods. They discovered that theirs are pretty decent—the present study offered both standard public communication security and medical data protection.
+Keywords:   Data hiding; Embedding Capacity; Format-based method; Medical data protection; Steganography; Third-party suspicion; undetectability
+
+
+Editorial Board,
+ICT Express,
+Volume 10, Issue 2,
+2024,
+Pages i-ii,
+ISSN 2405-9595,
+https://doi.org/10.1016/S2405-9595(24)00038-9.
+(https://www.sciencedirect.com/science/article/pii/S2405959524000389)
+
+Tariq Ahamed Ahanger, Abdulaziz Aldaej, Mohammed Atiquzzaman, Imdad Ullah, Mohammed Yousuf Uddin,
+Securing Consumer Internet of Things for Botnet Attacks: Deep Learning Approach,
+Computers, Materials and Continua,
+Volume 73, Issue 2,
+2022,
+Pages 3199-3217,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2022.027212.
+(https://www.sciencedirect.com/science/article/pii/S1546221822006221)
+Abstract: DDoS attacks in the Internet of Things (IoT) technology have increased significantly due to its spread adoption in different industrial domains. The purpose of the current research is to propose a novel technique for detecting botnet attacks in user-oriented IoT environments. Conspicuously, an attack identification technique inspired by Recurrent Neural networks and Bidirectional Long Short Term Memory (BLRNN) is presented using a unique Deep Learning (DL) technique. For text identification and translation of attack data segments into tokenized form, word embedding is employed. The performance analysis of the presented technique is performed in comparison to the state-of-the-art DL techniques. Specifically, Accuracy (98.4%), Specificity (98.7%), Sensitivity (99.0%), F-measure (99.0%) and Data loss (92.36%) of the presented BLRNN detection model are determined for identifying 4 attacks over Botnet (Mirai). The results show that, although adding cost to each epoch and increasing computation delay, the bidirectional strategy is more superior technique model over different data instances.
+Keywords: Internet of Things; deep learning security; DDoS attack; botnet
+
+
+Editorial Board,
+ICT Express,
+Volume 10, Issue 3,
+2024,
+Pages i-ii,
+ISSN 2405-9595,
+https://doi.org/10.1016/S2405-9595(24)00072-9.
+(https://www.sciencedirect.com/science/article/pii/S2405959524000729)
+
+Raichuk Isus, Kateryna Kolesnikova, Iulia Khlevna, Timinskyi Oleksandr, Kubiavka Liubov,
+Development of a model of personal data protection in the context of digitalization of the educational sphere using information technology tools,
+Procedia Computer Science,
+Volume 231,
+2024,
+Pages 347-352,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2023.12.215.
+(https://www.sciencedirect.com/science/article/pii/S1877050923022275)
+Abstract: The paper shows that at the present stage of digitalization development, the issue of personal data protection in the educational sphere by means of information technology tools is important. Based on the analysis of information interactions in the educational environment, the author identifies the categories of parties (subjects) which may be affected by the loss of personal data in such interactions in the context of digitalization. The most vulnerable category to the loss of personal data is identified – they are so called- eduction searchers. The main objects involved in the exchange of information in the educational sphere are presented. The application of the expert method to determine the priority of the object of information interactions is proposed. It is established that this is the "Data Broker". Based on the information obtained, a model of information interaction in the educational environment in the context of digitalization and a model for determining the loss of personal data during digitalized information integration in the field of education have been developed. Prioritised subjects in such integrations are identified. A model for protecting personal data of educational stakeholders in the context of digitalization with the help of information technology tools has been developed. The basic requirements for an information tool are highlighted. The developed model will make it possible to develop the issues of information protection, confidentiality, integrity and availability of data in the context of digitalization of the educational sphere.
+Keywords: digitalization; information technology; education environment,informational technologies; safety of personal data
+
+Chellammal Surianarayanan, Pethuru Raj Chelliah,
+Integration of the Internet of Things and Cloud:,
+International Journal of Cloud Applications and Computing,
+Volume 13, Issue 1,
+2023,
+,
+ISSN 2156-1834,
+https://doi.org/10.4018/IJCAC.325624.
+(https://www.sciencedirect.com/science/article/pii/S2156183423000116)
+Abstract: ABSTRACT
+The integration of IoT and cloud poses increased security challenges. Implementing security mechanisms in IoT systems is challenging due to the availability of limited resources, large number of devices, heterogeneity of devices, generation of bulk data, etc. Likewise, cloud resources are also vulnerable to security issues due to virtualization, insider threats, data loss, data breaches, insecure APIs, etc. Security is of major concern with the integration of IoT and cloud. The primary objective of this review is to highlight the security issues associated with an IoT system and cloud system and with the integration of the two, as well as to highlight solutions in each case. The secondary objective is to describe popular IoT-cloud platforms and also to highlight how such platforms facilitate secure integration. Ultimately a highlight on a shared responsibility model of implementing security is emphasized as both IoT users and cloud service providers have to cooperatively share the responsibility to deploy secure cloud-based IoT applications.
+Keywords: Cloud Security; IoT-Cloud Platforms; IoT-Cloud Security; IoT Security
+
+Amal Al-Rasheed, Hashim Ali, Rahim Khan, Aamir Saeed,
+Blockchain and Smart Contracts: An Effective Approach for the Transaction Security & Privacy in Electronic Medical Records,
+Computers, Materials and Continua,
+Volume 85, Issue 2,
+2025,
+Pages 3419-3436,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.065156.
+(https://www.sciencedirect.com/science/article/pii/S154622182500904X)
+Abstract: In the domain of Electronic Medical Records (EMRs), emerging technologies are crucial to addressing longstanding concerns surrounding transaction security and patient privacy. This paper explores the integration of smart contracts and blockchain technology as a robust framework for securing sensitive healthcare data. By leveraging the decentralized and immutable nature of blockchain, the proposed approach ensures transparency, integrity, and traceability of EMR transactions, effectively mitigating risks of unauthorized access and data tampering. Smart contracts further enhance this framework by enabling the automation and enforcement of secure transactions, eliminating reliance on intermediaries and reducing the potential for human error. This integration marks a paradigm shift in management and exchange of healthcare information, fostering a secure and privacy-preserving ecosystem for all stakeholders. The research also evaluates the practical implementation of blockchain and smart contracts within healthcare systems, examining their real-world effectiveness in enhancing transactional security, safeguarding patient privacy, and maintaining data integrity. Findings from the study contribute valuable insights to the growing body of work on digital healthcare innovation, underscoring the potential of these technologies to transform EMR systems with high accuracy and precision. As global healthcare systems continue to face the challenge of protecting sensitive patient data, the proposed framework offers a forward-looking, scalable, and effective solution aligned with the evolving digital healthcare landscape.
+Keywords: Smart-contracts; internet of things; privacy; security; blockchain; EMR
+
+Dincy R. Arikkat, Mert Cihangiroglu, Mauro Conti, Rafidha Rehiman K.A., Serena Nicolazzo, Antonino Nocera, Vinod P.,
+SeCTIS: A framework to Secure CTI Sharing,
+Future Generation Computer Systems,
+Volume 164,
+2025,
+107562,
+ISSN 0167-739X,
+https://doi.org/10.1016/j.future.2024.107562.
+(https://www.sciencedirect.com/science/article/pii/S0167739X24005260)
+Abstract: The rise of IT-dependent operations in modern organizations has heightened their vulnerability to cyberattacks. Organizations are inadvertently enlarging their vulnerability to cyber threats by integrating more interconnected devices into their operations, which makes these threats both more sophisticated and more common. Consequently, organizations have been compelled to seek innovative approaches to mitigate the menaces inherent in their infrastructure. In response, considerable research efforts have been directed towards creating effective solutions for sharing Cyber Threat Intelligence (CTI). Current information-sharing methods lack privacy safeguards, leaving organizations vulnerable to proprietary and confidential data leaks. To tackle this problem, we designed a novel framework called SeCTIS (Secure Cyber Threat Intelligence Sharing), integrating Swarm Learning and Blockchain technologies to enable businesses to collaborate, preserving the privacy of their CTI data. Moreover, our approach provides a way to assess the data and model quality and the trustworthiness of all the participants leveraging some validators through Zero Knowledge Proofs. Extensive experimentation has confirmed the accuracy and performance of our framework. Furthermore, our detailed attack model analyzes its resistance to attacks that could impact data and model quality.
+Keywords: Cyber threat intelligence; CTI sharing; Swarm learning; Federated learning; Blockchain; Zero knowledge proof; Internet of Things (IoT)
+
+Metty Paul, Leandros Maglaras, Mohamed Amine Ferrag, Iman Almomani,
+Digitization of healthcare sector: A study on privacy and security concerns,
+ICT Express,
+Volume 9, Issue 4,
+2023,
+Pages 571-588,
+ISSN 2405-9595,
+https://doi.org/10.1016/j.icte.2023.02.007.
+(https://www.sciencedirect.com/science/article/pii/S2405959523000243)
+Abstract: The digital revolution has taken business sectors to a new height through the advancement of technology. The healthcare sector also embraced digital technology to facilitate technological change from mechanical and analogue electronic devices to the digital technology that is available today. The common use of digital technology in the healthcare sector includes searching medical knowledge resources, monitoring quality patient care and improving clinical support. The article presents the impact of technology in healthcare along with the privacy and security concerns related to technology use in healthcare.
+Keywords: Cybersecurity; Digitization; Healthcare; Privacy
+
+Palvi Aggarwal, Omkar Thakoor, Shahin Jabbari, Edward A. Cranford, Christian Lebiere, Milind Tambe, Cleotilde Gonzalez,
+Designing effective masking strategies for cyberdefense through human experimentation and cognitive models,
+Computers & Security,
+Volume 117,
+2022,
+102671,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102671.
+(https://www.sciencedirect.com/science/article/pii/S0167404822000700)
+Abstract: Masking strategies for cyberdefense (i.e., disguising network attributes to hide the real state of the network) are predicted to be effective in simulated experiments. However, it is unclear how effective they are against human attackers. We address three factors that challenge the effectiveness of the masking strategies in practice: (1) we relax the assumption of rationality of the attackers made by Game Theory/Machine Learning defense algorithms; (2) we provide a cognitive model of human attackers that can inform these defense algorithms; and (3) we provide a way to generate data on attacker’s decisions through simulation with a cognitive model. Two masking strategies of defense were generated using Game Theory and Machine Learning (ML) algorithms. The effectiveness of these two masking strategies of defense, risk averse and rational, are compared in an experiment with human attackers. We collected attacker’s decisions against the two masking strategies. With the limited human participant’s data, the results indicate that the risk averse strategy can reduce the defense losses compared to the rational masking strategy. We also propose a cognitive model based on Instance-Based Learning Theory that accurately represents and predicts the attacker’s decisions in this task. We demonstrate the model’s process by generating simulated data and comparing it to the attacker’s actual actions in the experiment. The model is able to capture the data at the aggregate and at the individual levels of attackers making decisions in both rational and risk averse defense algorithms. We propose that this model can be used to inform game theoretic defense algorithms and to produce synthetic data that can be used by ML algorithms to generate new defense strategies.
+Keywords: Cybersecurity; Masking; Human experiments; Cognitive models; Game-theory; Decision making
+
+Mehedi Masud, Gurjot Singh Gaba, Pardeep Kumar, Andrei Gurtov,
+A user-centric privacy-preserving authentication protocol for IoT-AmI environments,
+Computer Communications,
+Volume 196,
+2022,
+Pages 45-54,
+ISSN 0140-3664,
+https://doi.org/10.1016/j.comcom.2022.09.021.
+(https://www.sciencedirect.com/science/article/pii/S014036642200370X)
+Abstract: Ambient Intelligence (AmI) in Internet of Things (IoT) has empowered healthcare professionals to monitor, diagnose, and treat patients remotely. Besides, the AmI-IoT has improved patient engagement and gratification as doctors’ interactions have become more comfortable and efficient. However, the benefits of the AmI-IoT-based healthcare applications are not availed entirely due to the adversarial threats. IoT networks are prone to cyber attacks due to vulnerable wireless mediums and the absentia of lightweight and robust security protocols. This paper introduces computationally-inexpensive privacy-assuring authentication protocol for AmI-IoT healthcare applications. The use of blockchain & fog computing in the protocol guarantees unforgeability, non-repudiation, transparency, low latency, and efficient bandwidth utilization. The protocol uses physically unclonable functions (PUF), biometrics, and Ethereum powered smart contracts to prevent replay, impersonation, and cloning attacks. Results prove the resource efficiency of the protocol as the smart contract incurs very minimal gas and transaction fees. The Scyther results validate the robustness of the proposed protocol against cyber-attacks. The protocol applies lightweight cryptography primitives (Hash, PUF) instead of conventional public-key cryptography and scalar multiplications. Consequently, the proposed protocol is better than centralized infrastructure-based authentication approaches.
+Keywords: Ambient intelligence; Blockchain; Fog computing; Healthcare; Internet of Things (IoT)
+
+Md. Mhamud Hussen Sifat, Safwat Mukarrama Choudhury, Sajal K. Das, Md. Hafiz Ahamed, S.M. Muyeen, Md. Mehedi Hasan, Md. Firoj Ali, Zinat Tasneem, Md. Manirul Islam, Md. Robiul Islam, Md. Faisal R. Badal, Sarafat H. Abhi, Subrata K. Sarker, Prangon Das,
+Towards electric digital twin grid: Technology and framework review,
+Energy and AI,
+Volume 11,
+2023,
+100213,
+ISSN 2666-5468,
+https://doi.org/10.1016/j.egyai.2022.100213.
+(https://www.sciencedirect.com/science/article/pii/S2666546822000593)
+Abstract: The major hindrances in the energy system are ecological consciousness, lack of clean and sustainable energy management, insufficient energy distribution–transmission–optimization, expensive power transfer costs, and increased customer knowledge of energy charges. Thus why, universal access to the grid with high cybersecurity, and reliability is needed to solve all these challenges. The digital twin concept turns a new dimension of technology into the world. Electric Digital Twin grid can perform online analysis of the grid in real-time and integrates all the past and present data and express the current grid status to the producers and consumers and also predicts the future grid status. Thus, the power grid transmission loss and location of the overheated line and power connection missing can be detected in addition decision-making and self-healing can possible. The future prediction saves the power grid from small to long accidents such as power outages and even blackout problems. The whole consumers and nation feel relief from these types of accidents and saves from large economic and business loss. The blockchain-enabled digital twin grid provides high security for the grid from cyberattacks. The paper conveys the framework of the electric digital twin grid and the concept of the DT grid processing and the way of serving the producer, prosumers, consumers even the whole nation in infrastructure, education, research, economic, business, and political development.
+Keywords: Electric digital twin grid; Online analysis of grid; Cloud platform of grid; Real-time grid analysis; Self-healing; Cybersecurity
+
+Nirnaya Tripathi, Heidi Hietala, Yueqiang Xu, Reshani Liyanage,
+Stakeholders collaborations, challenges and emerging concepts in digital twin ecosystems,
+Information and Software Technology,
+Volume 169,
+2024,
+107424,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2024.107424.
+(https://www.sciencedirect.com/science/article/pii/S0950584924000296)
+Abstract: Context:
+Digital twin (DT) ecosystems are rapidly evolving, connecting many stakeholders, such as manufacturers, customers, and application platform providers. These ecosystems require collaboration and interaction between diverse actors to create value. This study delves into the collaboration of such stakeholders within DT-focused ecosystems.
+Objective:
+This research aims to understand stakeholder collaboration within DT ecosystems, identify potential challenges, and provide insights for managing these stakeholders. It also seeks to define the DT ecosystem and its implications for both research and practice.
+Method:
+A systematic literature review was conducted, supplemented by empirical evidence gathered from interviews with DT experts who were knowledgeable about the DT ecosystem. The study also analyzed DT systems, stakeholder roles, and the challenges with ecosystem-focused DT development.
+Results:
+The study identified various stakeholders and their roles in adding value to a DT ecosystem. It highlighted the benefits of stakeholder collaboration, such as knowledge gain during DT system development. The research also revealed the technical and non-technical challenges encountered in ecosystem-focused DTs, emphasizing the importance of standardization as a solution. A new definition of the DT ecosystem was proposed, emphasizing its data-driven nature, interconnected DTs, stakeholder value creation, and technology enablement.
+Conclusion:
+Stakeholder collaboration is pivotal in DT ecosystems, with each actor playing a distinct role. Addressing challenges, especially through standardization (OPC UA and ISO 23247), can lead to more efficient and coherent DT ecosystems. The insights provided by this study can guide industries in designing, developing, and maintaining their DT ecosystems, ensuring value creation and stakeholder satisfaction. Future research avenues that emphasize the importance of understanding the challenges involved and deploy appropriate solutions were suggested.
+Keywords: Digital twin; Digital twin ecosystem; Stakeholders; Systematic literature review; Empirical study; Definition; Software development
+
+Phuong Duy Huynh, Son Hoang Dau, Xiaodong Li, Iqbal Gondal, Thisal De Silva, Emanuele Viterbo,
+From Programming Bugs to Multimillion-Dollar Scams: An Analysis of Trapdoor Tokens on Uniswap,
+Blockchain: Research and Applications,
+2025,
+100370,
+ISSN 2096-7209,
+https://doi.org/10.1016/j.bcra.2025.100370.
+(https://www.sciencedirect.com/science/article/pii/S2096720925000971)
+Abstract: We investigate in this work a recently emerged type of scam ERC-20 token called Trapdoor, which has cost investors billions of US dollars through Uniswap, the largest decentralised exchange on Ethereum, from 2020 to 2023. In essence, Trapdoor tokens allow users to buy but prevent them from selling by embedding logical bugs and/or owner-only features in their smart contracts. By manually inspecting a number of Trapdoor samples, we established the first systematic classification of Trapdoor tokens and a comprehensive list of techniques that scammers used to embed and conceal malicious codes, accompanied by a detailed analysis of representative scam contracts. In particular, we developed TrapdoorAnalyser, a fine-grained detection tool that generates and crosschecks the error-log of a buy-and-sell test and the list of embedded Trapdoor indicators from a contract-semantic check to reliably identify a Trapdoor token. TrapdoorAnalyser not only outperforms the state-of-the-art commercial tool GoPlus in accuracy but also provides traces of malicious code with a full explanation, which most of the existing tools lack. Using TrapdoorAnalyser, we constructed the very first dataset of about 30,000 Trapdoor and non-Trapdoor tokens on UniswapV2, which allows us to train several machine learning algorithms that can detect with very high accuracy even Trapdoor tokens with no available Solidity source codes.
+Keywords: Smart contracts; Ethereum; Trapdoor; Decentralised Exchanges; Cryptocurrencies; Crypto-Scams
+
+Hassan Saeed, Imran Shafi, Jamil Ahmad, Adnan Ahmed Khan, Tahir Khurshaid, Imran Ashraf,
+Review of Techniques for Integrating Security in Software Development Lifecycle,
+Computers, Materials and Continua,
+Volume 82, Issue 1,
+2025,
+Pages 139-172,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.057587.
+(https://www.sciencedirect.com/science/article/pii/S1546221825000128)
+Abstract: Software-related security aspects are a growing and legitimate concern, especially with 5G data available just at our palms. To conduct research in this field, periodic comparative analysis is needed with the new techniques coming up rapidly. The purpose of this study is to review the recent developments in the field of security integration in the software development lifecycle (SDLC) by analyzing the articles published in the last two decades and to propose a way forward. This review follows Kitchenham’s review protocol. The review has been divided into three main stages including planning, execution, and analysis. From the selected 100 articles, it becomes evident that need of a collaborative approach is necessary for addressing critical software security risks (CSSRs) through effective risk management/estimation techniques. Quantifying risks using a numeric scale enables a comprehensive understanding of their severity, facilitating focused resource allocation and mitigation efforts. Through a comprehensive understanding of potential vulnerabilities and proactive mitigation efforts facilitated by protection poker, organizations can prioritize resources effectively to ensure the successful outcome of projects and initiatives in today’s dynamic threat landscape. The review reveals that threat analysis and security testing are needed to develop automated tools for the future. Accurate estimation of effort required to prioritize potential security risks is a big challenge in software security. The accuracy of effort estimation can be further improved by exploring new techniques, particularly those involving deep learning. It is also imperative to validate these effort estimation methods to ensure all potential security threats are addressed. Another challenge is selecting the right model for each specific security threat. To achieve a comprehensive evaluation, researchers should use well-known benchmark checklists.
+Keywords: Software development lifecycle; systematic literature review; critical software security risks; national institute of standards and technology; DevSecOps; open web application security project; McGraw’s touch points
+
+Stefanos Evripidou, Xicheng Li, Mohammad Al-Quraan, Runze Cheng, Ahmad Taha, Muhammad Imran, David Flynn, Dimitrios Pezaros,
+Organisational cybersecurity challenges in digital twin development: A critical analysis and research directions,
+Computers & Security,
+Volume 170,
+2026,
+105001,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.105001.
+(https://www.sciencedirect.com/science/article/pii/S016740482600177X)
+Abstract: In the past decade, Digital Twins (DTs) have emerged as a key enabler of industry digitalisation. As digital representations of physical objects and processes, DTs integrate a range of technologies to support applications from process monitoring to policymaking. However, increased system integration expands their attack surface, heightening cybersecurity risks. Efforts to integrate DTs into larger ecosystems have further intensified these concerns. Cybersecurity is inherently a socio-technical challenge influenced by various organisational and governance considerations. However, cybersecurity research on DTs has remained predominantly technical. As such, the current understanding of how organisational cybersecurity challenges emerge in DT contexts is limited. This work addresses this gap through a critical analysis of literature, examining how cybersecurity is conceptualised in DT implementation and the extent to which organisational cybersecurity challenges are addressed. Our analysis demonstrates that cybersecurity is widely acknowledged as a challenge in DT implementation. Nevertheless, most research offers limited in-depth analysis of specific cybersecurity challenges in real-world contexts. When addressed, cybersecurity was primarily framed around confidentiality and privacy, while other elements including data integrity and system availability are overlooked. Where cybersecurity has been the primary focus, works have been overwhelmingly technical, overlooking organisational complexities that affect cybersecurity in practice. This highlights a clear gap in understanding of how organisational cybersecurity challenges emerge in DTs. We conclude by outlining an agenda for future research to support more effective and secure approaches to DT implementation.
+Keywords: Organisational cybersecurity; Digital twins; Adoption challenges; Cyber resilience; Cybersecurity
+
+Srinidhi Vasudevan, Anna Piazza, Lavanya Rajendran, Samuel Duraivel,
+Mapping the metaverse minefield: A TIPS framework for security-conscious business adoption,
+Computers & Security,
+Volume 160,
+2026,
+104710,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104710.
+(https://www.sciencedirect.com/science/article/pii/S0167404825003992)
+Abstract: As organisations embrace immersive environment to conduct their operations, the metaverse can be considered as a prominent technology that both enhance business efficiency and expose them to new security vulnerabilities that cannot be fully mitigated using traditional cybersecurity models. This study explores the adoption of the metaverse through the Trust, Identity, Privacy, and Security (TIPS) framework, emphasising the interdependencies between these security dimensions. Although prior research has examined these factors independently, little attention has been paid to their combined impact on organisational adoption of metaverse. Addressing this gap, we employ qualitative research based on thematic content analysis using Natural Language Processing (NLP) and the Natural Language Toolkit (NLTK), leveraging insights from in-depth interviews with business and IT professionals from micro & small, and medium enterprises (M/SMEs); entities that often lack extensive cybersecurity resources yet seek competitive advantages through digital innovation. Our findings reveal a structured hierarchical dependency between Trust, Identity, Privacy, and Security (TIPS) factors in metaverse adoption contexts, going beyond just identifying interrelationships between these elements. Specifically, trust in metaverse environments is influenced by user embodiment. The avatar as identity complicates identity verification and privacy protection as digital avatars merge physical and virtual identities. Finally, the metaverse raises privacy concerns, demanding frameworks that ensure transparency and user consent. Insights from our analysis suggest organisations should prioritise security-by-design principles while balancing implementation with user experience considerations to successfully navigate the socio-technical complexities of metaverse adoption.
+Keywords: Metaverse adoption; Cybersecurity; Digital transformation; TIPS (Trust, Identity, Privacy & Security) framework; Socio-technical systems; Avatar identity; M/SMEs; Immersive environments
+
+Hyeonseok Yeom, Hyosu Kim, Steven Y. Ko, Young-Bae Ko, Sangeun Oh,
+COMET: Supporting seamless multi-device interaction through app component distribution,
+Journal of Network and Computer Applications,
+Volume 252,
+2026,
+104513,
+ISSN 1084-8045,
+https://doi.org/10.1016/j.jnca.2026.104513.
+(https://www.sciencedirect.com/science/article/pii/S1084804526000883)
+Abstract: The proliferation of mobile and IoT devices has sparked growing interest in multi-device interaction, where a single app operates across multiple devices to leverage their diverse capabilities. However, the current methods of app development and usage remain bound to a single-device paradigm, rendering multi-device apps difficult to implement and deploy. This paper presents COMET, a novel mobile app framework that enables the dynamic distribution of app components across multiple devices at runtime, supporting a wide range of multi-device scenarios, including collaborative applications, smart environments, and interactions across heterogeneous personal devices. COMET enables developers to specify distributable components using lightweight annotations and employs build-time code instrumentation to automate the deployment and execution of selected components onto remote devices. This approach supports multi-device interaction with minimal developer effort and without requiring system-level modifications. To realize this, COMET addresses four key challenges: (i) the static partitioning of app components and extraction of their dependencies at build time, (ii) efficient execution of these components on remote devices, (iii) preservation of intercomponent communication across devices, and (iv) synchronization of distributed components that share a global state. We implemented a prototype of COMET on Android and evaluated it using real-world apps. Our evaluation with eight case-study apps shows that component distribution completes within 251.8 ms. A user study with 15 participants further demonstrates that COMET provides intuitive multi-device interaction with acceptable responsiveness.
+Keywords: Multi-device collaboration; Remote collaboration; Mobile computing; Pervasive computing; Ubiquitous computing
+
+Asier Moneva, E. Rutger Leukfeldt, Steve G.A. Van De Weijer, Fernando Miró-Llinares,
+Repeat victimization by website defacement: An empirical test of premises from an environmental criminology perspective,
+Computers in Human Behavior,
+Volume 126,
+2022,
+106984,
+ISSN 0747-5632,
+https://doi.org/10.1016/j.chb.2021.106984.
+(https://www.sciencedirect.com/science/article/pii/S0747563221003071)
+Abstract: Repeat victimization has been widely studied from the perspective of environmental criminology for several decades. During this period, criminologists have identified a set of repeat victimization premises that are observed for many crimes; however, it is unknown whether these premises are also valid for cybercrime. In this study we rely on more than 9 million Zone-H data records from 2010 to 2017 to test whether these premises apply for the cybercrime of website defacement. We show that the phenomenon of repeat victimization is also observed in defaced cyber places (i.e. websites). In particular, we found that repeats contributed little to crime rates, that repeats occurred even several years after the original incident, that they were committed disproportionately by prolific offenders, and that few offenders returned to victimize previous targets. The results suggest that some traditional premises of repeat victimization may also be valid for understanding cybercrime events such as website defacement, implying that environmental criminology theories also constitute a useful framework for cybercrime analysis. The implications of these results in terms of criminological theory, cybercrime prevention, and the limitations derived from the use of Zone-H data are discussed.
+Keywords: Cybercrime; Environmental criminology; Hacking; Repeat victimization; Website defacement; Zone-H
+
+Inoussa Mouiche, Sherif Saad,
+Entity and relation extractions for threat intelligence knowledge graphs,
+Computers & Security,
+Volume 148,
+2025,
+104120,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104120.
+(https://www.sciencedirect.com/science/article/pii/S0167404824004255)
+Abstract: Advanced persistent threats (APTs) represent a complex challenge in cybersecurity as they infiltrate networks stealthily to conduct espionage, steal data, and maintain a long-term presence. To combat these threats, security professionals increasingly rely on cyber knowledge graphs (CKGs), which provide scalable solutions to analyze and structure vast amounts of cyber threat intelligence (CTI) from diverse sources in real-time, enabling the automation of proactive security measures. Developing CKGs requires extracting entity and their relationships from unstructured CTI reports. However, existing approaches face significant limitations, such as difficulties with the nuances of cybersecurity language, diverse threat terminologies, and high rates of error propagation, resulting in low accuracy and poor generalizability. This paper introduces a novel Threat Intelligence Knowledge Graph (TiKG) pipeline designed to address these challenges. The TiKG framework leverages SecureBERT, a domain-specific transformer-based model optimized for cybersecurity, and integrates it with an attention-based BiLSTM to capture the context and nuances of security texts, reducing error propagation and improving extraction accuracy. Additionally, the pipeline incorporates a domain-specific ontology and inference model to ensure precise relation mapping in relation extraction. Using three large-scale TI open-source datasets (DNRTI, STUCCO, and CYNER) and a curated CTI dataset, extensive evaluations demonstrate the effectiveness of our framework, showing significant improvements over existing methods in detecting and linking cyber threats. These contributions provide a robust platform for security professionals to analyze and predict potential attacks, develop effective defenses, and enhance the strategic capabilities of cybersecurity operations.
+Keywords: Threat intelligence knowledge graphs (TiKG); Cyber threat intelligence (CTI); Cyber knowledge graphs (CKGs); Pipeline extraction; Joint extraction; Entity-relation extraction; Knowledge Ontology; NER Datasets
+
+Adil Hussain Seh, Jehad F. Al-Amri, Ahmad F. Subahi, Alka Agrawal, Nitish Pathak, Rajeev Kumar, Raees Ahmad Khan,
+An Analysis of Integrating Machine Learning in Healthcare for Ensuring Confidentiality of the Electronic Records,
+CMES - Computer Modeling in Engineering and Sciences,
+Volume 130, Issue 3,
+2021,
+Pages 1387-1422,
+ISSN 1526-1492,
+https://doi.org/10.32604/cmes.2022.018163.
+(https://www.sciencedirect.com/science/article/pii/S1526149221000151)
+Abstract: The adoption of sustainable electronic healthcare infrastructure has revolutionized healthcare services and ensured that E-health technology caters efficiently and promptly to the needs of the stakeholders associated with healthcare. Despite the phenomenal advancement in the present healthcare services, the major obstacle that mars the success of E-health is the issue of ensuring the confidentiality and privacy of the patients’ data. A thorough scan of several research studies reveals that healthcare data continues to be the most sought after entity by cyber invaders. Various approaches and methods have been practiced by researchers to secure healthcare digital services. However, there are very few from the Machine learning (ML) domain even though the technique has the proactive ability to detect suspicious accesses against Electronic Health Records (EHRs). The main aim of this work is to conduct a systematic analysis of the existing research studies that address healthcare data confidentiality issues through ML approaches. B.A. Kitchenham guidelines have been practiced as a manual to conduct this work. Seven well-known digital libraries namely IEEE Xplore, Science Direct, Springer Link, ACM Digital Library, Willey Online Library, PubMed (Medical and Bio-Science), and MDPI have been included to perform an exhaustive search for the existing pertinent studies. Results of this study depict that machine learning provides a more robust security mechanism for sustainable management of the EHR systems in a proactive fashion, yet the specified area has not been fully explored by the researchers. K-nearest neighbor algorithm and KNIEM implementation tools are mostly used to conduct experiments on EHR systems’ log data. Accuracy and performance measure of practiced techniques are not sufficiently outlined in the primary studies. This research endeavour depicts that there is a need to analyze the dynamic digital healthcare environment more comprehensively. Greater accuracy and effective implementation of ML-based models are the need of the day for ensuring the confidentiality of EHRs in a proactive fashion.
+Keywords:  EHRs; healthcare; machine learning; systematic analysis
+
+Meriem Benyahya, Anastasija Collen, Sotiria Kechagia, Niels Alexander Nijdam,
+Automated city shuttles: Mapping the key challenges in cybersecurity, privacy and standards to future developments,
+Computers & Security,
+Volume 122,
+2022,
+102904,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102904.
+(https://www.sciencedirect.com/science/article/pii/S0167404822002978)
+Abstract: The Automated City Shuttles (ACSs) aim to shape the future public transportation and provide more efficient and accessible mobility in smart cities. With the absence of a driver, such mini-busses process the sensors’ inputs and exchanged data with other vehicles and intelligent transport systems to achieve a real time assimilation of its surroundings. Consequently, the technologies supporting the driverless functionalities ushered new cybersecurity risks and data privacy breaches. Unfortunately, several studies mostly focus on individual Connected-Automated Vehicles (CAV), though intrinsic underpinnings of the ACS’s threat vectors remain unexplored. In the present paper, we considerably extend that investigation by proposing a comprehensive state of the art with farsighted analyses addressing security threats and data privacy concerns from both technical and legal perspectives to thwart potential attacks. Moreover, as existing approaches have not provided yet a clear road map about ACS’s security standards, the present work sheds light on recent and up to date standards and standardisation bodies dealing with cybersecurity and privacy issues in the automated driving ecosystem. This paper presents an analysis debating the trade-off between maximising the ACS benefits and minimising the associated security vulnerabilities and attacks through an overview of technical and legal mitigation strategies.
+Keywords: Automated city shuttles; Connected automated vehicles; Shared mobility; Cybersecurity; Data privacy
+
+Li Guan, José M. Merigó, Ghassan Beydoun,
+40 years of Decision Support Systems: A bibliometric analysis,
+Decision Support Systems,
+Volume 194,
+2025,
+114469,
+ISSN 0167-9236,
+https://doi.org/10.1016/j.dss.2025.114469.
+(https://www.sciencedirect.com/science/article/pii/S0167923625000703)
+Abstract: Decision Support Systems (DSS) is a leading international journal dedicated to decision support system research and practice, with the aim of exploring theoretical and technical advancements to facilitate enhanced decision making in industry, commerce, government, and other business settings. The journal published its first issue in 1985, and in 2025, celebrates its 40th anniversary. Motivated by this special event, this paper develops a comprehensive bibliometric analysis to present a lifetime overview of the development characteristics and leading trends of DSS journal between 1985 and 2023. By using the bibliographic data collected from the Scopus and Web of Science Core Collection databases, this study analyzes the publication and citation structure of the journal and investigates a wide range of issues including the most cited papers, the most cited documents by the journal's publications, the citing articles, the most productive and influential authors, institutions and countries/territories, and the most popular keywords and topics. Moreover, this work also graphically maps the bibliographic material by using the visualization of similarities (VOS) viewer software. In the graphical analysis, several bibliometric techniques in terms of co-citation, bibliographic coupling, and co-occurrence of author keywords are adopted. The results accentuate the significant growth and impact of DSS journal throughout its lifetime. It is expected that the journal will continue to grow its international reputation and disseminate knowledge in decision support, information systems, and business area, providing an efficient mechanism for researchers around the world to keep abreast with advances in the scientific community.
+Keywords: Bibliometrics; Scopus; Web of science; Decision; VOSviewer
+
+Utsav Upadhyay, Alok Kumar, Gajanand Sharma, Brij B. Gupta, Wadee Alhalabi, Varsha Arya, Kwok Tai Chui,
+Cyberbullying in the Metaverse:,
+Journal of Global Information Management,
+Volume 31, Issue 1,
+2023,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.325793.
+(https://www.sciencedirect.com/science/article/pii/S1062737523000239)
+Abstract: ABSTRACT
+The emergence of the metaverse, a virtual reality space, has ushered in a new era of digital experiences and interactions in global information systems. With its unique social norms and behaviors, this new world presents exciting opportunities for users to connect, socialize, and explore. However, as people spend more time in the metaverse, it has become increasingly apparent that the issue of cyberbullying needs to be addressed. Cyberbullying is a serious problem that can harm victims psychologically and physically. It involves using technology to harass, intimidate, or humiliate individuals or groups in global information systems. The risk of cyberbullying is high in the metaverse, where users are often anonymous. Therefore, it is crucial to establish a safer and more respectful culture within the metaverse to detect and prevent such incidents from happening.
+Keywords: Cyberbullying; Global Information Systems; Metaverse
+
+Prabhat Kumar, Danish Javeed, A.K.M. Najmul Islam, Xin (Robert) Luo,
+DeepSecure: A computational design science approach for interpretable threat hunting in cybersecurity decision making,
+Decision Support Systems,
+Volume 188,
+2025,
+114351,
+ISSN 0167-9236,
+https://doi.org/10.1016/j.dss.2024.114351.
+(https://www.sciencedirect.com/science/article/pii/S0167923624001842)
+Abstract: Businesses and industries are placing a greater emphasis on information systems for cybersecurity decision-making due to the rising cybersecurity threat landscape and the critical need to protect their digital assets. Threat hunting provides a data-driven and proactive approach to cybersecurity, enabling organizations to efficiently detect, analyze, and respond to cyber threats in real-time. Despite playing a crucial role, these systems face several obstacles, including the manual analysis of technical threat intelligence, the non-Gaussian nature of real-world data, the high rate of false positives produced during threat hunting, and the lack of interpretation and justification for these complex models. This article adopts the computational design science paradigm to develop a novel IT artifact for threat-hunting named DeepSecure. First, to automatically extract latent patterns from multivariate time series datasets, we propose a dynamic vector quantized variational autoencoder technique. Second, a multiscale hierarchical attention bi-directional gated recurrent unit-based threat-hunting mechanism is designed. Finally, we provide the visualization of attention scores to aid in model interpretation. We evaluate the DeepSecure against state-of-the-art benchmarks on two publicly available datasets, namely, ToN-IoT and CSE-CIC-IDS2018. The experimental evaluation proves that our model can efficiently identify threat types. Beyond demonstrating practical utility, the proposed framework can help address the lack of interpretation and justification for complex models in cyber threat detection and will allow organizations to respond to potential security incidents quickly.
+Keywords: Cybersecurity; Computational design science; Deep learning; Threat hunting
+
+Wendy Burke, Andrew Stranieri, Taiwo Oseni,
+From Dis-empowerment to empowerment: Crafting a healthcare cybersecurity self-assessment,
+Computers & Security,
+Volume 148,
+2025,
+104148,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104148.
+(https://www.sciencedirect.com/science/article/pii/S016740482400453X)
+Abstract: Due to the valuable and sensitive nature of its data, the Australian healthcare sector is increasingly targeted by cyberattacks. Existing cybersecurity evaluation methods often lack the specificity required to address the unique vulnerabilities within this sector, especially in terms of engaging stakeholders and fostering a proactive security culture. These evaluations often overlook psychological empowerment, which enhances individuals’ confidence in managing cybersecurity. This study aims to develop a tailored cybersecurity self-assessment index for the Australian healthcare system. It will focus on enhancing psychological empowerment alongside technical assessments to improve overall sector resilience against cyber threats. Using a design science research approach, the index was developed using expert reviews, online surveys, and in-depth interviews with key stakeholders, including healthcare providers, consumers, and government entities. This iterative process involved identifying gaps in existing cybersecurity measures and designing an index to address technical and human factors. The index’s evaluation through a pilot study revealed that it effectively raised awareness and empowered individuals within the healthcare sector to take ownership of cybersecurity practices. Participants reported increased confidence in managing cybersecurity risks and found the index’s actionable recommendations helpful in improving their security posture. However, challenges related to its applicability across diverse healthcare environments and regulatory constraints were identified. The Australian Healthcare Cybersecurity Self-Assessment Index shows promise as a tool for strengthening cybersecurity in the healthcare sector by integrating psychological empowerment with technical assessments. Further research is needed to refine the tool, incorporate quantitative data, and explore its scalability across different healthcare settings and global applications.
+Keywords: Computer security; Healthcare; Psychological empowerment; Self-assessment; Risk assessment; Security culture; Security tools
+
+Assion Lawson-body, Jeremy Jackson, Verlin Hinsz, Abdou Illia, Laurence Lawson-body,
+Cybersecurity and Social Media Networks for Donations:,
+Journal of Organizational and End User Computing,
+Volume 35, Issue 1,
+2023,
+,
+ISSN 1546-2234,
+https://doi.org/10.4018/JOEUC.332062.
+(https://www.sciencedirect.com/science/article/pii/S1546223423000291)
+Abstract: ABSTRACT
+Previous studies have focused on the impact of the theory of reasoned action (TRA)'s components on the behavioral intention to donate more. However, whether the mediation roles of social media-presence and cybersecurity affect this impact is unclear. This paper extends the TRA with trust, commitment, and loyalty to explore the integration of cybersecurity and social media-presence into the behavioral intention to donate more. Data were collected from 315 donors to nonprofit organizations and analyzed using partial least squared (PLS) methods. The results indicate that social media-presence positively influences the donor commitment towards the behavioral intention to donate more. However, social media-presence does not increase donor trust and loyalty toward the behavioral intention to donate more. Furthermore, cybersecurity increases donor trust and loyalty toward the behavioral intention to donate more. However, cybersecurity does not influence donor commitment toward the behavioral intention to donate more. Theoretical and practical contributions are offered.
+Keywords: Cybersecurity; Donor Commitment; Donor Loyalty; Donor Trust; Social Media Networks; Theory of Reasoned Action
+
+Huaqun Guo, Xingjie Yu,
+A survey on blockchain technology and its security,
+Blockchain: Research and Applications,
+Volume 3, Issue 2,
+2022,
+100067,
+ISSN 2096-7209,
+https://doi.org/10.1016/j.bcra.2022.100067.
+(https://www.sciencedirect.com/science/article/pii/S2096720922000070)
+Abstract: Blockchain is a technology that has desirable features of decentralization, autonomy, integrity, immutability, verification, fault-tolerance, anonymity, auditability, and transparency. In this paper, we first carry out a deeper survey about blockchain technology, especially its history, consensus algorithms' quantitative comparisons, details of cryptography in terms of public key cryptography, Zero-Knowledge Proofs, and hash functions used in the blockchain, and the comprehensive list of blockchain applications. Further, the security of blockchain itself is a focus in this paper. In particular, we assess the blockchain security from risk analysis to derive comprehensive blockchain security risk categories, analyze the real attacks and bugs against blockchain, and summarize the recently developed security measures on blockchain. Finally, the challenges and research trends are presented to achieve more scalable and securer blockchain systems for the massive deployments.
+Keywords: Blockchain; Consensus algorithm; Smart contract; Risk; Blockchain security
+
+Brooke Kidmose,
+A review of smart vehicles in smart cities: Dangers, impacts, and the threat landscape,
+Vehicular Communications,
+Volume 51,
+2025,
+100871,
+ISSN 2214-2096,
+https://doi.org/10.1016/j.vehcom.2024.100871.
+(https://www.sciencedirect.com/science/article/pii/S2214209624001463)
+Abstract: The humble, mechanical automobile has gradually evolved into our modern connected and autonomous vehicles (CAVs)—also known as “smart vehicles.” Similarly, our cities are gradually developing into “smart cities,” where municipal services from transportation networks to utilities to recycling to law enforcement are integrated. The idea, with both smart vehicles and smart cities, is that more data leads to better, more informed decisions. Smart vehicles and smart cities would acquire data from their own equipment (e.g., cameras, sensors) and from their connections—e.g., connections to fellow smart vehicles, to road-side infrastructure, to smart transportation systems (STSs), etc. Unfortunately, the paradigm of smart vehicles in smart cities is rife with danger and ripe for misuse. One vulnerable system or service could become an attacker's entry point, facilitating access to every connected vehicle, device, etc. Worse, smart vehicles and smart cities are inherently cyber-physical; a cyberattack can have physical consequences, including destruction of infrastructure and loss of life. Lastly, to leverage all the benefits of smart vehicles in smart cities, we would need to accept exorbitant levels of data collection and surveillance, which, in the absence of ironclad privacy protections, could lead to total lack of privacy. In this work, we define the automotive context—i.e., smart vehicles—within the larger context of smart cities as our threat landscape. Then, we enumerate and describe all of the (1) threats, (2) attack surfaces & targets, (3) areas of concern (indirect vulnerabilities & threats), and (4) impacts of smart vehicles in smart cities. Our objective is to demonstrate that the dangers are real and imminent—in the hope that they will be addressed before an attack on the “smart vehicles in smart cities” paradigm results in loss of life.
+Keywords: Automotive; Connected and autonomous vehicle; Smart transportation system; Smart city; Cybersecurity; Threat landscape
+
+Uddagiri Sirisha, Chanumolu Kiran Kumar, Sujatha Canavoy Narahari, Parvathaneni Naga Srinivasu,
+An Iterative PRISMA Review of GAN Models for Image Processing, Medical Diagnosis, and Network Security,
+Computers, Materials and Continua,
+Volume 82, Issue 2,
+2025,
+Pages 1757-1810,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.059715.
+(https://www.sciencedirect.com/science/article/pii/S1546221825001389)
+Abstract: The growing spectrum of Generative Adversarial Network (GAN) applications in medical imaging, cyber security, data augmentation, and the field of remote sensing tasks necessitate a sharp spike in the criticality of review of Generative Adversarial Networks. Earlier reviews that targeted reviewing certain architecture of the GAN or emphasizing a specific application-oriented area have done so in a narrow spirit and lacked the systematic comparative analysis of the models’ performance metrics. Numerous reviews do not apply standardized frameworks, showing gaps in the efficiency evaluation of GANs, training stability, and suitability for specific tasks. In this work, a systemic review of GAN models using the PRISMA framework is developed in detail to fill the gap by structurally evaluating GAN architectures. A wide variety of GAN models have been discussed in this review, starting from the basic Conditional GAN, Wasserstein GAN, and Deep Convolutional GAN, and have gone down to many specialized models, such as EVAGAN, FCGAN, and SIF-GAN, for different applications across various domains like fault diagnosis, network security, medical imaging, and image segmentation. The PRISMA methodology systematically filters relevant studies by inclusion and exclusion criteria to ensure transparency and replicability in the review process. Hence, all models are assessed relative to specific performance metrics such as accuracy, stability, and computational efficiency. There are multiple benefits to using the PRISMA approach in this setup. Not only does this help in finding optimal models suitable for various applications, but it also provides an explicit framework for comparing GAN performance. In addition to this, diverse types of GAN are included to ensure a comprehensive view of the state-of-the-art techniques. This work is essential not only in terms of its result but also because it guides the direction of future research by pinpointing which types of applications require some GAN architectures, works to improve specific task model selection, and points out areas for further research on the development and application of GANs.
+Keywords: GAN; CGAN; WGAN; DCGAN; image analysis
+
+Nestor X. Arreaga, Genessis M. Enriquez, Sara Blanc, Rebeca Estrada,
+Security Vulnerability Analysis for IoT Devices Raspberry Pi using PENTEST,
+Procedia Computer Science,
+Volume 224,
+2023,
+Pages 223-230,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2023.09.031.
+(https://www.sciencedirect.com/science/article/pii/S1877050923010785)
+Abstract: IoT device security is vital due to their involvement in collecting sensitive information from our environment. This study proves that IoT devices lack a defense mechanism to identify malicious or virus-infected files, making them vulnerable to various attacks. To test this, three different attacks (Man In The Middle, Backdoor, and Denial of Service (DoS)) were performed on a Raspberry Pi device using virtual machines. A comparison was made of the time taken to execute the attacks on the Raspberry Pi device versus the same attacks on a virtual machine with the Windows 10 operating system. The study shows that the Raspberry Pi with the Raspbian operating system is breached quicker than the Windows 10 operating system since it lacks a built-in software system to detect viruses or intrusions. The attacker takes 1 second to execute the Man In The Middle and backdoor attacks, whereas it takes 60 seconds for the Denial of Service (DoS) attack.
+Keywords: IoT; Vulnerabilities; MITM; DoS; Raspberry Pi; Backdoor
+
+Saowakhon Nookhao, Supaporn Kiattisin, Vipa Thananant,
+The role of technology readiness motivators, positive and negative impact toward smart farming technology adoption: Insight from Thai farmers,
+International Journal of Information Management Data Insights,
+Volume 5, Issue 2,
+2025,
+100380,
+ISSN 2667-0968,
+https://doi.org/10.1016/j.jjimei.2025.100380.
+(https://www.sciencedirect.com/science/article/pii/S2667096825000618)
+Abstract: Smart farming technology (SFT) supports agriculture 4.0, driving the achievement of sustainable development goals to ensure food security while combating climate change. This study examines the role of motivators and its direct and indirect impacts on SFT acceptance in Thailand. Data were collected from 400 Thai farmers using a questionnaire and analyzes by Structural Equation Model. The study found that farmers with positive attitudes and an innovative mindset are more likely to accept SFT, with an indirect influence through perceived ease of use and perceived usefulness, which act as mediating variables. In terms of direct influence, perceived usefulness has the highest positive direct influence, while perceived cost has the highest negative direct influence on the adoption of SFT by Thai farmers. The results will be beneficial for government agencies and relevant organizations involved in the development of sustainable smart agriculture, particularly for developing countries with agricultural contexts similar to Thailand.
+Keywords: Precision agriculture; Sustainable development; Smart farming; Technology readiness; Technology acceptance
+
+Nisha Rawindaran, Ambikesh Jayal, Edmond Prakash, Chaminda Hewage,
+Perspective of small and medium enterprise (SME's) and their relationship with government in overcoming cybersecurity challenges and barriers in Wales,
+International Journal of Information Management Data Insights,
+Volume 3, Issue 2,
+2023,
+100191,
+ISSN 2667-0968,
+https://doi.org/10.1016/j.jjimei.2023.100191.
+(https://www.sciencedirect.com/science/article/pii/S2667096823000381)
+Abstract: Small and medium enterprises (SMEs) have adapted their working methods in response to cyber threats, including security checks on internet-connected devices and securing social media accounts. To safeguard their data, SMEs are increasingly adopting intelligent software packages, despite the additional costs and need for skilled personnel. This study examines the perspectives of SMEs in Wales regarding their collaboration with the government to overcome cybersecurity challenges. Through qualitative research involving 34 SMEs, the study explores current cybersecurity practices, challenges faced, and interactions with government agencies. Wales, with its thriving economy and significant number of SMEs, provides a suitable context for the research. The findings will shed light on barriers and challenges encountered by SMEs in implementing effective cybersecurity measures, while also examining their perceptions of government agency involvement. By contributing insights to SME cybersecurity and government policy, the study aims to enhance government initiatives in supporting SMEs to tackle cybersecurity challenges effectively.
+Keywords: Cybersecurity; SMEs; Government Policy; Small Medium Enterprise (SME); Cyber Awareness; Qualitative Research; NVIVO; Wales
+
+Samah Alshathri, Fatma M. Talaat, Aida A. Nasr,
+A New Reliable System For Managing Virtual Cloud Network,
+Computers, Materials and Continua,
+Volume 73, Issue 3,
+2022,
+Pages 5863-5885,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2022.026547.
+(https://www.sciencedirect.com/science/article/pii/S154622182200008X)
+Abstract: Virtual cloud network (VCN) usage is popular today among large and small organizations due to its safety and money-saving. Moreover, it makes all resources in the company work as one unit. VCN also facilitates sharing of files and applications without effort. However, cloud providers face many issues in managing the VCN on cloud computing including these issues: Power consumption, network failures, and data availability. These issues often occur due to overloaded and unbalanced load tasks. In this paper, we propose a new automatic system to manage VCN for executing the workflow. The new system called Multi-User Hybrid Scheduling (MUSH) can solve running issues and save power during workflow execution. It consists of three phases: Initialization, virtual machine allocation, and task scheduling algorithms. The MUSH system focuses on the execution of the workflow with deadline constraints. Moreover, it considers the utilization of virtual machines. The new system can save makespan and increase the throughput of the execution operation.
+Keywords: Virtual network; scheduling; reliability; VM allocation; cloud computing
+
+Ahmed Al-Adaileh, Mousa Al-Kfairy, Mohammad Tubishat, Omar Alfandi,
+A sentiment analysis approach for understanding users’ perception of metaverse marketplace,
+Intelligent Systems with Applications,
+Volume 22,
+2024,
+200362,
+ISSN 2667-3053,
+https://doi.org/10.1016/j.iswa.2024.200362.
+(https://www.sciencedirect.com/science/article/pii/S2667305324000383)
+Abstract: This research explores the user perceptions of the Metaverse Marketplace, analyzing a substantial dataset of over 860,000 Twitter posts through sentiment analysis and topic modeling techniques. The study aims to uncover the driving factors behind user engagement and sentiment in this novel digital trading space. Key findings highlight a predominantly positive user sentiment, with significant enthusiasm for the marketplace's revenue generation and entertainment potential, particularly within the gaming sector. Users express appreciation for the innovative opportunities the Metaverse Marketplace offers for artists, designers, and traders in handling and trading digital assets. This positive outlook is tempered by notable concerns regarding security and privacy within the Metaverse, pointing to a critical area for development and assurance. The study also reveals a substantial neutral sentiment, reflecting users’ cautious but interested stance, particularly regarding the marketplace's role in investment and passive income opportunities. This balanced view underscores the evolving nature of user perceptions in this emerging field. Theoretically, the research enriches the discourse on technology adoption, particularly in virtual environments, by highlighting perceived benefits and enjoyment as significant adoption drivers. These insights are invaluable for stakeholders in the Metaverse Marketplace, guiding the development of more secure, engaging, and user-friendly platforms. While providing a pioneering perspective on Metaverse user perceptions, the study acknowledges its limitation to Twitter data, suggesting the need for broader research methodologies for a more holistic understanding.
+Keywords: Metaverse marketplaces; Sentiment analysis; Users’ perception; Security and privacy; Trust; Perceived enjoyment; Social influence
+
+Khaled Shaalan, Samhaa R. El-Beltagy,
+Preface,
+Procedia Computer Science,
+Volume 189,
+2021,
+Pages 1-2,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.05.064.
+(https://www.sciencedirect.com/science/article/pii/S1877050921011492)
+Abstract:  
+
+Mohd Javaid, Abid Haleem, Ravi Pratap Singh, Shahbaz Khan, Rajiv Suman,
+An extensive study on Internet of Behavior (IoB) enabled Healthcare-Systems: Features, facilitators, and challenges,
+BenchCouncil Transactions on Benchmarks, Standards and Evaluations,
+Volume 2, Issue 4,
+2022,
+100085,
+ISSN 2772-4859,
+https://doi.org/10.1016/j.tbench.2023.100085.
+(https://www.sciencedirect.com/science/article/pii/S2772485923000029)
+Abstract: The Internet of Behaviour (IoB) is an effort to dissect behavioural patterns as explained by data collection. IoB is an extension of the Internet of Things (IoT). Therefore, both are anticipated to experience exponential growth in the upcoming years. Healthcare firms have many opportunities to employ IoB to provide individualised services and anticipate patients’ behaviour. As behaviour and analysis are closely related to psychology, many techniques exist to collect relevant data. The IoB improves the doctor’s and patient’s experience. As IoT and IoB are interconnected, IoB technology collects and analyses data depending on user activity. These offer a practical technique for developing real-time remote health monitoring systems. This technology aids in the optimisation of auto insurance premiums in the healthcare sector. It tries to alter patient behaviour in order to improve the treatment process. IoB has applications in various areas, including retail and entertainment, and has the potential to change the marketing sector significantly. This technology is helpful for the appropriate analysis and comprehension of behavioural data used for creating valuable services for treatment. The primary purpose of this paper is to study IoB and its need for healthcare. The working process structure and features of IoB for the healthcare domain are studied. This paper further identifies and analyses the significant applications of IoB for healthcare. In the future, IoB technologies will give us a higher quality of life and well-being. IoB is the ideal fusion of technology, data analytics, and behavioural science. This will help healthcare professionals collect data and analyse the patient’s behaviours for an efficient treatment process. The IoB will be the digital ecosystem’s intelligence in a few years.
+Keywords: Internet of Behavior (IoB); Healthcare; Patient; Behaviour
+
+Olufisayo S. Ekundayo, Absalom E. Ezugwu,
+Deep learning: Historical overview from inception to actualization, models, applications and future trends,
+Applied Soft Computing,
+Volume 181,
+2025,
+113378,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2025.113378.
+(https://www.sciencedirect.com/science/article/pii/S1568494625006891)
+Abstract: Deep learning stands at the forefront of contemporary machine learning techniques and is well-known for its outstanding predictive accuracy, adaptability to data variability, and remarkable ability to generalize across diverse domains. These attributes have spurred rapid progress and the emergence of novel iterations within the discipline. Yet, this swift evolution often obscures the foundational breakthroughs, with even trailblazing researchers at risk of fading into obscurity despite their seminal contributions. This study aims to provide a historical narrative of deep learning, tracing its origins from the cybernetic era to its current state-of-the-art status. We critically examine the contributions of individual pioneer scholars who have profoundly influenced the development of deep neural networks under the taxonomy of supervised, unsupervised, and reinforcement learning. Furthermore, the study also discusses the trending deep neural network architectures, explaining their operational principles, confronting associated challenges, exploring real-world applications, and outlining potential future trajectories that could offer a starting point for aspiring researchers in the field.
+Keywords: Deep learning; History; Supervised learning; Unsupervised learning; Reinforcement learning; Self-supervise learning; Neural networks
+
+Tieguang Xu,
+Ethical Boundary Between Network Security and Personal Privacy in the Era of Big Data,
+International Journal of Information Security and Privacy,
+Volume 19, Issue 1,
+2025,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.384489.
+(https://www.sciencedirect.com/science/article/pii/S1930165025000093)
+Abstract: ABSTRACT
+In the era of big data, the balance between network security and personal privacy has become a key issue. This paper analyzes the new connotation and threat of network security, and discusses the ethical conflict between network security and personal privacy. Then it puts forward four principles to determine the ethical boundary. Finally, the guarantee mechanism is constructed from the aspects of perfecting laws and regulations, applying technological innovation, enhancing the awareness of ethical education, and self-discipline supervision and management in the industry. Taking the new power tram enterprises as an example, it is emphasized that enterprises should pay attention to balance and establish a standardized mechanism to eliminate the risk of conflict and realize the harmonious development of digital society.
+Keywords: Big Data; Network Security; Personal Privacy; Ethical Boundary
+
+Yan Zhang,
+Impact of perceived privacy and security in the TAM model: The perceived trust as the mediated factors,
+International Journal of Information Management Data Insights,
+Volume 4, Issue 2,
+2024,
+100270,
+ISSN 2667-0968,
+https://doi.org/10.1016/j.jjimei.2024.100270.
+(https://www.sciencedirect.com/science/article/pii/S2667096824000594)
+Abstract: Purpose
+Scholarly literature and industrial evidence imply how to improve face recognition technology. However, given the relative novelty of the influence on consumers' (users) emotions and behavior, little research has been undertaken on this issue. Hence, this paper aims to check the perceived role of privacy and security in behavioral intention in face recognition. As the mediated factor, we consider the impact of perceived privacy and perceived security on behavioral intention by trust, perceived ease of use, and perceived usefulness.
+Findings
+The results indicated that all the hypotheses are supported except for the effect of perceived privacy on trust
+Originality/value
+This paper analyzes the effect of perceived privacy and perceived security on behavioral intention in face recognition based on the Technology Acceptance Model (TAM), which has not been investigated thoroughly in the context of face recognition. Future research suggests using different samples or methods to test the stability of the results on these variables.
+Keywords: Face recognition; Trust; Perceived privacy; Perceived security; Behavioral intention
+
+Muhammad Umar Nasir, Omar Kassem Khalil, Karamath Ateeq, Bassam SaleemAllah Almogadwy, Muhammad Adnan Khan, Muhammad Hasnain Azam, Khan Muhammad Adnan,
+Federated Machine Learning Based Fetal Health Prediction Empowered with Bio-Signal Cardiotocography,
+Computers, Materials and Continua,
+Volume 78, Issue 3,
+2024,
+Pages 3303-3321,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.048035.
+(https://www.sciencedirect.com/science/article/pii/S1546221824003345)
+Abstract: Cardiotocography measures the fetal heart rate in the fetus during pregnancy to ensure physical health because cardiotocography gives data about fetal heart rate and uterine shrinkages which is very beneficial to detect whether the fetus is normal or suspect or pathologic. Various cardiotocography measures infer wrongly and give wrong predictions because of human error. The traditional way of reading the cardiotocography measures is the time taken and belongs to numerous human errors as well. Fetal condition is very important to measure at numerous stages and give proper medications to the fetus for its well-being. In the current period Machine learning (ML) is a well-known classification strategy used in the biomedical field on various issues because ML is very fast and gives appropriate results that are better than traditional results. ML techniques play a pivotal role in detecting fetal disease in its early stages. This research article uses Federated machine learning (FML) and ML techniques to classify the condition of the fetus. This study proposed a model for the detection of bio-signal cardiotocography that uses FML and ML techniques to train and test the data. So, the proposed model of FML used numerous data preprocessing techniques to overcome data deficiency and achieves 99.06% and 0.94% of prediction accuracy and misprediction rate, respectively, and parallel the proposed model applying K-nearest neighbor (KNN) and achieves 82.93% and 17.07% of prediction accuracy and misprediction accuracy, respectively. So, by comparing both models FML outperformed the KNN technique and achieved the best and most appropriate prediction results as compared with previous studies the proposed study achieves the best and most accurate results.
+Keywords: Cardiotocography; ML; FML; fetal disease; bio-signal
+
+Thaer Slaibi, Naghmeh Ivaki, Marco Vieira,
+IoT security assessment: A systematic literature review,
+Journal of Systems and Software,
+Volume 237,
+2026,
+112833,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2026.112833.
+(https://www.sciencedirect.com/science/article/pii/S0164121226000671)
+Abstract: The Internet of Things (IoT) has rapidly expanded across multiple sectors, exposing significant opportunities but also raising important concerns. This rapid growth has raised concerns about the security of IoT devices and the protection of the large volumes of data they collect, transmit, store, and process. Numerous large-scale attacks on IoT systems underscore the need for security measures, as well as comprehensive security assessments and benchmarking methods to verify and validate these systems. We conduct a Systematic Literature Review (SLR) to analyze previous studies, methodologies, and tools used to assess and benchmark the security of IoT systems, and to identify critical challenges and gaps in the existing literature. As a result, we highlight that, due to their complexity, IoT systems lack a comprehensive security framework that covers all layers and their security concerns. Despite awareness of known vulnerabilities, there is a lack of best practices, tools, and techniques to prevent, detect, and mitigate threats effectively. The absence of standardized security benchmarks complicates the evaluation and comparison of the solutions. There is also limited alignment with emerging standards such as ISO/IEC 27,402 and SESIP. Finally, it is noteworthy that IoT gateway security remains unexplored despite its critical role in IoT ecosystems. CCS Concepts: • Computer systems organization  →  Embedded systems; Redundancy; Robotics; • Networks  →  Network reliability.
+Keywords: Internet of Things (IoT); IoT Gateway; Security assessment; Security benchmark
+
+Mathew Nicho, Christopher D. McDermott, Hussein Fakhry, Shini Girija,
+A System Dynamics Approach to Evaluate Advanced Persistent Threat Vectors,
+International Journal of Information Security and Privacy,
+Volume 17, Issue 1,
+2023,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.324064.
+(https://www.sciencedirect.com/science/article/pii/S193016502300002X)
+Abstract: ABSTRACT
+Cyber-attacks targeting high-profile entities are focused, persistent, and employ common vectors with varying levels of sophistication to exploit social-technical vulnerabilities. Advanced persistent threats (APTs) deploy zero-day malware against such targets to gain entry through multiple security layers, exploiting the dynamic interplay of vulnerabilities in the target network. System dynamics (SD) offers an alternative approach to analyze non-linear, complex, and dynamic social-technical systems. This research applied SD to three high-profile APT attacks - Equifax, Carphone, and Zomato - to identify and simulate socio-technical variables leading to breaches. By modeling APTs using SD, managers can evaluate threats, predict attacks, and reduce damage by mitigating specific socio-technical cues. This study provides valuable insights into the dynamics of cyber threats, making it the first to apply SD to APTs.
+Keywords: Advanced Persistent Threats; Cyberattacks; Cyberthreats; Data breach; Systems dynamics
+
+Abeer Iftikhar, Kashif Naseer Qureshi, Muhammad Shiraz, Saleh Albahli,
+Security, trust and privacy risks, responses, and solutions for high-speed smart cities networks: A systematic literature review,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 35, Issue 9,
+2023,
+101788,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2023.101788.
+(https://www.sciencedirect.com/science/article/pii/S1319157823003427)
+Abstract: High-speed networks are utilized to satisfy user demands by using cloud and edge services. Due to the heterogeneous nature of these networks, security, trust, and privacy are the significant challenges for these networks. These networks are vulnerable to various security threats, lack of trustworthy devices, and user privacy concerns due to architectural complexities, diversity of protocols, and dynamic network topologies. This Systematic Literature Review (SLR) explores these networks in terms of technologies, edge and cloud services, security, trust and privacy concerns. Torress-Carrion methodology is used as a guideline to conduct this review to find the recent security, trust and privacy concerns. The attacks related to each area and their solutions are discussed to evaluate their strengths and weaknesses. The various existing technologies explore like Blockchain, encryption, hashing, and fuzzy logic. In addition, the trust evaluation and user privacy provision techniques are also discuss. This SLR also explores the methods designed for different communication layers against the various multilingual passive/active attacks like Sybil, Denial of Service (DoS), Distributed Denial of Service (DDoS), and Man in the Middle (MITM). This SLR will provide a direction to new researchers in the field of security, trust, and privacy to design more efficient and effective solutions to deal with new security challenges.
+Keywords: Security; Privacy; Trust; Standards; Threats; Countermeasures; Edge computing; High-speed networks; Smart cities
+
+Wei Tang, Hui Yang, Jinxiu Pi, Chun Wang,
+Network virus propagation and security situation awareness based on Hidden Markov Model,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 35, Issue 10,
+2023,
+101840,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2023.101840.
+(https://www.sciencedirect.com/science/article/pii/S1319157823003944)
+Abstract: The security situation of the network is determined by the observation state and hidden state of a complex virus system. To analyze the relationship between the two states and evaluate the trends in the security situation of the system, we construct a new model for security situation awareness based on Hidden Markov Model (HMM). Firstly, the paper examines the impact of virus propagation on network security and proposes a new SIR (Susceptible–Infected–Recovered) virus propagation model on scale-free networks. Secondly, we construct a Hidden Markov Model for network security, and this model designs and utilizes the Forward Algorithm and Viterbi Algorithm to assess the security status of epidemic networks. Finally, we ascertain the effectiveness of the model and algorithms through model examples and simulation experiments. The results show that the proposed algorithm is highly efficient in analyzing the security of virus systems and has great application value in predicting the security trends of networks.
+Keywords: Network virus; SIR model; Security situation; HMM; Evaluation algorithm
+
+Stefan Rass, Sandra König, Jasmin Wachter, Víctor Mayoral-Vilches, Emmanouil Panaousis,
+Game-theoretic APT defense: An experimental study on robotics,
+Computers & Security,
+Volume 132,
+2023,
+103328,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103328.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002389)
+Abstract: This paper proposes a novel game-theoretic framework for defending against Advanced Persistent Threats (APTs). It applies the original Cut-The-Rope model into an experimental study extending the previously studied attacker movements beyond the Poisson distribution to a realistic set of attack actions. More importantly, it demonstrates the value of this framework on an experimental study of an APT defense game on attack graphs, which lets a security officer establish an optimized defense policy against stealthy intrusions. The security model and algorithm under study is designed for practical use with attack graphs as threat models, possibly including vulnerability information if available. The game-theoretic optimization delivers a proactive defense policy under the following assumptions or requirements: first, we do not need to assume that the system is, or has been, clean from adversaries at any time. At the moment when the defender computes the defense policy, the attacker is assumed to already be in the system (also having penetrated it until an unknown depth). Second, the defender does not rely on any signaling or other indicators of adversarial activity, nor is there a reliable feedback mechanism to tell the defender if its actions were successful or not. Third, the model can use information on exploits, such as Common Vulnerabilities and Exposures (CVE) numbers, to refine the defense game, but can also operate without such information. We corroborate our findings on publicly documented attack graphs from the robotics domain; without and with CVE information. We run experiments against two different types of defense regimes, and compare the results against an intuitive baseline defense heuristic. The results show that the optimized defense strongly outperforms simple heuristics, like taking the shortest or easiest attack paths.
+Keywords: Cyber security; Cyber risk; Advanced persistent threats; Cyber physical system; Attack graph; Attack tree; Game-theory; Stealthy intrusion; Attacker-defender games
+
+Sunil Chaudhary, Vasileios Gkioulos, Sokratis Katsikas,
+A quest for research and knowledge gaps in cybersecurity awareness for small and medium-sized enterprises,
+Computer Science Review,
+Volume 50,
+2023,
+100592,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2023.100592.
+(https://www.sciencedirect.com/science/article/pii/S157401372300059X)
+Abstract: The proliferation of information and communication technologies in enterprises enables them to develop new business models and enhance their operational and commercial activities. Nevertheless, this practice also introduces new cybersecurity risks and vulnerabilities. This may not be an issue for large organizations with the resources and mature cybersecurity programs in place; the situation with small and medium-sized enterprises (SMEs) is different since they often lack the resources, expertise, and incentives to prioritize cybersecurity. In such cases, cybersecurity awareness can be a critical component of cyberdefense. However, research studies dealing with cybersecurity awareness or related domains exclusively for SMEs are rare, indicating a pressing need for research addressing the cybersecurity awareness requirements of SMEs. Prior to that, though, it is crucial to identify which aspects of cybersecurity awareness require further research in order to adapt or conform to the needs of SMEs. In this study, we conducted a systematic literature review that focused on cybersecurity awareness, prioritizing those performed with a particular focus on SMEs. The study seeks to analyze and evaluate such studies primarily to determine knowledge and research gaps in the cybersecurity awareness field for SMEs, thus providing a direction for future research.
+Keywords: Cybersecurity awareness; Small and medium-sized enterprises; Systematic literature review; Research and knowledge gaps
+
+Sidahmed Benabderrahmane, Ngoc Hoang, Petko Valtchev, James Cheney, Talal Rahwan,
+Hack me if you can: Aggregating autoencoders for countering persistent access threats within highly imbalanced data,
+Future Generation Computer Systems,
+Volume 160,
+2024,
+Pages 926-941,
+ISSN 0167-739X,
+https://doi.org/10.1016/j.future.2024.06.050.
+(https://www.sciencedirect.com/science/article/pii/S0167739X24003479)
+Abstract: Advanced Persistent Threats (APTs) are sophisticated, targeted cyberattacks designed to gain unauthorized access to systems and remain undetected for extended periods. To evade detection, APT cyberattacks deceive defense layers with breaches and exploits, thereby complicating exposure by traditional anomaly detection-based security methods. The challenge of detecting APTs with machine learning is compounded by the rarity of relevant datasets and the significant imbalance in the data, which makes the detection process highly burdensome. We present AE-APT, a deep learning-based tool for APT detection that features a family of AutoEncoder methods ranging from a basic one to a Transformer-based one. We evaluated our tool on a suite of provenance trace databases produced by the DARPA Transparent Computing program, where APT-like attacks constitute as little as 0.004% of the data. The datasets span multiple operating systems, including Android, Linux, BSD, and Windows, and cover two attack scenarios. The outcomes showed that AE-APT has significantly higher detection rates compared to its competitors, indicating superior performance in detecting and ranking anomalies. Data and code: https://github.com/ae-apt/AE-APT.
+Keywords: Anomaly detection; Attention mechanism; Transformers; Deep learning; Cyber-security; Advanced persistent threats
+
+Danish Javeed, Muhammad Shahid Saeed, Ijaz Ahmad, Muhammad Adil, Prabhat Kumar, A.K.M. Najmul Islam,
+Quantum-empowered federated learning and 6G wireless networks for IoT security: Concept, challenges and future directions,
+Future Generation Computer Systems,
+Volume 160,
+2024,
+Pages 577-597,
+ISSN 0167-739X,
+https://doi.org/10.1016/j.future.2024.06.023.
+(https://www.sciencedirect.com/science/article/pii/S0167739X24003236)
+Abstract: The Internet of Things (IoT) has revolutionized various sectors by enabling seamless device interaction. However, the proliferation of IoT devices has also raised significant security and privacy concerns. Traditional security measures often fail to address these concerns due to the unique characteristics of IoT networks, such as heterogeneity, scalability, and resource constraints. This survey paper adopts a thematic exploration approach for a comprehensive analysis to investigate the convergence of quantum computing, federated learning, and 6G wireless networks. This novel intersection is explored to significantly improve security and privacy within the IoT ecosystem. Quantum computing can enhance encryption algorithms to make IoT data more secure for intelligent IoT applications. Federated learning, a decentralized machine learning approach, allows IoT devices to learn a shared model while keeping all the training data on the original device, thereby enhancing privacy. This synergy becomes even more crucial when integrated with the high-speed, low-latency capabilities of 6G networks, which can facilitate real-time, secure data processing and communication among many IoT devices. Second, we discuss the latest developments, offering an up-to-date overview of advanced solutions, available datasets, and key performance metrics and summarizing the vital insights, challenges, and trends in securing IoT systems. Third, we design a conceptual framework for integrating quantum computing in federated learning, adapted for 6G networks. Finally, we highlight the future advancements in quantum technologies and 6G networks and summarize the implications for IoT security, paving the way for researchers and practitioners in the field of IoT security.
+Keywords: Federated learning; Cyber threats; Internet of Things; Privacy; Security; Quantum computing; Wireless networks; 6G
+
+Friederikos Fotis,
+Economic Impact of Cyber Attacks and Effective Cyber Risk Management Strategies: A light literature review and case study analysis,
+Procedia Computer Science,
+Volume 251,
+2024,
+Pages 471-478,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.11.135.
+(https://www.sciencedirect.com/science/article/pii/S1877050924033696)
+Abstract: Businesses increasingly rely on digital technologies in the digital age, making them vulnerable to cyberattacks. These attacks, which range from data leaks to ransomware, can cause significant economic damage. Effective cyber risk management strategies that include preventive, reactive, and continuous measures can significantly reduce the risk and impact of such attacks. Norsk Hydro's case study illustrates the importance of a robust incident response plan and continuous improvements in cybersecurity measures. This study examines the economic impact of cyberattacks on organizations and identifies effective cyber risk management strategies that can strengthen organizational resilience. The methodology is based on a light literature review, including scientific and grey literature. It also includes an analysis of a real-world case study: the ransomware attack on Norsk Hydro ASA in 2019. The results show that cyberattacks cause direct costs. Furthermore, this study contributes to the academic discourse on cybersecurity and economic resilience by providing evidence-based insights and practical recommendations for businesses. Companies that invest in comprehensive cyber risk management strategies can ensure economic stability and gain competitive advantage by better managing the complexities of the digital landscape.
+Keywords: Cyber Security; Cyber Threats; Cyber Attacks; Cyber Risk Management; Cyber Risk Strategies; Cyber Resilience; Economic Impact
+
+Akshat Gaurav, Prabin Kumar Panigrahi,
+Analysis of Security Paradigms for Resource and Infrastructure Management in Global Organizations,
+Journal of Global Information Management,
+Volume 31, Issue 2,
+2023,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/jgim.320528.
+(https://www.sciencedirect.com/science/article/pii/S106273752300080X)
+Abstract: ABSTRACT
+There is widespread agreement that information systems are the lifeblood of the global economy, providing businesses with a crucial competitive edge in international markets and giving the world’s governments and corporations of the 21st century the foundation they need to ensure the safety of their citizens and deliver superior services. Despite their importance, information systems face significant risks within and outside of the company. The best security methods can be circumvented by professional hackers, as the complexity of security attacks, the number of vulnerabilities, and the absence of implementation of quality information security management within companies have expanded substantially in recent years. For the sake of this discussion, the authors examine several security paradigms designed by scientists to protect the operations of multinational corporations.
+Keywords:  Cyber Security ;  DDoS ;  Global Organization ;  XSS Information Management 
+
+Muhamad Ainur Rizal, Bambang Setiawan,
+Information Security Awareness Literature Review: Focus Area for Measurement Instruments,
+Procedia Computer Science,
+Volume 234,
+2024,
+Pages 1420-1427,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.03.141.
+(https://www.sciencedirect.com/science/article/pii/S187705092400499X)
+Abstract: A critical factor in information security is information security awareness, that each individual owns. Information security awareness can be increased by measuring individual security awareness in several areas using the Human Aspect of Information Security Questionnaire (HAIS-Q). This article was created to find a focus area used in several studies as a criterion for measuring security awareness. The search for focus areas was carried out using the Systematic Literature Review (SLR) method from several articles in the last five years. The results of this article will facilitate the selection of focus areas in future research on measuring information security awareness.
+Keywords: Information Security Awareness; Human Aspect of Information Security Questionnaire (HAIS-Q); Focus Area
+
+Görkem Giray, Kwabena Ebo Bennin, Ömer Köksal, Önder Babur, Bedir Tekinerdogan,
+On the use of deep learning in software defect prediction,
+Journal of Systems and Software,
+Volume 195,
+2023,
+111537,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2022.111537.
+(https://www.sciencedirect.com/science/article/pii/S0164121222002138)
+Abstract: Context:
+Automated software defect prediction (SDP) methods are increasingly applied, often with the use of machine learning (ML) techniques. Yet, the existing ML-based approaches require manually extracted features, which are cumbersome, time consuming and hardly capture the semantic information reported in bug reporting tools. Deep learning (DL) techniques provide practitioners with the opportunities to automatically extract and learn from more complex and high-dimensional data.
+Objective:
+The purpose of this study is to systematically identify, analyze, summarize, and synthesize the current state of the utilization of DL algorithms for SDP in the literature.
+Method:
+We systematically selected a pool of 102 peer-reviewed studies and then conducted a quantitative and qualitative analysis using the data extracted from these studies.
+Results:
+Main highlights include: (1) most studies applied supervised DL; (2) two third of the studies used metrics as an input to DL algorithms; (3) Convolutional Neural Network is the most frequently used DL algorithm.
+Conclusion:
+Based on our findings, we propose to (1) develop more comprehensive DL approaches that automatically capture the needed features; (2) use diverse software artifacts other than source code; (3) adopt data augmentation techniques to tackle the class imbalance problem; (4) publish replication packages.
+Keywords: Software defect prediction; Deep learning; Quality assurance; Systematic literature review
+
+E Kasthuri, S. Subbulakshmi, Rajasree Sreedharan,
+Precaution Chatbot for Epilepsy Patients using Natural Language Processing and Deep Learning Sequential Model,
+Procedia Computer Science,
+Volume 233,
+2024,
+Pages 537-546,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.03.243.
+(https://www.sciencedirect.com/science/article/pii/S1877050924006021)
+Abstract: Epilepsy is a brain disorder that can affect people of all ages which is one of the most common neurological disorders affecting around 50 million individuals. Healthcare Chatbots schedule appointments, respond to patient inquiries, and offer relevant information, freeing medical staff to handle life crises. This paper implements a chatbot for epilepsy patients to increase awareness about epilepsy. Patients may easily access this AI-based healthcare chatbot whenever they have queries regarding precautions to be taken by epilepsy patients. Chatbot uses a rich set of epilepsy-related datasets collected from trusted websites which are preprocessed with NLP techniques to prepare the data for model inputs.DNN, LSTM, and RNN models are created and evaluated to produce answers to user queries related to possible precautions to avoid seizures, safety measures to be taken by patients with seizure history, etc. Evaluation of models shows that the RNN model generates more accurate answers with 94% accuracy. Finally, the epilepsy question answering Chatbot for precaution is concluded with the RNN model.
+Keywords: Epilepsy; Seizure; Chatbot; Natutal Language Processing; LSTM Long short-term memory; Recurrent neural network; Deep neural network
+
+Abdulhameed Adamu, Mohammed Abdullahi, Sahalu Balarabe Junaidu, Ibrahim Hayatu Hassan,
+An hybrid particle swarm optimization with crow search algorithm for feature selection,
+Machine Learning with Applications,
+Volume 6,
+2021,
+100108,
+ISSN 2666-8270,
+https://doi.org/10.1016/j.mlwa.2021.100108.
+(https://www.sciencedirect.com/science/article/pii/S2666827021000542)
+Abstract: The recent advancements in science, engineering, and technology have facilitated huge generation of datasets. These huge datasets contain noisy, redundant, and irrelevant features which negatively affects the performance of classification techniques in machine learning and data mining process. Feature selection is a pre-processing stage for reducing the dimensionality of datasets by selecting the most important attributes while increasing the accuracy of classification at the same time. In this paper, we present a novel hybrid binary version of enhanced chaotic crow search and particle swarm optimization algorithm (ECCSPSOA) to solve feature selection problems. In the proposed ECCSPSOA, in order to navigate the feature space, we hybridized the enhanced version of the CSA algorithm which has a better search strategy and particle swarm optimization (PSO) which is capable of converging into the best global solution in the search field. We further embed opposition-based learning technique in the local search of the hybrid algorithm. The ECCSPSOA was compared using 15 datasets from the UCI repository with four well-known optimization algorithms, such as particle swarm optimization (PSO), binary particle swarm optimization (BPSO), crow search algorithm (CSA), and chaotic crow search algorithm (CCSA). In the experiments with k-Nearest Neighbour (KNN) as a classifier, six different performance metrics were used. To tackle the over-fitting problem, each dataset is divided into training and testing data using K-fold cross-validation. The computational findings demonstrate that the proposed algorithm obtains an average accuracy rate of 89.67 % over 15 datasets, indicating that our technique exceeds state-of-the-art findings in 12 of the 15 datasets studied. Furthermore, the suggested approach outperforms state-of-the-art methods in terms of fitness value and standard deviation, obtaining the lowest value in 13 and 8 of the datasets studied respectively.
+Keywords: Crow search algorithm; Particle swarm optimization; Opposition based learning; Feature selection; Wrapper method
+
+Christopher R Dennis, Christopher S Evans, Kathleen Duckworth, Misty McLawhorn Skinner, John Hanna, Tanya Thompson, Donette Herring, Richard J Medford,
+Resilience in the Face of Disruption: Viewpoint on the CrowdStrike Incident in July 2024,
+JMIR Medical Informatics,
+Volume 13,
+2025,
+,
+ISSN 2291-9694,
+https://doi.org/10.2196/69958.
+(https://www.sciencedirect.com/science/article/pii/S2291969425001863)
+Abstract: In an era where health care is increasingly dependent on digital infrastructure, the resilience of health IT systems has become a cornerstone of patient safety and operational continuity. As cyber threats grow in frequency and sophistication, health care organizations have turned to advanced cybersecurity tools to safeguard their systems. Yet even the most robust defenses can falter. On July 19, 2024, a routine update from a widely used cybersecurity platform triggered a widespread IT disruption. A flawed sensor configuration led to 8647 “blue screen of death” (BSOD) events, with 729 devices requiring manual remediation. What unfolded was not just a technical crisis but a test of organizational agility, collaboration, and resilience. This viewpoint traces the response to that disruption, highlighting the pivotal role of clinical informaticists and the coordinated efforts that enabled a rapid recovery. From the formation of an incident response team to the triage and mitigation of impacted systems, the response was swift and strategic. Clinical informaticists emerged as key players, bridging the gap between technical teams and frontline care providers. They identified workflow disruptions, facilitated communication, and ensured that patient care remained as uninterrupted as possible. Despite the scale of the outage, operations continued with minimal disruption—thanks to early recognition, decisive action, and cross-disciplinary collaboration. This incident underscored the importance of a well-practiced response plan, clear communication channels, and the integration of clinical expertise in technical recovery efforts. As we reflect on this event, several lessons emerge: the need for continuous refinement of incident response strategies, the value of regular training exercises, and the critical role of clinical informatics in navigating digital crises. This paper calls for a renewed commitment to building resilient health IT ecosystems—ones that can withstand disruption and continue to support the delivery of safe, effective care.
+Keywords: computer security; clinical informatics; health information systems; incident response; incident command system; crowdstrike health IT disruption; IT service management; system crash recovery

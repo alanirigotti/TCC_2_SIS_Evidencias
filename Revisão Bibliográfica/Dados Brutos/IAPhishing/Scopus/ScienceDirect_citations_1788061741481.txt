@@ -1,0 +1,1199 @@
+Monir Abdullah,
+IoT-CDS: Internet of Things Cyberattack Detecting System Based on Deep Learning Models,
+Computers, Materials and Continua,
+Volume 81, Issue 3,
+2024,
+Pages 4265-4283,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.059271.
+(https://www.sciencedirect.com/science/article/pii/S1546221824008749)
+Abstract: The rapid growth and pervasive presence of the Internet of Things (IoT) have led to an unparalleled increase in IoT devices, thereby intensifying worries over IoT security. Deep learning (DL)-based intrusion detection (ID) has emerged as a vital method for protecting IoT environments. To rectify the deficiencies of current detection methodologies, we proposed and developed an IoT cyberattacks detection system (IoT-CDS) based on DL models for detecting bot attacks in IoT networks. The DL models—long short-term memory (LSTM), gated recurrent units (GRUs), and convolutional neural network-LSTM (CNN-LSTM) were suggested to detect and classify IoT attacks. The BoT-IoT dataset was used to examine the proposed IoT-CDS system, and the dataset includes six attacks with normal packets. The experiments conducted on the BoT-IoT network dataset reveal that the LSTM model attained an impressive accuracy rate of 99.99%. Compared with other internal and external methods using the same dataset, it is observed that the LSTM model achieved higher accuracy rates. LSTMs are more efficient than GRUs and CNN-LSTMs in real-time performance and resource efficiency for cyberattack detection. This method, without feature selection, demonstrates advantages in training time and detection accuracy. Consequently, the proposed approach can be extended to improve the security of various IoT applications, representing a significant contribution to IoT security.
+Keywords: Cyberattacks; intrusion detection system; deep learning; internet of things
+
+Antonio Coscia, Vincenzo Dentamaro, Stefano Galantucci, Antonio Maci, Giuseppe Pirlo,
+Automatic decision tree-based NIDPS ruleset generation for DoS/DDoS attacks,
+Journal of Information Security and Applications,
+Volume 82,
+2024,
+103736,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2024.103736.
+(https://www.sciencedirect.com/science/article/pii/S2214212624000395)
+Abstract: As the occurrence of Denial of Service and Distributed Denial of Service (DoS/DDoS) attacks increases, the demand for effective defense mechanisms increases. Recognition of such anomalies in the computer network is commonly performed through network-based intrusion detection and prevention systems (NIDPSs). Although NIDPSs allow the interception of all known attacks, they are not robust to the continuing variation over time of DoS/DDoS anomalies. The machine learning (ML) paradigm provides algorithms that can effectively reduce concept drift due to the evolution of cyber threat data patterns. These methodologies can be exploited for creating effective rules suitable for popular NIDPS engines such as Suricata. This paper proposes a new algorithm called Anomaly2Sign, which automatically produces rules for Suricata through an automatic Decision Tree (DT)-based generation process. The DT is trained on both anomalous and legitimate traffic, allowing the generation process to select anomaly features that can be mapped within the generated rule structure. Additionally, the DT hyperparameters are tuned at execution time to generate a minimal ruleset capable of detecting the largest number of anomalous packets. The proposed algorithm achieves classification metrics in the range of 99.7%–99.9% using the BOUN-DoS and BUET-DDoS datasets, outperforming the compared ML classifiers, i.e., Logistic Regression, Support Vector Machine, and Multi-Layer Perceptron. Furthermore, the leveraged DT model requires a shorter training and prediction time than the previously cited benchmark classifiers. To enforce the selection of the DT model, an analysis of model complexity is undertaken, including the evaluation of the Akaike Information Criterion (AIC) score. As a result of such an evaluation, the DT model achieved the lowest AIC score among the compared approaches denoting its low complexity. Finally, Anomaly2Sign has been compared with Syrius, i.e., an alternative state-of-the-art automatic NIDPS rules generator, obtaining better performance for detection rate and execution time.
+Keywords: Distributed denial of service; Network-based intrusion detection prevention system; Decision tree; Suricata/snort; Hyperparameter tuning; Automatic rule generation
+
+Huma Imran, Colin Turner, Shereen Nassar, Yen Tran, Mohamed Salama,
+Human-centered cybersecurity risk management for IT/OT-converged oil and gas operating facilities,
+Computers & Security,
+Volume 167,
+2026,
+104918,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.104918.
+(https://www.sciencedirect.com/science/article/pii/S0167404826000945)
+Abstract: The convergence of Information Technology (IT) and Operational Technology (OT) in oil and gas operating facilities has transformed these assets into digitally intensive, highly connected socio-technical systems, while also expanding the cyber risk surface. Existing standards such as ISO/IEC 27001 and IEC 62443 prioritize technical safeguards but underplay human, organizational, and environmental factors. This represents a serious gap in critical infrastructures where safety, continuity, and global-local contexts are tightly coupled. To address this challenge, this paper develops the STS-CROP (Socio-Technical Systems Cybersecurity Risk Optimization Process), a human-centered process framework for cybersecurity risk management grounded in socio-technical systems theory and employing an abductive research design. Iterating between theory and 23 expert interviews in IT/OT-converged oil and gas settings, the study identifies socio-technical cyber risk gaps and structures a process to address them. The proposed framework comprises three interdependent components: (1) Cybersecurity controls classification system spanning social, technical, process, and environmental dimensions; (2) Joint optimization mechanism to align and balance controls; and (3) Dynamic cyber risk management process to ensure compliance with international standards (ISO/IEC 27001 and IEC 62443) through continuous improvement and governance. Validation with industry practitioners confirmed the framework’s applicability to oil and gas projects and suggests broader relevance for other critical infrastructures. By elevating the process to a distinct, independent socio-technical dimension and operationalizing joint optimization, STS-CROP advances socio-technical systems theory while offering a practical governance model for IT/OT cybersecurity. The study provides actionable insights for practitioners and policymakers seeking resilient and adaptive approaches to cyber risk management in converged environments.
+Keywords: Socio-technical systems; Cybersecurity; IT/OT-convergence; Oil and gas; Risk management; Human factor
+
+Ashraf S. Mashaleh, Noor Farizah Binti Ibrahim, Mohammed Azmi Al-Betar, Hossam M.J. Mustafa, Qussai M. Yaseen,
+Detecting Spam Email with Machine Learning Optimized with Harris Hawks optimizer (HHO) Algorithm,
+Procedia Computer Science,
+Volume 201,
+2022,
+Pages 659-664,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.03.087.
+(https://www.sciencedirect.com/science/article/pii/S1877050922005002)
+Abstract: Email spam has been a big issue in recent years. As the percentage of internet users grows, so does the number of spam emails. Technologies are being used for illegitimate and immoral activities, such as phishing and robbery. As a consequence, it is essential to identify fraudulent spammers by employing machine learning techniques. This paper presents a novel spam classification technique that integrates the Harris Hawks optimizer (HHO) algorithm with the k-Nearest Neighbors algorithm (k-NN). The Harris Hawks Optimization (HHO) algorithm is a new metaheuristic algorithm motivated by Harris’ Hawks’ cooperative relations and surprises pounce pursue technique in nature. According to empirical results on the dataset, the suggested model can handle high-dimensional data (Spambase). The suggested model’s spam detection accuracy is compared to the numerous algorithms, including the Binary Dragonfly Algorithm (BDA), Equilibrium Optimizer (EO), Teaching-Learning-based Optimization, Seagull Optimization Algorithm (SO), and Marine Predators Algorithm (MPA). We found that the proposed technique trumps the other spam detection techniques investigated in this study in terms of classification accuracy. The experimental results showed that the proposed technique accuracy reaches %94.3.
+Keywords: Machine learning; k-NN; Harris Hawks optimizer (HHO); email spam detection
+
+Youhe Wang, Yi Sun, Yujie Li, Chuanqi Zhou,
+Malicious Document Detection Based on GGE Visualization,
+Computers, Materials and Continua,
+Volume 82, Issue 1,
+2025,
+Pages 1233-1254,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.057710.
+(https://www.sciencedirect.com/science/article/pii/S1546221825000153)
+Abstract: With the development of anti-virus technology, malicious documents have gradually become the main pathway of Advanced Persistent Threat (APT) attacks, therefore, the development of effective malicious document classifiers has become particularly urgent. Currently, detection methods based on document structure and behavioral features encounter challenges in feature engineering, these methods not only have limited accuracy, but also consume large resources, and usually can only detect documents in specific formats, which lacks versatility and adaptability. To address such problems, this paper proposes a novel malicious document detection method-visualizing documents as GGE images (Grayscale, Grayscale matrix, Entropy). The GGE method visualizes the original byte sequence of the malicious document as a grayscale image, the information entropy sequence of the document as an entropy image, and at the same time, the grayscale level co-occurrence matrix and the texture and spatial information stored in it are converted into grayscale matrix image, and fuses the three types of images to get the GGE color image. The Convolutional Block Attention Module-EfficientNet-B0 (CBAM-EfficientNet-B0) model is then used for classification, combining transfer learning and applying the pre-trained model on the ImageNet dataset to the feature extraction process of GGE images. As shown in the experimental results, the GGE method has superior performance compared with other methods, which is suitable for detecting malicious documents in different formats, and achieves an accuracy of 99.44% and 97.39% on Portable Document Format (PDF) and office datasets, respectively, and consumes less time during the detection process, which can be effectively applied to the task of detecting malicious documents in real-time.
+Keywords: Malicious document; visualization; EfficientNet-B0; convolutional block attention module; GGE image
+
+
+Editorial Board,
+ICT Express,
+Volume 12, Issue 4,
+2026,
+Pages i-iii,
+ISSN 2405-9595,
+https://doi.org/10.1016/S2405-9595(26)00148-7.
+(https://www.sciencedirect.com/science/article/pii/S2405959526001487)
+
+Nuha Jameel Ibrahim, Yossra Hussain Ali, Israa Akram Fadhil Alzuabidi, Amjed Abbas Ahmed, Bushra Saadoon Mohammed, Nidal A.Al-Dmour, Marwan Abdeldayem,
+Hand Gesture Recognition for Human-Computer Interaction using Deep Learning Approach,
+Procedia Computer Science,
+Volume 275,
+2026,
+Pages 876-884,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.01.100.
+(https://www.sciencedirect.com/science/article/pii/S1877050926001018)
+Abstract: Gesture recognition is still developing rapidly and is a major part of human-computer interactions (HCI), which aims to provide users with more intuitive and natural ways of communication with the computer. The traditional methods of HCI, such as keyboards, mice, and touchscreens, have their own set of limitations, especially, when it comes to the more flexible hardware. Gesture recognition in general and hand gesture recognition in particular, has been a viable modality of non-contact human-computer interaction (HCI) with the devices. This research focuses on machine learning-based methods for the control of hand gestures in the execution of common tasks gestures in the execution of common tasks of hand gestures as the execution of the most common tasks, i.e., changing pages, scrolling, and doing other interactive functions, is performed. Here, machine learning algorithms are utilized along with sensor data to train the system to identify user hand movements in real-time. Through this method, users are enabled to interact with the application in a fast and easy way. Their technical problems along with possible improvements for performance and user experience of the gesture-based HCI systems are also addressed in the paper.
+Keywords: hand gesture; gesture recognition; human computer interaction; CNN model
+
+Devi Priya V.S., Sibi Chakkaravarthy Sethuraman, Muhammad Khurram Khan,
+Blockchain-based Deep Learning Models for Intrusion Detection in Industrial Control Systems: Frameworks and Open Issues,
+Journal of Network and Computer Applications,
+Volume 243,
+2025,
+104286,
+ISSN 1084-8045,
+https://doi.org/10.1016/j.jnca.2025.104286.
+(https://www.sciencedirect.com/science/article/pii/S1084804525001833)
+Abstract: Critical infrastructure and industrial systems are both becoming more and more networked and equipped with computing and communications tools. To manage processes and automate them where possible, Industrial Control Systems (ICS) manage a variety of components, including monitoring tools and software platforms. More complicated data is now being run on the networks, including data(past), money(present), and brains (future). In order to predictably detect specific services and patterns (deep learning) and automatically check authenticity and transfer value (blockchain), deep learning and blockchain are integrated into the ICS network. Hence, we conducted a thorough examination of the models published in the literature in order to comprehend how to integrate machine learning and blockchain efficiently and successfully for intrusion detection services. We also provide useful guidance for future research in this area by noting significant issues that must be addressed before substantial deployments of IDS models in ICS.
+Keywords: Industrial Control Systems; Cybersecurity; Intrusion detection systems; Machine learning; Deep learning; Blockchain
+
+Aminou Halidou, Stéphane Gaël Raymond Ekodeck, Daramy Vandi Von Kallon, Christophe Armel Nteme, Jocelyn Edinio Zacko Gbadoubissa,
+Enhanced OTP and facial recognition for e-learning authentication,
+Systems and Soft Computing,
+Volume 8,
+2026,
+200440,
+ISSN 2772-9419,
+https://doi.org/10.1016/j.sasc.2026.200440.
+(https://www.sciencedirect.com/science/article/pii/S2772941926000049)
+Abstract: Online services, particularly e-learning platforms, face significant challenges in authenticating users due to the absence of physical identification. This vulnerability can lead to security breaches that compromise the credibility of assessments. A robust authentication mechanism is crucial during the evaluation phase to ensure integrity and fairness. A two-phase, multi-factor authentication framework is presented to strengthen security in e-learning environments. The first phase involves user authentication through credential submission and a OTP (One-Time Password) sent by SMS or email, establishing a 2FA (Two-Factor Authentication) process. The second phase employs real-time facial recognition during online examinations, utilizing a feature-based face detection technique with the Haar Cascade classifier and webcam images captured during registration. The experimental results show an authentication accuracy of 80% in well lit conditions and 62% in low light environments, indicating a substantial improvement in security over existing methods. This approach provides a minimally intrusive but effective means of improving the reliability of online assessments.
+Keywords: E-learning; Multi-factor authentication; Face recognition; Face detection; OTP; Two-factor authentication; Online assessment security
+
+Matthew Gaber, Mohiuddin Ahmed, Helge Janicke,
+Zero day malware detection with Alpha: Fast DBI with Transformer models for real world application,
+Computers and Electrical Engineering,
+Volume 128, Part B,
+2025,
+110751,
+ISSN 0045-7906,
+https://doi.org/10.1016/j.compeleceng.2025.110751.
+(https://www.sciencedirect.com/science/article/pii/S0045790625006949)
+Abstract: The effectiveness of an AI model in accurately classifying novel malware hinges on the quality of the features it is trained on, which in turn depends on the effectiveness of the analysis tool used. Peekaboo, a Dynamic Binary Instrumentation (DBI) tool, defeats malware evasion techniques to capture authentic behavior at the Assembly (ASM) instruction level. This behavior exhibits patterns consistent with Zipf’s law, a distribution commonly seen in natural languages, making Transformer models particularly effective for binary classification tasks. We introduce Alpha, a framework for zero-day malware detection that leverages Transformer models, Support Vector Machines (SVMs) and ASM language features. Alpha is trained on malware and benign software data extracted at the ASM level, enabling it to detect entirely new malware samples with exceptional accuracy. Alpha eliminates any common functions from the test samples that are in the training dataset. This forces the model to rely on contextual patterns and novel ASM instruction combinations to detect malicious behavior, rather than memorizing familiar features. By combining the strengths of DBI, ASM analysis, and Transformer architectures, Alpha offers a powerful approach to proactively addressing the evolving threat of malware. Alpha demonstrates excellent accuracy for Ransomware, Worms and APTs with flawless classification for both malicious and benign samples. The results highlight the model’s exceptional performance in detecting truly new malware samples.
+Keywords: Dynamic binary instrumentation; Malware analysis; Feature extraction; Ransomware; Transformers; LLM; AI; Assembly
+
+Jaspreet Singh, Gurpreet Singh, Muskan Gahlawat, Chander Prabha,
+Big Data as a Service and Application for Indian Banking Sector,
+Procedia Computer Science,
+Volume 215,
+2022,
+Pages 878-887,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.12.090.
+(https://www.sciencedirect.com/science/article/pii/S1877050922021615)
+Abstract: The financial world, money markets, and the growth of an economy are all powered by banks. In India's financial sector, where cashless and paperless transactions are expanding quickly, bank fraud is also rising quickly, and fraudsters are now turning to cutting-edge techniques. Fighting financial crimes has always been a priority for the banking industry. Banks’ fraud losses will diminish when they are able use analytics and emerging technologies for better fraud prevention. Data has evolved into more than simply an IT resource; it is a vital feature of the banking industry's digital transformation in the present world. The majority of contemporary risk monitoring systems, which are based on data science discipline such as big data, allow for surveillance and offer Early Warning Signals (EWS) about any kind of worsening. The study of this paper signifies that how big data as a service and application proven as a strong and innovative instrument that assists Indian banking sector not only in identifying security issues and fraudulent behavior, but also in their early prevention. The experimental results of bibliometric study conducted on Scopus and Web of Science databases using in Vos Viewer software, clearly discovered big data technology is a crucial approach to deploy in Indian banking system. Findings of this paper will contribute to knowledge and practice of researchers working in this filed by increasing their understanding related to numerous big data technologies and techniques deployment for handling banking financial risks and its role in operational banking workflow management.
+Keywords: Role of Big Data in Banking; Big Data Risk Management in Banking; Bibliometric Analysis for Big Data in Banking; Banking Related Technology Elements of Big Data; Big Data Tool in Banking
+
+Pascal Maniriho, Abdun Naser Mahmood, Mohammad Jabed Morshed Chowdhury,
+A systematic literature review on Windows malware detection: Techniques, research issues, and future directions,
+Journal of Systems and Software,
+Volume 209,
+2024,
+111921,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2023.111921.
+(https://www.sciencedirect.com/science/article/pii/S0164121223003163)
+Abstract: The aim of this systematic literature review (SLR) is to provide a comprehensive overview of the current state of Windows malware detection techniques, research issues, and future directions. The SLR was conducted by analyzing scientific literature on Windows malware detection based on executable files (.EXE file format) published between 2009 and 2022. The study presents new insights into the categorization of malware detection techniques based on datasets, features, machine learning and deep learning algorithms. It identifies ten experimental biases that could impact the performance of malware detection techniques. We provide insights on performance evaluation metrics and discuss several research issues that impede the effectiveness of existing techniques. The study also provides recommendations for future research directions and is a valuable resource for researchers and practitioners working in the field of Windows malware detection.
+Keywords: Malware analysis; Malware detection; Malware dataset; Windows malware; Machine learning; Deep learning
+
+Daniele Canavese, Leonardo Regano, Cataldo Basile, Gabriele Ciravegna, Antonio Lioy,
+Encryption-agnostic classifiers of traffic originators and their application to anomaly detection,
+Computers and Electrical Engineering,
+Volume 97,
+2022,
+107621,
+ISSN 0045-7906,
+https://doi.org/10.1016/j.compeleceng.2021.107621.
+(https://www.sciencedirect.com/science/article/pii/S0045790621005528)
+Abstract: This paper presents an approach that leverages classical machine learning techniques to identify the tools from the packets sniffed, both for clear-text and encrypted traffic. This research aims to overcome the limitations to security monitoring systems posed by the widespread adoption of encrypted communications. By training three distinct classifiers, this paper shows that it is possible to detect, with excellent accuracy, the category of tools that generated the analyzed traffic (e.g., browsers vs. network stress tools), the actual tools (e.g., Firefox vs. Chrome vs. Edge), and the individual tool versions (e.g., Chrome 48 vs. Chrome 68). The paper provides hints that the classifiers are helpful for early detection of Distributed Denial of Service (DDoS) attacks, duplication of entire websites, and identification of sudden changes in users’ behavior, which might be the consequence of malware infection or data exfiltration.
+Keywords: Network traffic anomaly; Intrusion detection; Machine learning; DoS attacks; Web crawling
+
+Marouane Dirchaoui, Abdallah Abarda, Abdeljalil El Ouardighi, Abdallah Maiti,
+Stacking Approach for Detecting Arabic Fraudulent Reviews in E-Commerce Platforms,
+Procedia Computer Science,
+Volume 257,
+2025,
+Pages 1251-1256,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.03.168.
+(https://www.sciencedirect.com/science/article/pii/S1877050925009056)
+Abstract: Fake online reviews pose a significant threat to the growth of e-commerce, as they are used not only to unethically promote products and services, but also to commit fraud. The aim of this study is to explore the potential of stacking machine learning models in the detection of Arabic fake reviews on e-commerce platforms. Using the Arabic Fake Reviews Detection dataset, this study developed three stacking models: RLGM, RLGGM, and GAM, using basic learners such as Random Forest, Multilayer Perceptron, and Gradient Boosting, with a logistic regression model as the meta-learner. The performance of these models was compared with traditional machine learning models in three domains, namely hotel, product and restaurant. The developed models achieved an accuracy of 87.41% in detecting fake Arabic reviews in the Restaurant domain, 82.27% in the Product domain, 87.1% in the Hotel domain, and 83.53% in all three domains combined. The results showed that stacking machine learning models generally improves performance, with the RLGGM stacking model outperforming the advanced deep learning architectures developed in a previous study in the product domain.
+Keywords: Arabic Fake reviews; Stacking models; Financial cybercrime; Machine learning; Ensemble learning
+
+Junfang Luo, Mengjun Hu, Chengjun Shi, Yiyu Yao,
+Three-way decision with granular rough sets,
+Applied Soft Computing,
+Volume 180,
+2025,
+113344,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2025.113344.
+(https://www.sciencedirect.com/science/article/pii/S1568494625006556)
+Abstract: By integrating granular computing with rough set theory, granular rough sets enhance the semantics and effectiveness of decision-making through granule-based representations. Existing research has not thoroughly explored the issues of inducing three-way decision rules with granular rough sets, partly due to the challenge of meaningfully describing granules. To address these gaps, this paper proposes a unified framework for three-way decision models based on granular rough sets. Additionally, we introduce a generalized formulation for granule descriptions. It extends traditional representations to include all possible descriptions within a given domain. Through the lens of the proposed framework and granular descriptions, we formulate a three-way decision model in generalized granular rough sets and further demonstrate its instantiation potential across three specific types of granular spaces: quotient spaces, neighborhood-induced granular spaces, and maximal-clique-induced granular spaces. The effectiveness of the proposed models is illustrated through examples using set-valued information tables and experiments on real-world datasets. The results show that the proposed models have good performance and practical applicability.
+Keywords: Three-way decision; Granular computing; Neighborhood; Maximal clique; Granular rough set
+
+Tasneem Qasem Al-Ghadi, Selvakumar Manickam, I. Dewa Made Widia, Eka Ratri Noor Wulandari, Shankar Karuppayah,
+Leveraging federated learning for DoS attack detection in IoT networks based on ensemble feature selection and deep learning models,
+Cyber Security and Applications,
+Volume 3,
+2025,
+100098,
+ISSN 2772-9184,
+https://doi.org/10.1016/j.csa.2025.100098.
+(https://www.sciencedirect.com/science/article/pii/S2772918425000153)
+Abstract: The Internet of Things (IoT) seamlessly integrates into daily life, enhancing decision-making and simplifying everyday tasks across various domains, including organizations, healthcare, the military, and industry. However, IoT systems face numerous security threats, making data protection against cyberattacks essential. While deploying an Intrusion Detection System (IDS) in a centralized framework can lead to data leakage, Federated Learning (FL) offers a privacy-preserving alternative by training models locally and transmitting only the updated model weights to a central server for aggregation. Detecting Denial-of-Service (DoS) attacks in IoT networks is critical for ensuring cybersecurity. This study compares the performance of centralized and federated learning (FL) approaches in detecting DoS attacks using four deep learning models: Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Convolutional Neural Network (CNN). To enhance model efficiency, we apply filter-based feature selection techniques, including Variance Threshold, Mutual Information, Chi-square, ANOVA, and L1-based methods, and employ an ensemble feature selection approach by combining them through a union operation. Additionally, a wrapper-based Recursive Feature Elimination (RFE) method is used to refine feature selection by removing redundant and irrelevant features. Experiments were conducted using the IoT Intrusion Dataset (IoTID20), and model performance was evaluated based on accuracy, precision, recall, F1-score, and ROC-AUC metrics. In the centralized learning scenario, the highest accuracy was achieved with GRU using Mutual Information (MI) at 99.91 %, followed by RNN with MI at 99.90 %. In the FL scenario, the highest accuracy was achieved with CNN using the ANOVA method at 99.73 %, followed by GRU with Chi2 at 99.61 %. These findings underscore the significant impact of feature selection on learning performance and provide valuable insights into optimizing deep learning-based DoS detection in IoT networks.
+Keywords: Federated learning; DoS attack; Centralized learning; Intrusion detection system; Internet of Things
+
+Qasem Abu Al-Haija, Shahad Al Tamimi,
+A State-of-the-Art Survey of Adversarial Reinforcement Learning for IoT Intrusion Detection,
+Computers, Materials and Continua,
+Volume 87, Issue 1,
+2026,
+,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.073540.
+(https://www.sciencedirect.com/science/article/pii/S1546221826001050)
+Abstract: Adversarial Reinforcement Learning (ARL) models for intelligent devices and Network Intrusion Detection Systems (NIDS) improve system resilience against sophisticated cyber-attacks. As a core component of ARL, Adversarial Training (AT) enables NIDS agents to discover and prevent new attack paths by exposing them to competing examples, thereby increasing detection accuracy, reducing False Positives (FPs), and enhancing network security. To develop robust decision-making capabilities for real-world network disruptions and hostile activity, NIDS agents are trained in adversarial scenarios to monitor the current state and notify management of any abnormal or malicious activity. The accuracy and timeliness of the IDS were crucial to the network’s availability and reliability at this time. This paper analyzes ARL applications in NIDS, revealing State-of-The-Art (SoTA) methodology, issues, and future research prospects. This includes Reinforcement Machine Learning (RML)-based NIDS, which enables an agent to interact with the environment to achieve a goal, and Deep Reinforcement Learning (DRL)-based NIDS, which can solve complex decision-making problems. Additionally, this survey study addresses cybersecurity adversarial circumstances and their importance for ARL and NIDS. Architectural design, RL algorithms, feature representation, and training methodologies are examined in the ARL-NIDS study. This comprehensive study evaluates ARL for intelligent NIDS research, benefiting cybersecurity researchers, practitioners, and policymakers. The report promotes cybersecurity defense research and innovation.
+Keywords: Reinforcement learning; network intrusion detection; adversarial training; deep learning; cybersecurity defense; intrusion detection system; and machine learning
+
+Bolat Tynymbayev,
+Applying hidden markov models for user and entity behavioural analytics model,
+Systems and Soft Computing,
+Volume 8,
+2026,
+200467,
+ISSN 2772-9419,
+https://doi.org/10.1016/j.sasc.2026.200467.
+(https://www.sciencedirect.com/science/article/pii/S2772941926000311)
+Abstract: Methods and means of illegal infiltration into computer systems of companies have become more intelligent and multi-layered. Consequently, since a complex password is no longer a guarantee of security, the user and entity behaviour analytics increase the security of the company’s computer system. The article proposes a model based on Hidden Markov Model to investigate and formulate the behavioural profile of an attacker in order to increase the accuracy of predicting their future actions. This research assesses the effectiveness of implementing Hidden Markov Model in the entity behaviour analytics system based on the real user activity logs were collected from the SIEM platform deployed in a company with about 1000 employees over a 30 days period (1,2 million events). The logs included authentication events, process creation, registry modification, and network communication data. All events were normalized and correlated using predefined SIEM correlation rules. Hidden Markov Model is used to predict a set of hidden states based on existing observations. The results of the experiments clearly indicate the advantages of using the suggested technique to model discrete time data as it offers significantly less learning time and better performance compared to existing methods. The true positive rate (TPR) score confirms the author’s hypotheses and gives it practical application to avoid missing suspicious events.
+Keywords: Hidden Markov Model; Cybersecurity; AI; Machine learning; UEBA; Threats
+
+Jarso Dulacha Dida, Izzat Aulia Akbar,
+Detecting abnormal access in generative AI models: A systematic review,
+Procedia Computer Science,
+Volume 284,
+2026,
+Pages 620-627,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.07.044.
+(https://www.sciencedirect.com/science/article/pii/S187705092602332X)
+Abstract: Generative AI is revolutionizing sectors such as healthcare, finance, and cybersecurity by facilitating advanced decision-making and automated content generation. However, its rapid adoption raises critical security concerns, including unauthorized access and the lack of real-time access control. This paper reviews 38 studies on AI-driven anomaly detection and adaptive access control. Conventional models, such as Role-Based Access Control (RBAC), are inadequate for dynamic AI environments. The findings suggest that a hybrid framework that combines behavioral analytics and adaptive privilege management offers a stronger defense. The study emphasizes the need for standardized approaches, proactive detection, and context-aware security to protect Generative AI systems from evolving threats.
+Keywords: Generative AI Security; Anomaly Detection; Adaptive Access Control; Unauthorized Access; Role-Based Access Control (RBAC)
+
+January F. Naga, Mia Amor C. Tinam-isan, Hella Gay Avenido,
+Emotional loops and digital risks: Extending LRAT to model cybercrime victimization among students,
+Procedia Computer Science,
+Volume 284,
+2026,
+Pages 97-105,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.06.623.
+(https://www.sciencedirect.com/science/article/pii/S1877050926022647)
+Abstract: This study extends the Lifestyle-Routine Activity Theory (LRAT) to model cybercrime victimization among 507 Filipino university students. Using survey data and logistic regression, it identifies significant predictors such as online exposure, perceived vulnerability, guardianship, and risky behaviors. The study introduces a cyclical model to explain why cybervictimization occurs and how it evolves and affects individuals over time. Findings emphasize the need for integrated interventions that combine digital literacy and emotional resilience. This research contributes a culturally grounded, dynamic framework for understanding cybercrime risk and supports the design of AI-assisted tools and policies for safer digital environments in higher education.
+Keywords: Cybervictimization; Digital Guardianship; Lifestyle Routine Activity Theory; Cybersecurity Education
+
+Micheal Olaolu Arowolo, Sanjay Misra, Roseline Oluwaseun Ogundokun,
+A Machine Learning Technique for Detection of Social Media Fake News,
+International Journal on Semantic Web and Information Systems,
+Volume 19, Issue 1,
+2023,
+,
+ISSN 1552-6283,
+https://doi.org/10.4018/IJSWIS.326120.
+(https://www.sciencedirect.com/science/article/pii/S1552628323000339)
+Abstract: ABSTRACT
+The emergence of the Internet and the growing development of online platforms (like Facebook and Instagram) opened the way for disseminating information that hasn't been experienced in the history of mankind earlier. Consumers generate and share more information and a massive amount of data than ever with the growing utilization of social media sites, many of which are deceptive with little relevance to reality. A daunting task is the automated classification of a text article as misleading or misinformation. To see the latest news alerts, individuals often utilize e-newspapers, Twitter, Instagram, Youtube, and many more. Fake news created on social media can lead to uncertainty amongst individuals and psychiatric illness. We may detect that news obtained based on machine learning techniques is either true or false. This study proposes a machine learning technique to detect fake news by carrying out filtration on social media data, classifying the preprocessed data using a machine learning algorithm, evaluating the developed system, and evaluating the results.
+Keywords: Detection Techniques; Fake News; Machine Learning; Social Media; Social Network
+
+Vinh Truong Hoang, Nghia Dinh, Viet-Tuan Le, Kiet Tran-Trung, Bay Nguyen Van, Kittikhun Meethongjan,
+Detecting Anomalies in FinTech: A Graph Neural Network and Feature Selection Perspective,
+Computers, Materials and Continua,
+Volume 86, Issue 1,
+2025,
+Pages 1-40,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.068733.
+(https://www.sciencedirect.com/science/article/pii/S1546221825010768)
+Abstract: The Financial Technology (FinTech) sector has witnessed rapid growth, resulting in increasingly complex and high-volume digital transactions. Although this expansion improves efficiency and accessibility, it also introduces significant vulnerabilities, including fraud, money laundering, and market manipulation. Traditional anomaly detection techniques often fail to capture the relational and dynamic characteristics of financial data. Graph Neural Networks (GNNs), capable of modeling intricate interdependencies among entities, have emerged as a powerful framework for detecting subtle and sophisticated anomalies. However, the high-dimensionality and inherent noise of FinTech datasets demand robust feature selection strategies to improve model scalability, performance, and interpretability. This paper presents a comprehensive survey of GNN-based approaches for anomaly detection in FinTech, with an emphasis on the synergistic role of feature selection. We examine the theoretical foundations of GNNs, review state-of-the-art feature selection techniques, analyze their integration with GNNs, and categorize prevalent anomaly types in FinTech applications. In addition, we discuss practical implementation challenges, highlight representative case studies, and propose future research directions to advance the field of graph-based anomaly detection in financial systems.
+Keywords: GNN; security; ecommerce; FinTech; abnormal detection; feature selection
+
+Asma Cherif, Heyfa Ammar, Manal Kalkatawi, Suhair Alshehri, Abdessamad Imine,
+Encoder–decoder graph neural network for credit card fraud detection,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 36, Issue 3,
+2024,
+102003,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2024.102003.
+(https://www.sciencedirect.com/science/article/pii/S1319157824000922)
+Abstract: Credit card fraud is a significant problem, with millions of dollars lost each year. Detecting fraudulent transactions is a challenging task due to the large volume of data and the constantly evolving tactics of fraudsters. Likewise any detection problem, it is important to select relevant features that help distinguishing between fraudulent and non-fraudulent transactions. It is also crucial to design a model that effectively captures the relationships between involved entities such as merchants and customers. In this work, a prior stage of feature engineering is carried out. Then, the use of the Graph Neural Networks (GNNs) for credit card fraud detection is explored by leveraging the relationships between customers and merchants. We propose a novel encoder–decoder based GNNs that effectively captures the complex relationships and dependencies within credit card transaction data. The performance of the model is further improved by employing a graph converter for efficient graph data processing and batch normalization for reducing internal covariate shift and accelerating convergence. Our experiments on a large scale dataset delivered promising results that outperform other models in terms of precision, recall, and F1 score.
+Keywords: Credit card fraud detection; Graph neural networks; Encoder–decoder; Feature engineering; Deep learning
+
+Gustavo H. de Rosa, João P. Papa,
+OPFython: A Python implementation for Optimum-Path Forest,
+Software Impacts,
+Volume 9,
+2021,
+100113,
+ISSN 2665-9638,
+https://doi.org/10.1016/j.simpa.2021.100113.
+(https://www.sciencedirect.com/science/article/pii/S2665963821000440)
+Abstract: OPFython is an open-sourced Python package that implements Optimum-Path Forest algorithms using object-oriented programming and a straightforward structure. It provides an alternative implementation to the standard LibOPF package, which heavily depends on the C language and occasionally hinders fast prototyping. Additionally, OPFython provides documented code, unitary tests, and examples that assist users in learning how to work with the package. Such features are well-suited for researchers and developers interested in exploring alternative state-of-the-art machine learning algorithms.
+Keywords: Artificial intelligence; Machine learning; Optimum-Path Forest; Python
+
+Kenan Begovic, Abdulaziz Al-Ali, Qutaibah Malluhi,
+Cryptographic ransomware encryption detection: Survey,
+Computers & Security,
+Volume 132,
+2023,
+103349,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103349.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002596)
+Abstract: The ransomware threat has loomed over our digital life since 1989. Criminals use this type of cyber attack to lock or encrypt victims' data, often coercing them to pay exorbitant amounts in ransom. The damage ransomware causes ranges from monetary losses paid for ransom at best to endangering human lives. Cryptographic ransomware, where attackers encrypt the victim's data, stands as the predominant ransomware variant. The primary characteristics of these attacks have remained the same since the first ransomware attack. For this reason, we consider this a key factor differentiating ransomware from other cyber attacks, making it vital in tackling the threat of cryptographic ransomware. This paper proposes a cyber kill chain that describes the modern crypto-ransomware attack. The survey focuses on the Encryption phase as described in our proposed cyber kill chain and its detection techniques. We identify three main methods used in detecting encryption-related activities by ransomware, namely API and System calls, I/O monitoring, and file system activities monitoring. Machine learning (ML) is a tool used in all three identified methodologies, and some of the issues within the ML domain related to this survey are also covered as part of their respective methodologies. The survey of selected proposals is conducted through the prism of those three methodologies, showcasing the importance of detecting ransomware during pre-encryption and encryption activities and the windows of opportunity to do so. We also examine commercial crypto-ransomware protection and detection offerings and show the gap between academic research and commercial applications.
+Keywords: Ransomware; Cybersecurity; Crypto-ransomware; Encryption; Kill-chain; Survey
+
+Daiki Chiba, Hiroki Nakano, Takashi Koide,
+DomainDynamics: Advancing lifecycle-based risk assessment of domain names,
+Computers & Security,
+Volume 153,
+2025,
+104366,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104366.
+(https://www.sciencedirect.com/science/article/pii/S0167404825000550)
+Abstract: The persistent threat of malicious domains in cybersecurity necessitates robust detection systems. Traditional machine learning approaches often struggle to accurately assess domain name risks due to their static analysis methods and lack of consideration for temporal changes in domain attributes. To address these limitations, we developed DomainDynamics, a novel system that evaluates domain name risks by analyzing their lifecycle phases. This study provides a comprehensive evaluation and refinement of the DomainDynamics framework. The system creates temporal profiles for domains and assesses their attributes at various stages, enabling informed, time-sensitive risk assessments. Our initial evaluation, involving over 85,000 malicious domains, achieved an 82.58% detection rate with a low 0.41% false positive rate. We expanded our research to include benchmarking against commercial services, feature significance analysis using interpretable AI techniques, and detailed case studies. This investigation not only validates the effectiveness of DomainDynamics but also reveals temporal indicators of malicious intent. Our findings demonstrate the advantages of lifecycle-based analysis over static methodologies, providing valuable insights for practical cybersecurity applications.
+Keywords: Malicious domain name detection; domain name lifecycle; temporal analysis; risk prediction; Cybersecurity; Machine learning
+
+Khawla Ali Maodah,
+Integrating Machine Learning and Intrusion Detection for Improved Cloud Security:,
+International Journal of Cloud Applications and Computing,
+Volume 16, Issue 1,
+2026,
+,
+ISSN 2156-1834,
+https://doi.org/10.4018/IJCAC.411871.
+(https://www.sciencedirect.com/science/article/pii/S2156183426000094)
+Abstract: ABSTRACT
+Cloud computing has become a critical technology for modern businesses, offering scalable services and capabilities. Ensuring the security of cloud infrastructure is vital, as organizations rely heavily on these cloud resources. Although traditional Intrusion Detection Systems (IDS) often struggle to effectively detect and mitigate sophisticated security threats in dynamic cloud environments. This comprehensive survey explores the integration of Machine Learning (ML) and IDS techniques to enhance cloud computing security. The paper examines the key challenges in securing cloud environments, including the evolving nature of security threats and the limitations of conventional IDS. The study delves into the various ML-IDS models proposed to address these challenges. It reviews the fundamental concepts, architectures, and techniques employed in these integrated systems, covering a range of ML and IDS approaches. Furthermore, the survey discusses the emerging trends and future research directions in this field, highlighting the need for improved cloud security.
+Keywords: Cloud Computing; Security; Machine Learning (ML); Intrusion Detection System (IDS); Threat Detection
+
+Miriam Kappe, Ralf-Christian Härting, Christoph Karg, Demian Deffner,
+Cybersecurity in SMEs – Drivers of Cybercrime, Insufficient Equipment and Prevention,
+Procedia Computer Science,
+Volume 225,
+2023,
+Pages 3631-3640,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2023.10.358.
+(https://www.sciencedirect.com/science/article/pii/S1877050923015168)
+Abstract: Following scientific contribution bundles results from the research project "CyberWuP", which is supported by the Ministerium des Inneren, für Digitalisierung und Kommunen Baden-Württemberg (Germany). Results on three research questions of related studies are presented. Key data on the current equipment and know-how regarding cybersecurity in SMEs as well as information on the required support of SMEs are provided. In addition, a structural equation model is used, which shows the significant positive influence of "motives for crime" and "lack of prevention" on cybercrime as a threat to SMEs.
+Keywords: Cybersecurity; SME; Cybercrime; Prevention; Structural Equation Modeling, Empirical Results; Quantitative Study
+
+Giovanni Ciaramella, Fabio Martinelli, Christian Peluso, Antonella Santone, Francesco Mercaldo,
+A method for real-world privacy-preserving Android malware detection through Federated Machine Learning,
+Information and Software Technology,
+Volume 189,
+2026,
+107892,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2025.107892.
+(https://www.sciencedirect.com/science/article/pii/S0950584925002319)
+Abstract: Privacy is one of the most critical issues associated with spreading the Internet of Things and Internet of Everything devices. Over the years, several methods have been introduced to address this phenomenon. In 2017, Google introduced the concept of Federated Machine Learning. This paradigm allows models to be trained collaboratively across multiple decentralized devices or servers, holding local data samples without exchanging them. This approach enhances data privacy and security by ensuring raw data remains on local devices while only model updates are shared and aggregated. This paper presents a privacy-preserving Android malware detector based on Federated Machine Learning. As a first step, we built a dataset comprising over 40,000 Android applications, including trusted and malicious (belonging to 71 malware families) samples. Afterward, we conducted experiments leveraging three different architectures by exploiting the CIFAR-10 and the ImageNet datasets, employing hyperparameters determined through a Grid Search algorithm by exploiting 40 clients. Moreover, the experimental analysis uses two distributions: Independent and identically distributed and non-independent and identically distributed data. To conclude the Federated Machine Learning experiments, we trained models for each architecture, with both weight types and distribution models, by applying the Clipping Norm Aggregator. The results exhibit interesting performances with Independent and identically distributed data, achieving an accuracy of 0.873 without normalization and 0.877 with the Clipping Norm aggregator. However, with non-independent and identically distributed data, the model accuracy equals 0.865 without normalization, 0.864 with the Clipping Norm aggregator using Custom MobileNet 2. In conclusion, to compare Federated Machine Learning with a centralized training approach, we trained several models adopting the same dataset, dataset splitting, and architectures, achieving an accuracy of 0.944 using InceptionV3. The outcomes show that the proposed method can provide engaging performances in privacy-preserving Android malware detection.
+Keywords: Malware; Mobile; Machine learning; Federated Machine Learning; Privacy; Android; Security
+
+Bronagh Lanigan, Zeinab Rezaeifar, Federico Cruciani, Michael Milliken, Jordan Vincent, Samuel Moore, Muhammad Aaqib, Alan Mills, Pushpinder K. Chouhan, Alfie Beard, Chris D. Nugent, Luke Chen, Alex Healing,
+Alert correlation for intelligent threat detection and response,
+Intelligent Systems with Applications,
+Volume 28,
+2025,
+200606,
+ISSN 2667-3053,
+https://doi.org/10.1016/j.iswa.2025.200606.
+(https://www.sciencedirect.com/science/article/pii/S2667305325001322)
+Abstract: With the increasing diversity of IoT devices, keeping IT systems secure is becoming increasingly difficult. Attackers exploit vulnerabilities within the system in order to access sensitive information, typically reaching their objective through several steps. Current Intrusion Detection Systems (IDSs) focus on low-level alerts, and tend to produce a high rate of false positives. This type of information alone is insufficient for the detection of sophisticated attack scenarios such Advanced Persistent Threats (APTs). Consequently, correlation techniques have recently been introduced to correlate alerts and reconstruct attack scenarios, however, various attack scenarios exist, with diverse characteristics. Also, different steps of the APTs scenarios may have their own characteristics. Therefore, finding a proper method that covers all cases remains a challenge. Moreover, after detecting APTs, how the system should respond to these attacks to avoid sabotage to the system remains a challenge. Thus, in this paper, first for detection of the attacks, we classify different cases, and then, a method based on different characteristics of attack patterns is proposed to detect APT scenarios. The proposed method consists of two main phases: APT detection and the intelligent hybrid response framework. In APT detection phase, similar alerts are aggregated and attack graphs are generated based on a similarity matrix. These graphs, combined with third party API data enable alert correlation and APT scenario detection. Entity graphs are then created to visualise host behaviour, and alert graphs are analysed to detect APT scenarios. In the response phase, attack graphs produced from the correlation inform the hybrid response framework, integrating knowledge and data-driven components that facilitate automated or recommended mitigation. The approach was evaluated on the ZeekData24 dataset. Obtained precision and recall on the malicious traffic was observed to be 96.65% and 87.04% respectively. The results show that our approach can effectively filter false positive alerts with a reduction of the data going from 10,063 alerts daily to 586 meta-alerts, pruned to 48 attack graphs and finally reduced to 20 suspicious attack graphs.
+Keywords: Advanced Persistent Threat (APT); Correlation engine; Intrusion Detection System (IDS); Multi-step attack; Intrusion Response System (IRS)
+
+Adeela Bashir, Zia Ush Shamszaman, Zhao Song, The Anh Han,
+Co-evolutionary dynamics of attack and defence in cybersecurity,
+Knowledge-Based Systems,
+Volume 340,
+2026,
+115750,
+ISSN 0950-7051,
+https://doi.org/10.1016/j.knosys.2026.115750.
+(https://www.sciencedirect.com/science/article/pii/S095070512600482X)
+Abstract: In the evolving digital landscape, it is crucial to study the dynamics of cyberattacks and defences. This study uses an Evolutionary Game Theory (EGT) framework to investigate the evolutionary dynamics of attacks and defences in cyberspace. We develop a two-population asymmetric game between attacker and defender to capture the essential factors of costs, potential benefits, and the probability of successful defences. Through mathematical analysis and numerical simulations, we find that systems with high defence intensities (at least 80%) show stability with minimal attack frequencies (at most 10%), whereas low-defence environments (lower than 50%) show instability and are vulnerable to attacks. We simulate 100,000 randomly sampled games and observe three key results: (i) the defend and attack equilibrium remains stable in 39.8% of configurations; (ii) increasing the defence success rate from 0.2 to 0.8 reduces the frequency of successful attacks by nearly 50%; and (iii) in over 80% of sampled games the system converges to a stable boundary equilibrium, indicating robust evolutionary dynamics. We validate these outcomes using a public dataset of real-world cyber incidents (2004–2020). Our theoretical findings align with this historical data, demonstrating the interdisciplinary impact, such as fraud detection, risk management and cybersecurity decision-making. Our EGT framework uniquely captures co-evolving attacker-defender populations, achieves stable equilibrium outcomes, and demonstrates robustness through large-scale random game analysis and social welfare evaluation. Overall, our analysis suggests that adaptive cybersecurity strategies based on EGT can improve resource allocation, enhance system resilience, and reduce the overall risk of cyberattacks. By incorporating real-world data, this study demonstrates the applicability of EGT in addressing the evolving nature of cyber threats and the need for secure digital ecosystems through strategic planning and proactive defence measures.
+Keywords: Evolutionary game theory; Cyber security decision support; Ransomware; Adaptive defence strategies; AI-driven threat analysis; Behavioural analysis; Cyber attacks
+
+
+Contents,
+Procedia Computer Science,
+Volume 258,
+2025,
+Pages iii-xxvi,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(25)01840-X.
+(https://www.sciencedirect.com/science/article/pii/S187705092501840X)
+
+Ebru Yagmur, Cemal Kocak, Ayse Keles,
+Graph Neural Networks and Graph Autoencoders for intrusion detection systems: A systematic review, taxonomy and comparative analysis,
+Computer Networks,
+Volume 288,
+2026,
+112598,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2026.112598.
+(https://www.sciencedirect.com/science/article/pii/S1389128626006109)
+Abstract: As the volume and complexity of network-based attacks escalate, traditional Intrusion Detection Systems (IDS) encounter significant challenges, including data imbalance, limited availability of labeled datasets, and the detection of zero-day threats. In this context, Graph Neural Networks (GNNs), capable of modeling the topological structure and relational dependencies of network traffic, have emerged as a pivotal research domain. However, the role of Graph Autoencoders (GAEs), characterized by their unsupervised learning capabilities, remains relatively underexplored in the IDS literature. This study provides a systematic and PRISMA-based evaluation of GNN and GAE-based approaches in IDS. In contrast to existing surveys, this study provides a structured categorization of the literature across three primary dimensions: (i) Architectural Approaches, (ii) Application Domains, with a particular emphasis on IoT/IIoT environments, and (iii) System Objectives. Each dimension is systematically analyzed with respect to graph construction methods, learning paradigms, model components, datasets, evaluation metrics, and comparative performance results. Our findings indicate that while supervised GNN models excel in learning known attack patterns, GAE-based frameworks significantly enhance anomaly detection through label-independent structures. Furthermore, hybrid GNN-GAE architectures demonstrate superior generalizability by integrating representation learning with robust decision-making. Consequently, this review establishes a multidimensional perspective on hybrid methodologies, highlights performance trade-offs across different model categories, and defines a strategic research roadmap to address open challenges, including scalability, explainability (XAI), and real-time processing.
+Keywords: Anomaly detection; Cybersecurity; Deep learning; Graph Autoencoders; Graph Neural Networks; Network intrusion detection systems
+
+Methaq A. Shyaa, Noor Farizah Ibrahim, Zurinahni Zainol, Rosni Abdullah, Mohammed Anbar, Laith Alzubaidi,
+Evolving cybersecurity frontiers: A comprehensive survey on concept drift and feature dynamics aware machine and deep learning in intrusion detection systems,
+Engineering Applications of Artificial Intelligence,
+Volume 137, Part A,
+2024,
+109143,
+ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2024.109143.
+(https://www.sciencedirect.com/science/article/pii/S0952197624013010)
+Abstract: Intrusion Detection Systems (IDS) have become pivotal in safeguarding information systems against evolving threats. Concurrently, Concept Drift presents a significant challenge in machine learning, affecting the adaptability and accuracy of predictive models in dynamic environments. Understanding the synergy between IDS and Concept Drift is crucial for developing robust security systems. The motivation behind this survey is driven by the emerging complexities in cyber threats and the dynamic nature of data streams, which necessitate advanced IDS capable of adapting to Concept and Feature Drift. Our analysis reveals a glaring omission in the existing literature—the integration of Concept Drift and Feature Drift within IDS. Most studies have focused on Concept Drift in a general context or on IDS but have yet to comprehensively consider the implications of data dynamics. This oversight has led to a fragmented understanding and suboptimal approaches to tackling modern cyber threats. To address this, we propose a comprehensive review that delves into the role of machine learning in IDS, explicitly focusing on Concept and Feature Drift. We have proposed a framework that includes all the necessary components for a drift-aware IDS. The framework incorporates dynamic feature selection, adaptive learning algorithms, and continuous monitoring techniques to handle Concept Drift and Feature Drift effectively. The survey highlights state-of-the-art methodologies and current challenges in integrating these concepts. The methodology involves an exhaustive analysis of published works from 2019 to 2024, comparing and contrasting various models and approaches. This includes a detailed examination of Concept Drift-aware IDS methods, dynamic feature selection techniques, and the impact of high dimensionality in IDS. These quantitative improvements underscore the necessity for developing adaptive and resilient IDS. The survey uncovers under-represented areas in current research, paving the way for future investigations. By highlighting these gaps and providing comparative data, the survey sets a clear direction for upcoming research efforts to foster the development of more dynamic and adaptable IDS solutions. The quantitative experimental evaluation of the proposed framework is planned to be conducted in a future article, where we will assess its effectiveness and performance in real-world scenarios.
+Keywords: Concept drift; Feature Drift; Data stream; Cybersecurity; Intrusion detection; Online learning
+
+Zahi Kapri, Edita Grolman, Ikuya Morikawa, Toshiya Shimizu, Yuval Elovici, Asaf Shabtai,
+Using image conversion techniques to detect adversarial examples in machine learning models for tabular data,
+Applied Soft Computing,
+Volume 181,
+2025,
+113288,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2025.113288.
+(https://www.sciencedirect.com/science/article/pii/S156849462500599X)
+Abstract: Most adversarial detection methods are designed for deep neural networks (DNNs) trained on homogeneous data (e.g., images), which leaves machine learning (ML) models for tabular data particularly vulnerable to adversarial attacks. This paper introduces two novel approaches for the detection of adversarial examples in tabular data that transform tabular data into image representations, enabling the use of convolutional neural networks (CNNs) to improve adversarial robustness. The first is an unsupervised framework that exploits explainability techniques to compare model behavior using two distinct data representations: the original tabular form and its transformed image-based counterpart. By analyzing discrepancies in feature attributions and model predictions, this approach detects adversarial examples in a model- and attack-agnostic manner. The second is a supervised method utilizing transfer learning which leverages a large-scale pretrained image classification model to extract adversarial patterns from converted tabular data, significantly enhancing detection accuracy with minimal training overhead. The evaluation of these approaches, which assessed their ability to detect multiple types of attacks, was performed on seven structured datasets. Both approaches were shown to outperform five state-of-the-art adversarial detection methods, achieving near-perfect detection rates in most cases. This work pioneers the integration of multi-view learning, explainable AI (XAI), and transfer learning for adversarial detection in tabular data, providing a novel and highly effective paradigm for securing ML models in real-world applications.
+Keywords: Security; Adversarial detection; Tabular data; Transfer learning; Image conversion
+
+Md. Alamgir Hossain, Md. Samiul Islam,
+HTA-BotDef: A novel hierarchical tree aggregation for scalable and privacy preserving botnet attack detection with federated learning,
+Journal of Information and Intelligence,
+Volume 4, Issue 3,
+2026,
+Pages 251-271,
+ISSN 2949-7159,
+https://doi.org/10.1016/j.jiixd.2025.12.004.
+(https://www.sciencedirect.com/science/article/pii/S2949715925000745)
+Abstract: The accelerating sophistication and diversity of botnet attacks continue to undermine network resilience, necessitating defense frameworks that are both decentralized and privacy-preserving. This study presents HTA-BotDef, a novel Hierarchical Tree Aggregation (HTA) framework designed for scalable and secure botnet detection through Federated Learning (FL). Unlike conventional centralized paradigms, HTA-BotDef enables distributed clients to collaboratively train a global detection model without exchanging raw data, thereby preserving privacy while maintaining high detection efficacy. To emulate real-world, non-IID network conditions, the framework integrates heterogeneous datasets including N-BaIoT, ISCX, MedBIoT, and NCC2, encompassing diverse botnet families such as Mirai, Bashlite, IRC Bot, Torii, Neris, and Rbot. The proposed architecture combines advanced feature selection strategies, correlation analysis, mutual information, and Principal Component Analysis (PCA) with Random Forest-based local classifiers, aggregated via the hierarchical tree mechanism to form an adaptive and resilient global model. Dynamic hyperparameter optimization further enhances cross-client generalization and convergence stability. Extensive experiments demonstrate consistent and near-perfect performance, with accuracy, precision, and recall values exceeding 99.99% even under severe class imbalance. The findings establish HTA-BotDef as a highly scalable and privacy-preserving solution for real-time botnet detection, offering a significant advancement toward trustworthy and decentralized network defense systems.
+Keywords: Hierarchical tree aggregation; Collaborative botnet attack detection; Federated learning in cybersecurity; Non-IID approach in security; Intrusion detection systems; Scalable botnet defense
+
+
+Contents,
+Procedia Computer Science,
+Volume 230,
+2023,
+Pages iii-viii,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(23)02145-2.
+(https://www.sciencedirect.com/science/article/pii/S1877050923021452)
+
+Ahsan Nazir, Jingsha He, Nafei Zhu, Ahsan Wajahat, Xiangjun Ma, Faheem Ullah, Sirajuddin Qureshi, Muhammad Salman Pathan,
+Advancing IoT security: A systematic review of machine learning approaches for the detection of IoT botnets,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 35, Issue 10,
+2023,
+101820,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2023.101820.
+(https://www.sciencedirect.com/science/article/pii/S1319157823003749)
+Abstract: The Internet of Things (IoT) has transformed many aspects of modern life, from healthcare and transportation to home automation and industrial control systems. However, the increasing number of connected devices has also led to an increase in security threats, particularly from botnets. To mitigate these threats, various machine learning (ML) and deep learning (DL) techniques have been proposed for IoT botnet attack detection. This systematic review aims to identify the most effective ML and DL techniques for detecting IoT botnets by delving into benchmark datasets, evaluation metrics, and data pre-processing techniques in detail. A comprehensive search was conducted in multiple databases for primary studies published between 2018 and 2023. Studies were included if they reported the use of ML or DL techniques for IoT botnet detection. After screening 1,567 records, 25 studies were included in the final review. The findings suggest that ML and DL techniques show promising results in detecting IoT botnet attacks, outperforming traditional signature-based methods. However, the effectiveness of the techniques varied depending on the dataset, features, and evaluation metrics used. Based on the synthesis of the findings, this review proposes a taxonomy for ML and DL techniques in IoT botnet attack detection and provides recommendations for future research in this area. This review illuminates the considerable potential of ML and DL approaches in bolstering the detection of IoT botnet attacks, thereby offering valuable insights to researchers involved in the domain of IoT security.
+Keywords: Internet of things; Machine learning; Systematic review; IoT security; IoT botnet detection; Deep learning
+
+Hanan Bahassi, Nahid Edddermoug, Abdeljebar Mansour, Azmi Mohamed,
+Toward an exhaustive review on Machine Learning for Cybersecurity,
+Procedia Computer Science,
+Volume 203,
+2022,
+Pages 583-587,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.07.083.
+(https://www.sciencedirect.com/science/article/pii/S1877050922006883)
+Abstract: Cyber-attacks are becoming more and more multiple and sophisticated, Causing profound consequences on humans and their organization. This has led researchers and specialists to put measures continuously to improve detection methods. With the wide scale use of machine learning (ML) in various field, lot of research has shown that the combination of this technology with traditional detection tools brings added value in cybersecurity. In this context, this paper list the most popular cybersecurity attack, outlines the frequently used machine learning algorithms for attack detection and prediction.
+Keywords: Cybersecurity; Cyber-attacks; Machine Learning
+
+Shoeb Ali Syed, Zohaib Mushtaq, Akbare Yaqub, Saifur Rahman, Muhammad Irfan, Saleh Al Dawsari,
+NeuroChain Sentinel: A Brain-Inspired Anomaly Detection System Using Spiking Neural Networks for Zero-Day Threat Identification in Blockchain Networks,
+Computers, Materials and Continua,
+Volume 88, Issue 1,
+2026,
+,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2026.076869.
+(https://www.sciencedirect.com/science/article/pii/S1546221826004182)
+Abstract: Blockchain networks are under mounting pressure from emerging complex zero-day attacks that cannot be prevented with conventional security measures. In this paper, we introduce NeuroChain Sentinel, a new bio-inspired cybersecurity model based on spiking neural networks for detecting anomalies in a distributed ledger system in real time. The main innovations are: a Temporal Spike Pattern Recognition algorithm for simulating the biological timing of the neural system to detect malicious transaction patterns; a distributed consensus-verification topology combined with blockchain algorithms; and small-scale neuromorphic engineering, resulting in an 87% reduction in computational load over conventional deep neural networks. In contrast to current rule-based or supervised mechanisms that use labeled attack data, NeuroChain Sentinel uses unsupervised learning with spike-timing-dependent plasticity and automatically discovers novel attack vectors, such as smart contract exploits, 51% attacks, and vulnerabilities in consensus mechanisms. An extensive analysis of Ethereum fraud detection data reveals that 99.64% of all data is detected with a 0.8% false-positive (FP) rate, and the Receiver Operating Characteristic-Area Under the Curve (ROC-AUC) value is 0.9999. The Matthews Correlation Coefficient (MCC) is 0.9897. Given these advantages, the existing implementation is tested only against Ethereum transaction information and has not yet been extended to heterogeneous blockchain architectures. The framework will be generalized to many blockchain platforms, scalability in high-throughput environments will be improved, and its robustness against adversarial attacks will be enhanced.
+Keywords: Blockchain security; spiking neural networks; zero-day threat detection; neuromorphic computing; anomaly detection; spike-timing-dependent plasticity; distributed ledger technology
+
+Matteo Brosolo, Asmitha K. A., Mauro Conti, Rafidha Rehiman K. A., Muhammed Shafi K. P., Serena Nicolazzo, Antonino Nocera, Vinod P.,
+Security through the eyes of AI: How visualization is shaping malware detection,
+Computer Science Review,
+Volume 61,
+2026,
+100914,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2026.100914.
+(https://www.sciencedirect.com/science/article/pii/S1574013726000237)
+Abstract: Malware, a persistent cybersecurity threat, increasingly targets interconnected digital systems such as desktop, mobile, and IoT platforms through sophisticated attack vectors. By exploiting these vulnerabilities, attackers compromise the integrity and resilience of modern digital ecosystems. To address this risk, security experts actively employ machine learning or deep learning-based strategies, integrating static, dynamic, or hybrid approaches to categorize malware instances. Despite their advantages, these methods have inherent drawbacks, and malware variants persistently evolve with increased sophistication, necessitating advancements in detection strategies. Visualization-based techniques are emerging as an alternative representation strategy that enables machine learning–based detection and classification across platforms such as desktop, mobile, IoT, and distributed systems, as well as through the analysis of network packet capture files. By transforming malware artifacts into visual representations, these approaches expose structural patterns that are often regarded as intuitively interpretable and can be further analyzed using explainable AI methods. In this comprehensive survey of more than 100 high-quality research articles, we evaluate existing visualization-based approaches applied to malware detection and classification. As a first contribution, we propose a new all-encompassing taxonomy to study the landscape of visualization-based malware detection techniques. Within this taxonomy, we systematically analyze state-of-the-art approaches across the critical stages of the malware detection pipeline. By examining not only the individual techniques but also how they are combined to produce the final solution, we shed light on the main challenges in visualization-based approaches and provide insights into the advancements and potential future directions in this critical field.
+Keywords: Visualization-based malware detection; Neural networks; Adversarial attack; Concept drift; Explainability
+
+Muhammad Nadeem, Ali Arshad, Saman Riaz, SyedaWajiha Zahra, Muhammad Rashid, Shahab S. Band, Amir Mosavi,
+Preventing Cloud Network from Spamming Attacks Using Cloudflare and KNN,
+Computers, Materials and Continua,
+Volume 74, Issue 2,
+2022,
+Pages 2641-2659,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.028796.
+(https://www.sciencedirect.com/science/article/pii/S1546221822003976)
+Abstract: Cloud computing is one of the most attractive and cost-saving models, which provides online services to end-users. Cloud computing allows the user to access data directly from any node. But nowadays, cloud security is one of the biggest issues that arise. Different types of malware are wreaking havoc on the clouds. Attacks on the cloud server are happening from both internal and external sides. This paper has developed a tool to prevent the cloud server from spamming attacks. When an attacker attempts to use different spamming techniques on a cloud server, the attacker will be intercepted through two effective techniques: Cloudflare and K-nearest neighbors (KNN) classification. Cloudflare will block those IP addresses that the attacker will use and prevent spamming attacks. However, the KNN classifiers will determine which area the spammer belongs to. At the end of the article, various prevention techniques for securing cloud servers will be discussed, a comparison will be made with different papers, a conclusion will be drawn based on different results.
+Keywords: Intrusion prevention system; spamming; KNN classification; spam; cyber security; botnet
+
+Anil Pudasaini, Muna Al-Hawawreh, Mohamed Reda Bouadjenek, Hakim Hacid, Sunil Aryal,
+A comprehensive study of audio profiling: Methods, applications, challenges, and future directions,
+Neurocomputing,
+Volume 640,
+2025,
+130334,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2025.130334.
+(https://www.sciencedirect.com/science/article/pii/S0925231225010069)
+Abstract: Audio profiling is at the forefront of a technological breakthrough, offering rich insights into human behavior, emotions, physical attributes, and environmental contexts through detailed analysis of voice data. As we embrace an era where the integration of smart technologies equipped with the ability to capture sound is becoming ubiquitous, the capacity to accurately infer personal traits such as age, gender, height, weight, emotional state, personality, and even environmental contexts through voice analysis opens up vast opportunities across law enforcement, healthcare, social and commercial services, and entertainment. This emerging field promises to enhance our interaction with technology by not only understanding who we are but also by interpreting the world around us. However, the remarkable landscape is fraught with challenges, including data imbalances, the complexity of predictive models, and significant privacy concerns regarding the handling of sensitive paralinguistic information. This survey explores deep into the current landscape of audio profiling, examining the techniques and datasets in use, and showcasing its diverse applications while highlighting the need for advanced methodologies, enriched dataset development, and robust privacy preservation techniques.
+Keywords: Audio profiling; User profiling; Speaker profiling; Voice privacy; Privacy preservation; Personality detection; Age detection; Emotion detection; Acoustic event detection; Personality traits detection; Voice pathology detection; Mental health inference; Acoustic scene classification; Gender detection
+
+Mays Abukeshek, Mohammed Al-Mhiqani, Simon Parkinson, Saad Khan, George Bearfield,
+Cybersecurity in intelligent railway systems: Taxonomy, research trends, challenges, and future directions,
+Computers and Electrical Engineering,
+Volume 132,
+2026,
+110994,
+ISSN 0045-7906,
+https://doi.org/10.1016/j.compeleceng.2026.110994.
+(https://www.sciencedirect.com/science/article/pii/S0045790626000662)
+Abstract: The rapid digitalisation unfolding in railway systems poses new cybersecurity concerns, thereby requiring solutions that will take the necessary steps to defend against tangible emerging threats. This study aims to systematically review the current cybersecurity research landscape within railway systems. Using a systematic protocol, we comprehensively searched five key online databases: IEEE Xplore, Web of Science, Scopus, ACM, and ScienceDirect. These online databases are recognised for their overall broad coverage and the exhibition of relevance to this study's purpose. Our systematic selection process, facilitated through a predetermined set of inclusion and exclusion criteria, resulted in 114 relevant articles. Among them, 51.8% of the articles reviewed also addressed Control System Security Solutions, while 14% of the articles examined Network Security Solutions, and 12.3% addressed Data Protection and Privacy Solutions. 7% of the articles studied Awareness and Training Solutions, while the remaining 14.9% adopted other approaches. Results identified several significant gaps and challenges relating to railway cybersecurity research, which include issues relating to embracing critical technologies, confirming data privacy, and the need for ongoing education and training of railway workers. Additionally, the study indicated a lack of standardised performance measures and the use of testing datasets, which will impact confidence in measuring the effectiveness of cybersecurity solutions. Ultimately, this research paper advances understanding and contributions to the current railway cybersecurity research landscape, while providing critical recommendations for future research. Efforts towards enhancing international collaboration, adopting emergent technologies such as AI and Blockchain and prioritising education and awareness initiatives are some of the most critical emerging next steps related to cybersecurity and resilience of railway systems.
+Keywords: Cybersecurity; Railway system; Cyber-attack; Train; Transportation systems and cyber threats
+
+Francisco Jáñez-Martino, Rocío Alaiz-Rodríguez, Víctor González-Castro, Eduardo Fidalgo, Enrique Alegre,
+Classifying spam emails using agglomerative hierarchical clustering and a topic-based approach,
+Applied Soft Computing,
+Volume 139,
+2023,
+110226,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2023.110226.
+(https://www.sciencedirect.com/science/article/pii/S1568494623002442)
+Abstract: Spam emails are unsolicited, annoying and sometimes harmful messages which may contain malware, phishing or hoaxes. Unlike most studies that address the design of efficient anti-spam filters, we approach the spam email problem from a different and novel perspective. Focusing on the needs of cybersecurity units, we follow a topic-based approach for addressing the classification of spam email into multiple categories. We propose SPEMC-15K-E and SPEMC-15K-S, two novel datasets with approximately 15K emails each in English and Spanish, respectively, and we label them using agglomerative hierarchical clustering into 11 classes. We evaluate 16 pipelines, combining four text representation techniques -Term Frequency-Inverse Document Frequency (TF-IDF), Bag of Words, Word2Vec and BERT- and four classifiers: Support Vector Machine, Näive Bayes, Random Forest and Logistic Regression. Experimental results show that the highest performance is achieved with TF-IDF and LR for the English dataset, with a F1 score of 0.953 and an accuracy of 94.6%, and while for the Spanish dataset, TF-IDF with NB yields a F1 score of 0.945 and 98.5% accuracy. Regarding the processing time, TF-IDF with LR leads to the fastest classification, processing an English and Spanish spam email in 2ms and 2.2ms on average, respectively.
+Keywords: Spam detection; Multi-classification; Image-based spam; Hidden text; Text classification; Word embedding; Term frequency
+
+Vikas Shukla, Rekha Agarwal, Rajesh Kumar Tyagi,
+TECS: A Trust-Aware Modular Framework to Elevate Edge Security to Data Center Compliance Standards,
+Procedia Computer Science,
+Volume 282,
+2026,
+Pages 408-418,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.05.088.
+(https://www.sciencedirect.com/science/article/pii/S1877050926014249)
+Abstract: Edge computing offers tremendous advantages in terms of latency, scalability, and localized processing, but it falls short of the robust security, trust, and compliance standards maintained in centralized data centers. To bridge this critical gap, we propose TECS (Trust-Aware Edge Compliance Stack), a modular framework designed to align edge environments with enterprise-grade security and regulatory requirements such as GDPR, HIPAA, and ISO 27001. TECS integrates multiple security enablers, including trusted platform modules (TPM), federated learning for real-time threat detection, policy-as-code enforcement using lightweight agents, and blockchain-based audit logging. This paper outlines the architectural components of TECS, classifies key security-compliance gaps in current edge infrastructures, and surveys supporting technologies. The proposed framework serves as a blueprint to improve compliance readiness, trust guarantees, and resilience of edge systems while maintaining their decentralized benefits. Our work offers a practical path forward to secure edge deployments in critical sectors such as healthcare, smart manufacturing, and the IoT. We instantiate TECS in a simulation environment with 50 heterogeneous edge nodes and evaluate its feasibility via federated anomaly detection, policy-as-code enforcement, and blockchain logging. The simulated deployment achieves high anomaly detection accuracy, low policy enforcement latency, and stable trust scores for uncompromised nodes, demonstrating that TECS can approximate data center-grade security properties in edge settings while remaining lightweight and modular.
+Keywords: Edge Computing; TECS; Security; Framework; IoT
+
+Alladean Chidukwani, Sebastian Zander, Polychronis Koutsakis,
+Cybersecurity preparedness of small-to-medium businesses: A Western Australia study with broader implications,
+Computers & Security,
+Volume 145,
+2024,
+104026,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104026.
+(https://www.sciencedirect.com/science/article/pii/S0167404824003316)
+Abstract: This study was prompted by the scarcity of focused quantitative research on the cybersecurity of SMBs. Our research aimed to understand the factors influencing SMBs' approach to cybersecurity, their level of threat awareness and the importance placed on cybersecurity. It also explored the extent to which NIST CSF practices are implemented by SMBs while also detecting and ranking the prevalent challenges faced by SMBs. Additionally, resources that SMBs turn to for help and guidance were also evaluated. While the survey-based study was on Western Australian SMBs, the results are of more general and wider interest. Our study found the lack of funds to be the biggest hindrance to cybersecurity, along with a lack of knowledge on where to start implementing good security practices. SMBs also lacked familiarity with relevant regulations and frameworks. The study highlights areas for improvement, such as access control mechanisms, individual user accounts, formalised policies and procedures, and dedicated budgets. SMBs heavily rely on Google search for cybersecurity information, emphasising the need for optimised search results from authoritative sources. IT service providers and informal networks also emerge as important sources of cybersecurity guidance, while local universities could assist SMBs but remain underutilised in this regard. Interestingly, factors such as organisational size, industry sector, and revenue level did not significantly impact SMBs' perception of vulnerability to cyber threats. However, further investigation is needed to evaluate the effectiveness of different IT service models for SMBs' cybersecurity needs. Overall, the research provides valuable insights into the specific gaps and challenges faced by SMBs in the cybersecurity domain, as well as their preferred methods of seeking and consuming cybersecurity assistance. The findings can guide the development of targeted strategies and policies to enhance the cybersecurity posture of SMBs.
+Keywords: Cybersecurity threat awareness; Cybersecurity challenges in SMBs; Cybersecurity controls; Cybersecurity factors in SMBs; Cybersecurity guidance for SMBs; Cybersecurity gaps in SMBs; Cybersecurity legislation and SMBs; Cybersecurity legislation compliance; SMB cybersecurity awareness; NIST CSF in SMBs
+
+Vanlalruata Hnamte, Jamal Hussain,
+DCNNBiLSTM: An Efficient Hybrid Deep Learning-Based Intrusion Detection System,
+Telematics and Informatics Reports,
+Volume 10,
+2023,
+100053,
+ISSN 2772-5030,
+https://doi.org/10.1016/j.teler.2023.100053.
+(https://www.sciencedirect.com/science/article/pii/S2772503023000130)
+Abstract: In recent years, all real-world processes have been shifted to the cyber environment practically, and computers communicate with one another over the Internet. As a result, there is a rising number of network security vulnerabilities, and network administrators are unable to secure their networks from all forms of cyberattacks. Many techniques for network intrusion detection have also been developed. However, they encounter significant challenges as a result of the ongoing emergence of new vulnerabilities that present systems cannot comprehend. We are motivated by deep learnings exceptional performance in various detection and identification tasks, we present an intelligent and efficient network intrusion detection system (NIDS) based on Deep Learning (DL). In this study, we present a deep learning-based IDS for attack detection. The model has been trained with real-time traffic datasets; CICIDS2018 and Edge_IIoT datasets. The performance of the model is investigated using multiclass classification and achieved a 100% and 99.64% accuracy rate respectively when trained and tested with the datasets.
+Keywords: Deep learning; DDoS; IDS; Bilstm; CNN; DCNNBiLstm
+
+Dorottya Zelenyanszki, Zhé Hóu, Kamanashis Biswas, Vallipuram Muthukkumarasamy,
+A graph neural network approach to cluster user behaviours in decentralized finance,
+Applied Soft Computing,
+Volume 196,
+2026,
+115102,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2026.115102.
+(https://www.sciencedirect.com/science/article/pii/S1568494626005508)
+Abstract: Decentralized Finance (DeFi) applications involve a large volume of funds and exhibit diverse user behaviours, including malicious activities such as smart contract exploits and financial scams. Existing approaches struggle to capture complex behaviours. To address this gap, we propose a general Blockchain User Behaviour Analysis (BUBA) pipeline for DeFi security. The pipeline presents an automated action formation process that takes blockchain transactions as inputs and outputs user actions. In addition, BUBA introduces a dual Graph Neural Network (GNN) model that jointly captures user action features, contract and token interactions, and heterogeneous graph structure information to produce rich behavioural embeddings, enabling effective clustering of semantically meaningful user behaviours. We evaluate the proposed pipeline on Uniswap V3, where it outperforms baseline methods in identifying and differentiating suspicious behaviours. A further case study on Sushiswap V2 demonstrates the generalisability of the pipeline across DeFi applications.
+Keywords: Blockchain; User behaviour; DeFi; Transaction analysis; Clustering; GNN
+
+Mr. K Karthick, G Kiruthiga, P Ms Saraswathi, B Dhiyanesh, R Radha,
+A Subset Scaling Recursive Feature Collection Based DDoS Detection Using Behavioural Based Ideal Neural Network For Security In A Cloud Environment,
+Procedia Computer Science,
+Volume 215,
+2022,
+Pages 509-518,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.12.053.
+(https://www.sciencedirect.com/science/article/pii/S187705092202124X)
+Abstract: The Cloud Computing model improves cloud resources and reduces cloud user latency. The Cloud Computing model expands services such as network equipment, computer capabilities and storage devices. Cloud services are distributed naturally so that millions of users can share. Because of this, the cloud environment has many security tasks. Distributed Denial of Service (DDoS) Attacks and Techniques for Detecting and Preventing analysis in a cloud computing environment. Previous analysis has some drawbacks in DDoS attack detection, including security issues, Low Accuracy, and data loss. Identifying a DDoS attack is very difficult because it is a computational problem that needs to be addressed. To overcome the issues, this work proposed the method, Subset Scaling Recursive Factor Feature selection (S2RF2S), used to detect DDoS attacks based on Lattice Structural access rate using Soft-Max Behavioral Based Ideal Neural Network (SxB2IN2) used to detect DDoS attack detection. Initially, using the collection of the dataset for analysis in preprocessing step and reducing the imbalanced or irrelevant data from the dataset. Then, Subset Scaling Recursive Factor Feature selection (S2RF2S) for filtering the relational features based on the Lattice structural access rate. The lack of traffic bandwidth aspect balances; Social Spider Optimization analyzes these mutual balances to select Attack Features (S2OSAF) using features based on each feature's weights. Soft-Max activation for creating neurons to evaluate the features into subgroup feature selection and training with Behavioral Based Ideal Neural Network (SxB2IN2). This proposed system performs better for data loss and detecting DDoS attacks. The simulation results show the performance of the proposed method to avoid security issues in Cloud Computing.
+Keywords: Distributed Denial of Service; Feature selection; Behavioral Based Ideal Neural Network; Lattice Structural Access Rate; Soft-Max activation; attack; Cloud Computing
+
+Fatima Asiri, Wajdan Al Malwi, Fahad Masood, Mohammed S. Alshehri, Tamara Zhukabayeva, Syed Aziz Shah, Jawad Ahmad,
+Privacy Preserving Federated Anomaly Detection in IoT Edge Computing Using Bayesian Game Reinforcement Learning,
+Computers, Materials and Continua,
+Volume 84, Issue 2,
+2025,
+Pages 3943-3960,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.066498.
+(https://www.sciencedirect.com/science/article/pii/S1546221825006575)
+Abstract: Edge computing (EC) combined with the Internet of Things (IoT) provides a scalable and efficient solution for smart homes. The rapid proliferation of IoT devices poses real-time data processing and security challenges. EC has become a transformative paradigm for addressing these challenges, particularly in intrusion detection and anomaly mitigation. The widespread connectivity of IoT edge networks has exposed them to various security threats, necessitating robust strategies to detect malicious activities. This research presents a privacy-preserving federated anomaly detection framework combined with Bayesian game theory (BGT) and double deep Q-learning (DDQL). The proposed framework integrates BGT to model attacker and defender interactions for dynamic threat level adaptation and resource availability. It also models a strategic layout between attackers and defenders that takes into account uncertainty. DDQL is incorporated to optimize decision-making and aids in learning optimal defense policies at the edge, thereby ensuring policy and decision optimization. Federated learning (FL) enables decentralized and unshared anomaly detection for sensitive data between devices. Data collection has been performed from various sensors in a real-time EC-IoT network to identify irregularities that occurred due to different attacks. The results reveal that the proposed model achieves high detection accuracy of up to 98% while maintaining low resource consumption. This study demonstrates the synergy between game theory and FL to strengthen anomaly detection in EC-IoT networks.
+Keywords: IoT; edge computing; smart homes; anomaly detection; Bayesian game theory; reinforcement learning
+
+Bader Rasheed, Adil Khan, S. M. Ahsan Kazmi, Rasheed Hussain, Md. Jalil Piran, Doug Young Suh,
+Adversarial Attacks on Featureless Deep Learning Malicious URLs Detection,
+Computers, Materials and Continua,
+Volume 68, Issue 1,
+2021,
+Pages 921-939,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2021.015452.
+(https://www.sciencedirect.com/science/article/pii/S1546221821008948)
+Abstract: Detecting malicious Uniform Resource Locators (URLs) is crucially important to prevent attackers from committing cybercrimes. Recent researches have investigated the role of machine learning (ML) models to detect malicious URLs. By using ML algorithms, first, the features of URLs are extracted, and then different ML models are trained. The limitation of this approach is that it requires manual feature engineering and it does not consider the sequential patterns in the URL. Therefore, deep learning (DL) models are used to solve these issues since they are able to perform featureless detection. Furthermore, DL models give better accuracy and generalization to newly designed URLs; however, the results of our study show that these models, such as any other DL models, can be susceptible to adversarial attacks. In this paper, we examine the robustness of these models and demonstrate the importance of considering this susceptibility before applying such detection systems in real-world solutions. We propose and demonstrate a black-box attack based on scoring functions with greedy search for the minimum number of perturbations leading to a misclassification. The attack is examined against different types of convolutional neural networks (CNN)-based URL classifiers and it causes a tangible decrease in the accuracy with more than 56% reduction in the accuracy of the best classifier (among the selected classifiers for this work). Moreover, adversarial training shows promising results in reducing the influence of the attack on the robustness of the model to less than 7% on average.
+Keywords: Malicious URLs; detection; deep learning; adversarial attack; web security
+
+Yuliya Kontsewaya, Evgeniy Antonov, Alexey Artamonov,
+Evaluating the Effectiveness of Machine Learning Methods for Spam Detection,
+Procedia Computer Science,
+Volume 190,
+2021,
+Pages 479-486,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.06.056.
+(https://www.sciencedirect.com/science/article/pii/S1877050921013016)
+Abstract: Technological advances are accelerating the dissemination of information. Today, millions of devices and their users are connected to the Internet, allowing businesses to interact with consumers regardless of geography. People all over the world send and receive emails every day. Email is an effective, simple, fast, and cheap way to communicate. It can be divided into two types of emails: spam and ham. More than half of the letters received by the user – spam. To use Email efficiently without the threat of losing personal information, you should develop a spam filtering system. The aim of this work is to reduce the amount of spam using a classifier to detect it. The most accurate spam classification can be achieved using machine learning methods. A natural language processing approach was chosen to analyze the text of an email in order to detect spam. For comparison, the following machine learning algorithms were selected: Naive Bayes, K-Nearest Neighbors, SVM, Logistic regression, Decision tree, Random forest. Training took place on a ready-made dataset. Logistic regression and NB give the highest level of accuracy – up to 99%. The results can be used to create a more intelligent spam detection classifier by combining algorithms or filtering methods.
+Keywords: Spam; Spam Filtering Method; Naive Bayes; K-Nearest Neighbors; SVM; Logistic regression; Decision tree; Random forest
+
+Fargana J. Abdullayeva,
+Advanced Persistent Threat attack detection method in cloud computing based on autoencoder and softmax regression algorithm,
+Array,
+Volume 10,
+2021,
+100067,
+ISSN 2590-0056,
+https://doi.org/10.1016/j.array.2021.100067.
+(https://www.sciencedirect.com/science/article/pii/S2590005621000151)
+Abstract: APT (Advanced Persistent Threat) is a complex type of attack that steals personal data by staying in the infected system for a long time. When APT attacks take place in a dynamic and complex infrastructure such as the cloud, their detection by traditional methods is very difficult. To overcome the limitations of existing methods the paper proposes autoencoder based deep learning approach for APT attack detection. The advantage of this model is that it achieves a high classification result by identifying complex relationships between features in a database. Additionally, the model simplifies the process of classifying large volumes of data by reducing the size of data in the encoder. Here, first of all, the autoencoder neural network was applied, and informative features were studied from the network traffic data in an unsupervised manner. After the informative feature study, softmax regression layer was added to the top layer of the constructed autoencoder network to classify APT attacks. In this study, a deep neural network model constructed by adding different layers was tested on a database open to scientific research and compared to existing methods; the proposed method gave superior results in detection of APT attacks. The average detection accuracy of the proposed APT detection framework was achieved of 98.32%. A model for the application of the proposed approach to the cloud environment has been developed, and a two-factor authentication system based on the OTP (One-Time Password) mechanism has been proposed to strengthen the security of the cloud information system against APT attacks.
+Keywords: Advanced persistent threat; Cloud computing; Cybersecurity; Two-factor authentication; One-time password; Deep learning; Autoencoder; Softmax regression algorithm
+
+Vincent Shin-Hung Pan, Akshat Gaurav, Saoucene Mahfoudh, Turki Althaqafi, Wadee Alhalabi, Ramakrishnan Raman, Ching-Hsien Hsu,
+Semantic-Aware Lightweight AI Model for Deepfake Image Detection in Online Retail Platforms,
+International Journal on Semantic Web and Information Systems,
+Volume 21, Issue 1,
+2024,
+,
+ISSN 1552-6283,
+https://doi.org/10.4018/IJSWIS.384517.
+(https://www.sciencedirect.com/science/article/pii/S1552628325000389)
+Abstract: ABSTRACT
+Deepfake detection in e-commerce platforms demands lightweight, efficient, and accurate models capable of real-time performance. This paper proposes a semantic-aware, lightweight ShuffleNet-based model optimized for detecting image-based deepfake content. The proposed model integrates ShuffleNet with a Semantic Knowledge Graph (SKG) for enhanced deepfake image detection. The SKG links extracted visual features with contextual metadata, enabling a more interpretable and knowledge-driven classification process. The proposed model achieves an accuracy of 76.15%, precision of 80.97%, recall of 76.15%, and F1-score of 74.79% while significantly reducing computational costs. Compared to standard architectures like DenseNet, MobileNet, and EfficientNet, the model achieves the lowest FLOPs (295.57M) and parameter count (1.26M). These results highlight the model's ability to outperform existing architectures in balancing performance and computational efficiency. The proposed solution is ideal for real-time, resource-constrained environments, positioning it as an effective tool for combating deepfake challenges in online retail.
+Keywords: Deepfake Detection; Lightweight Models; ShuffleNet; Semantic Knowledge Graph; E-Commerce Security; Real-Time Image Analysis
+
+Mohammed Amin Almaiah, Leen Mohammad Saqr, Leen Ahmad Al-Rawwash, Layan Ahmed Altellawi, Romel Al-Ali, Omar Almomani,
+Classification of Cybersecurity Threats, Vulnerabilities and Countermeasures in Database Systems,
+Computers, Materials and Continua,
+Volume 81, Issue 2,
+2024,
+Pages 3189-3220,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.057673.
+(https://www.sciencedirect.com/science/article/pii/S1546221824008154)
+Abstract: Database systems have consistently been prime targets for cyber-attacks and threats due to the critical nature of the data they store. Despite the increasing reliance on database management systems, this field continues to face numerous cyber-attacks. Database management systems serve as the foundation of any information system or application. Any cyber-attack can result in significant damage to the database system and loss of sensitive data. Consequently, cyber risk classifications and assessments play a crucial role in risk management and establish an essential framework for identifying and responding to cyber threats. Risk assessment aids in understanding the impact of cyber threats and developing appropriate security controls to mitigate risks. The primary objective of this study is to conduct a comprehensive analysis of cyber risks in database management systems, including classifying threats, vulnerabilities, impacts, and countermeasures. This classification helps to identify suitable security controls to mitigate cyber risks for each type of threat. Additionally, this research aims to explore technical countermeasures to protect database systems from cyber threats. This study employs the content analysis method to collect, analyze, and classify data in terms of types of threats, vulnerabilities, and countermeasures. The results indicate that SQL injection attacks and Denial of Service (DoS) attacks were the most prevalent technical threats in database systems, each accounting for 9% of incidents. Vulnerable audit trails, intrusion attempts, and ransomware attacks were classified as the second level of technical threats in database systems, comprising 7% and 5% of incidents, respectively. Furthermore, the findings reveal that insider threats were the most common non-technical threats in database systems, accounting for 5% of incidents. Moreover, the results indicate that weak authentication, unpatched databases, weak audit trails, and multiple usage of an account were the most common technical vulnerabilities in database systems, each accounting for 9% of vulnerabilities. Additionally, software bugs, insecure coding practices, weak security controls, insecure networks, password misuse, weak encryption practices, and weak data masking were classified as the second level of security vulnerabilities in database systems, each accounting for 4% of vulnerabilities. The findings from this work can assist organizations in understanding the types of cyber threats and developing robust strategies against cyber-attacks.
+Keywords: Cyber threats; database systems; cyber risk assessment; vulnerabilities; countermeasures
+
+Gennaro Junior Pezzullo, Salvatore Venticinque, Alba Amato, Beniamino Di Martino,
+Evaluating the acceptance of users’ reactions to prevent the escalation of information disorder,
+Computers and Electrical Engineering,
+Volume 135,
+2026,
+111191,
+ISSN 0045-7906,
+https://doi.org/10.1016/j.compeleceng.2026.111191.
+(https://www.sciencedirect.com/science/article/pii/S0045790626002636)
+Abstract: The spread of information disorder is increasingly being addressed as a security threat that can pose a significant risk both to individual users and to entire communities. This paper presents a methodology for estimating and communicating the spread of information disorder by analyzing user reactions. The sentiment analysis of users’ comments and profiling mechanisms for community detection are exploited to measure quantitative parameters and an ontology has been defined for describing behavioral patterns of disinformation. The effectiveness of the approach is demonstrated through the validation of a software prototype that allowed us to test the proposed methodology and techniques on open and public data-sets and on original collected data.
+Keywords: Information disorder; Disinformation spread; Community detection; Sentiment analysis; Natural language processing
+
+Shan Jiang, Wenxin You, Shichang Xuan, Jiaxing Shen,
+Decentralized finance security: A survey of attacks, defenses, and open challenges,
+High-Confidence Computing,
+Volume 6, Issue 2,
+2026,
+100383,
+ISSN 2667-2952,
+https://doi.org/10.1016/j.hcc.2026.100383.
+(https://www.sciencedirect.com/science/article/pii/S2667295226000024)
+Abstract: Decentralized finance (DeFi) has emerged as a transformative paradigm, leveraging programmable blockchains to innovate upon traditional financial services without centralized intermediaries. However, DeFi introduces a unique and highly adversarial security landscape characterized by immutable transactions, complex protocol composability, and transparent execution environments. This survey provides a comprehensive systematization of DeFi security, categorizing vulnerabilities across three distinct layers: technical and code layer, economic and protocol layer, and infrastructure and cross-chain layer. Furthermore, we structure the defense mechanisms according to the protocol lifecycle, including pre-deployment prevention strategies, runtime mitigation techniques, and post-incident response and recovery mechanisms. We also delve into specific phenomena such as maximal extractable value, analyzing its dual role as both a market efficiency tool and a security vector. By synthesizing existing literature and incident reports, this survey establishes a holistic framework for understanding the interplay between code and finance. Finally, we identify critical open challenges and propose future research directions aimed at maturing the discipline of DeFi security and mitigating systemic risks.
+Keywords: Decentralized finance; DeFi security; Maximal extractable value; Stablecoin; Oracle
+
+Pei Yin, Wen-long Jiang, Zi-jie Ma, Li-ke Zhang,
+Cryptocurrency Transaction Fraud Detection Based on Imbalanced Classification With Interpretable Analysis,
+International Journal of Intelligent Information Technologies,
+Volume 20, Issue 1,
+2024,
+,
+ISSN 1548-3657,
+https://doi.org/10.4018/IJIIT.357696.
+(https://www.sciencedirect.com/science/article/pii/S1548365724000335)
+Abstract: ABSTRACT
+This study introduces an interpretable imbalanced data classification method for detecting cryptocurrency transaction fraud. We address data imbalance using SMOTE oversampling and data augmentation through contrastive learning. Next, we introduce a Transformer-based deep learning model that learns sample relevance. The model undergoes pre-training with a contrastive loss and fine-tuning through Bayesian optimization to effectively extract high-dimensional, higher-order, and fraud-related features. We employ a SHAP-based interpreter along with attention scores to elucidate the role of various transaction features in fraud detection. Comparative results demonstrate the model's remarkable recall performance in identifying cryptocurrency transaction fraud. Furthermore, it achieves an excellent F1 value, striking a balance between accuracy and recall. This research not only enriches financial fraud detection but also enhances cryptocurrency transaction security, promotes market development, and contributes to economic stability and social security.
+Keywords: Cryptocurrency; Extremely Imbalanced Data Classification; Fraud Detection; Interpretable Analysis
+
+S. Markkandeyan, A. Dennis Ananth, M. Rajakumaran, R.G. Gokila, R. Venkatesan, B. Lakshmi,
+Novel hybrid deep learning based cyber security threat detection model with optimization algorithm,
+Cyber Security and Applications,
+Volume 3,
+2025,
+100075,
+ISSN 2772-9184,
+https://doi.org/10.1016/j.csa.2024.100075.
+(https://www.sciencedirect.com/science/article/pii/S2772918424000419)
+Abstract: In order to continuously provide services to the company, the Internet of Things (IoT) connects the hardware, software, storing data, and applications that could be utilized as a new port of entry for cyber-attacks. The privacy of IoT is presently very vulnerable to virus threats and software piracy. Threats like this have the potential to capture critical data, harming businesses' finances and reputations. We have suggested a hybrid Deep Learning (DL) strategy in this study to identify malware-infected programs and files that have been illegally distributed over the IoT environment. To detect illegal content utilizing Source code (SC) duplication, the Adaptive TensorFlow deep neural network with Improved Particle Swarm Optimization (IPSO) is suggested. This novel hybrid strategy improves cyber security by fusing cutting-edge DL with optimization methods, providing more effective and accurate detection. With a strong solution for real-time threat identification, the model handles the complexity of contemporary cyberthreats. To highlight the significance of the proxy regarding the SC duplication, the noisy data is filtered using the tokenization and weighting feature approaches. After that, duplication in SC is found using a DL method. To look into software piracy, the dataset was gathered via Google Code Jam (GCJ). Additionally, using the visual representation of color images, the Enhanced Long Short-Term Memory (E-LSTM) was employed to identify suspicious actions in the IoT environment. The Maling dataset is used to gather the malware samples required for testing. The experimental findings show that, in terms of categorization, the suggested method for evaluating cybersecurity threats in IoT surpasses conventional approaches.
+Keywords: Internet of things (IoT); Cyber-attacks; Security; Adaptive tensor flow deep neural network; Improved particle swarm optimization (IPSO); Enhanced long short term memory (E-LSTM)
+
+Sunday A. Ajagbe, T. Ananth Kumar, Rajendrane Rajmohan, Emmanuel O. Balogun, Oluwafemi O. Olawoyind, Morolake O. Lawrence, Matthew O. Adigun,
+A Study of Contemporary ML Algorithm on Intrusion Detection Using IIoT Datasets,
+Procedia Computer Science,
+Volume 258,
+2025,
+Pages 3682-3692,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.04.623.
+(https://www.sciencedirect.com/science/article/pii/S1877050925017272)
+Abstract: The global digitization of most activities of corporate and non-corporate bodies has come to stay. The interconnection of physical object "things" embedded with different technologies such as sensors, softwares and other technologies to connect and allow for data exchange with different systems and devices over the internet is known as the Internet of Things (IoT). To guarantee lower expenses and increased operational effectiveness, Data-driven insights for prompt decision-making, complete, remote asset and resource management, Prescriptive, predictive, and real-time insights along with enhanced end-user satisfaction Industrial Internet of Things (IIoT) became a given. Implementing machine learning (ML) algorithms for intrusion detection in IIoT systems entails numerous hurdles, such as data imbalance and adversarial attacks. And different ML algorithms handle data imbalance and adversarial attacks for intrusion detection differently. Therefore, there is a need for comparative studies on ML algorithms to be used as a tool to help prevent unauthorised intrusion into various networks. In this research, an experimental approach has been used to compare contemporary ML algorithms such as Linear SVC, random forest RF, XGBoost, decision tree (DT), logistic regression (LR) on IIoT datasets to detect intrusion. Data exploration, Feature engineering, selection and data partition were done at a rate of 80-20 % ratio for the train set and test set respectively. Performance evaluation was carried out using accuracy, recall, precision and F1-score and a confusion matrix was plotted. The performance evaluation shows the accuracy of 100%, 99.99%, 99.35%, 97.49% and 97.27% for RF, XGBoost, DT, Linear SVC and LR algorithms respectively the test set evaluation. RF outperformed the other algorithm that was experimented.
+Keywords: Machine learning; Deep learning; IIoT dataset; Intusion detection; Data security; Random forest
+
+Rawan Alraddadi, Mohammad Alshayeb, Sajjad Mahmood, Mahmood Niazi,
+Towards Understanding the Critical Role of Human Behavior in Smart and Cognitive City Cybersecurity,
+Procedia Computer Science,
+Volume 257,
+2025,
+Pages 1039-1046,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.03.135.
+(https://www.sciencedirect.com/science/article/pii/S1877050925008725)
+Abstract: The rapid development of cognitive cities, driven by IoT and AI technologies, introduces unique cybersecurity challenges aggravated by human-centric vulnerabilities. The objective of this paper is to examine the role of human factors in the cybersecurity landscape of both smart and cognitive cities. Through a literature review, we investigate how human interactions with digital infrastructures impact security and privacy. We highlight the need to address human errors, social engineering attacks, and insider threats while distinguishing how differences in infrastructure, intelligence, and citizen roles between smart and cognitive cities shape the management of human-centric vulnerabilities. Our review of existing research on integrating human behavioral data into AI systems suggests significant threat detection and response improvements. The findings suggest that human-centric AI detection tools not only mitigate risks of human errors and latent failures but also significantly improve protection for vulnerable populations, thereby promoting stronger human-AI collaboration. Ultimately, this paper advocates for advancing these tools to bolster urban cybersecurity frameworks.
+Keywords: human-centric vulnerabilities; smart city; cognitive cities; AI; cybersecurity
+
+Bruno Sousa, Duarte Dias, Nuno Antunes, Javier Cámara, Ryan Wagner, Bradley Schmerl, David Garlan, Pedro Fidalgo,
+MONDEO-Tactics5G: Multistage botnet detection and tactics for 5G/6G networks,
+Computers & Security,
+Volume 140,
+2024,
+103768,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.103768.
+(https://www.sciencedirect.com/science/article/pii/S0167404824000695)
+Abstract: Mobile malware is a malicious code specifically designed to target mobile devices to perform multiple types of fraud. The number of attacks reported each day is increasing constantly and is causing an impact not only at the end-user level but also at the network operator level. Malware like FluBot contributes to identity theft and data loss but also enables remote Command & Control (C2) operations, which can instrument infected devices to conduct Distributed Denial of Service (DDoS) attacks. Current mobile device-installed solutions are not effective, as the end user can ignore security warnings or install malicious software. This article designs and evaluates MONDEO-Tactics5G - a multistage botnet detection mechanism that does not require software installation on end-user devices, together with tactics for 5G network operators to manage infected devices. We conducted an evaluation that demonstrates high accuracy in detecting FluBot malware, and in the different adaptation strategies to reduce the risk of DDoS while minimising the impact on the clients' satisfaction by avoiding disrupting established sessions.
+Keywords: Botnet; DDoS; Command Control server; Tactics
+
+Sina Ahmadi,
+Autonomous identity-based threat segmentation for zero trust architecture,
+Cyber Security and Applications,
+Volume 3,
+2025,
+100106,
+ISSN 2772-9184,
+https://doi.org/10.1016/j.csa.2025.100106.
+(https://www.sciencedirect.com/science/article/pii/S2772918425000232)
+Abstract: Zero Trust Architecture (ZTA) fundamentally redefine network security by adopting a "trust nothing, verify everything" approach requiring identity verification for all access. However, conventional access controls are static and fail to consider evolving user activities and contextual threats, leading to internal risks and breaches. This research proposes an AI-driven, autonomous, identity-based threat segmentation framework for ZTA. Behavioral analytics provide real-time risk scores by analyzing login patterns, access behavior, and resource utilization, while Machine Learning models dynamically adjust permissions based on geolocation, device type, and time of access. Automated threat segmentation enables the real-time isolation of compromised identities, minimizing breach progression. Practical use cases, such as insider threat mitigation across distributed offices, are discussed. Privacy concerns, false positives, and scalability challenges are addressed. Comparative analysis demonstrates the system’s precision and scalability, enhancing dynamic access governance while maintaining user productivity.
+Keywords: Zero Trust Architecture (ZTA); Segmentation; Behavioral Analytics; Dynamic Access Governance; Machine Learning; Insider Threat Detection
+
+Saci Medileh, Mohammad Hammoudeh, Ahcene Bounceur, Ferik Brahim, Abdelkader Laouid, Mostefa Kara, Ammar Muthanna,
+Optimizing deep learning for webshell detection based on flexible dataset reduction,
+Egyptian Informatics Journal,
+Volume 31,
+2025,
+100770,
+ISSN 1110-8665,
+https://doi.org/10.1016/j.eij.2025.100770.
+(https://www.sciencedirect.com/science/article/pii/S111086652500163X)
+Abstract: Webshells, malicious scripts, or code snippets have seen a dramatic rise in incidents, posing significant threats to organizations across various sectors. Traditional security measures often fail to detect these threats, necessitating the use of advanced detection mechanisms. This article proposes a deep learning-based technique for webshell detection, which addresses the challenges of high computational costs and sensitivity to input length variations. The proposed method uses a flexible dataset reduction approach in conjunction with two feature extraction techniques, TF-IDF and Word2Vec, to mitigate computational complexity and standardize model input. To address input variability and high-dimensionality, we introduce two dataset reduction strategies: Flat-based and Depth-based reduction, both of which rely on a standard deviation-based representation to preserve essential statistical characteristics while reducing dataset size. This combination enhances the performance and scalability of deep learning models, making them more feasible for practical applications in webshell detection. The study systematically reviews existing techniques, highlights limitations, and presents an innovative solution to improve detection accuracy and efficiency. Experimental results demonstrate that our approach achieves high accuracy (up to 98.50% using CNN) while significantly reducing training time. The findings validate that flexible dataset reduction combined with dual feature extraction offers a scalable and effective solution for real-time webshell detection.
+Keywords: Webshell detection; Deep learning; Dataset reduction; Cybersecurity; Machine learning; TF-IDF; Word2Vec; Flat-based reduction; Depth-based reduction; Standard deviation representation
+
+Farah Mohammad, Saad Al-Ahmadi, Jalal Al-Muhtadi,
+Deep Learning Based Cyber Event Detection from Open-Source Re-Emerging Social Data,
+Computers, Materials and Continua,
+Volume 76, Issue 2,
+2023,
+Pages 1423-1438,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.035741.
+(https://www.sciencedirect.com/science/article/pii/S1546221823001807)
+Abstract: Social media forums have emerged as the most popular form of communication in the modern technology era, allowing people to discuss and express their opinions. This increases the amount of material being shared on social media sites. There is a wealth of information about the threat that may be found in such open data sources. The security of already-deployed software and systems relies heavily on the timely detection of newly-emerging threats to their safety that can be gleaned from such information. Despite the fact that several models for detecting cybersecurity events have been presented, it remains challenging to extract security events from the vast amounts of unstructured text present in public data sources. The majority of the currently available methods concentrate on detecting events that have a high number of dimensions. This is because the unstructured text in open data sources typically contains a large number of dimensions. However, to react to attacks quicker than they can be launched, security analysts and information technology operators need to be aware of critical security events as soon as possible, regardless of how often they are reported. This research provides a unique event detection method that can swiftly identify significant security events from open forums such as Twitter. The proposed work identified new threats and the revival of an attack or related event, independent of the volume of mentions relating to those events on Twitter. In this research work, deep learning has been used to extract predictive features from open-source text. The proposed model is composed of data collection, data transformation, feature extraction using deep learning, Latent Dirichlet Allocation (LDA) based medium-level cyber-event detection and final Google Trends-based high-level cyber-event detection. The proposed technique has been evaluated on numerous datasets. Experiment results show that the proposed method outperforms existing methods in detecting cyber events by giving 95.96% accuracy.
+Keywords: Social media; twitter; cyber; events; deep learning
+
+John Kennedy Otieno Odego, Kennedy Odhiambo Ogada, Dennis Mugambi Kaburu,
+An Ontology-Based Approach for Zero-Day Information Security Threat Management,
+International Journal of Information Security and Privacy,
+Volume 19, Issue 1,
+2025,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.384606.
+(https://www.sciencedirect.com/science/article/pii/S1930165025000068)
+Abstract: ABSTRACT
+Zero Day security threats are diverse and manifest in many forms. Despite the growing number of zero day attacks, very little information about the kind of threat and how to defend against the threats is known by information security professionals. Signature based techniques and statistical based techniques have been seen to be less effective in handling Zero-day security threats (ZDST) since they require a new threat signature and threat profile to be learnt each time, meaning new signatures and profiles cannot be detected and behavior-based approaches have always resulted in many false positives in handling of zero-day security threats. The ZDST may result in disruptions of service, loss of data, loss of data integrity, corruption of data, systems malfunction, miscommunication, or other undesired effects on information systems. This research proposes an ontology-based approach for management of ZDST and evaluates its performance for use in detection and prevention of ZDST within the information security domain.
+Keywords: Information Security; Zero-Day Security Threats; Ontology; Threat Management
+
+Omar Alshaikh, Simon Parkinson, Saad Khan,
+Exploring perceptions of decision-makers and specialists in defensive machine learning cybersecurity applications: The need for a standardised approach,
+Computers & Security,
+Volume 139,
+2024,
+103694,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103694.
+(https://www.sciencedirect.com/science/article/pii/S0167404823006041)
+Abstract: Machine learning (ML) utilisation has achieved a vast global impact. This is evident in the cybersecurity sector, where ML has wide-ranging applications, such as identifying and blocking threats, uncovering unusual software and user behaviour, and many others. However, the increase in successful cyberattacks demonstrates that the effectiveness of ML in cybersecurity applications can be questioned. Although the attacks may be new, ML is often adopted due to its ability to handle diverse and often unforeseen situations – a capability that is not possible using traditional rule-based security mechanisms. As both the rate of attacks and adoption of ML solutions are increasing, there is a need to determine whether ML-based security solutions are meeting the expectations of businesses and whether businesses are genuinely aware of the ML capabilities and limitations. Moreover, current literature shows a significant variation in how ML solutions are evaluated in cybersecurity applications, which might result in a poor understanding of ML capabilities. This paper explores the common perceptions and observations of decision-makers and specialists using ML for cybersecurity regarding its capabilities, implementation, evaluation, and communication. A semi-structured interview is conducted with individuals in various managerial positions to perform this investigation. The finding of this study reveals a pressing need for a standard to manifest ML capabilities. As significant variation in the understanding of Machine Learning Cyber Security (MLCS) capabilities is observed, a standard could help better communicate MLCS capabilities. It is observed that external influences heavily impact ML adoption decisions, potentially leading to misinterpretation of ML capabilities.
+Keywords: Machine learning; Cybersecurity; Capabilities; ML application; Perception; Cybercrime; Thematic analysis; Themes
+
+Isam Kareem Thajeel, Khairulmizam Samsudin, Shaiful Jahari Hashim, Fazirulhisyam Hashim,
+Machine and Deep Learning-based XSS Detection Approaches: A Systematic Literature Review,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 35, Issue 7,
+2023,
+101628,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2023.101628.
+(https://www.sciencedirect.com/science/article/pii/S1319157823001829)
+Abstract: Web applications are paramount tools for facilitating services providing in the modern world. Unfortunately, the tremendous growth in the web application usage has resulted in a rise in cyberattacks. Cross-site scripting (XSS) is one of the most frequent cyber security attack vectors that threaten the end user as well as the service provider with the same degree of severity. Recently, an obvious increase of the Machine learning and deep learning ML/DL techniques adoption in XSS attack detection. The goal of this review is to come with a special attention and highlight of Machine learning and deep learning approaches. Thus, in this paper, we present a review of recent advances applied in ML/DL for XSS attack detection and classification. The existing proposed ML/DL approaches for XSS attack detection are analyzed and taxonomized comprehensively in terms of domain areas, data preprocessing, feature extraction, feature selection, dimensionality reduction, Data imbalance, performance metrics, datasets, and data types. Our analysis reveals that the way of how the XSS data is preprocessed considerably impacts the performance and the attack detection models. Proposing a full preprocessing cycle reveals how various ML/DL approaches for XSS attacks detection take advantage of different input data preprocessing techniques. The most used ML/DL and preprocessing stages have also been identified. The limitations of existing ML/DL-based XSS attack detection mechanisms are highlighted to identify the potential gaps and future trends.
+Keywords: Cross-site scripting (XSS) attacks; Web application security; Cybersecurity; Machine learning; Deep learning
+
+Zhenxiang He, Zhenyu Zhao, Ke Chen, Yanlin Liu,
+Smart Contract Vulnerability Detection Method Based on Feature Graph and Multiple Attention Mechanisms,
+Computers, Materials and Continua,
+Volume 79, Issue 2,
+2024,
+Pages 3023-3045,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.050281.
+(https://www.sciencedirect.com/science/article/pii/S1546221824002285)
+Abstract: The fast-paced development of blockchain technology is evident. Yet, the security concerns of smart contracts represent a significant challenge to the stability and dependability of the entire blockchain ecosystem. Conventional smart contract vulnerability detection primarily relies on static analysis tools, which are less efficient and accurate. Although deep learning methods have improved detection efficiency, they are unable to fully utilize the static relationships within contracts. Therefore, we have adopted the advantages of the above two methods, combining feature extraction mode of tools with deep learning techniques. Firstly, we have constructed corresponding feature extraction mode for different vulnerabilities, which are used to extract feature graphs from the source code of smart contracts. Then, the node features in feature graphs are fed into a graph convolutional neural network for training, and the edge features are processed using a method that combines attention mechanism with gated units. Ultimately, the revised node features and edge features are concatenated through a multi-head attention mechanism. The result of the splicing is a global representation of the entire feature graph. Our method was tested on three types of data: Timestamp vulnerabilities, reentrancy vulnerabilities, and access control vulnerabilities, where the F1 score of our method reaches 84.63%, 92.55%, and 61.36%. The results indicate that our method surpasses most others in detecting smart contract vulnerabilities.
+Keywords: Blockchain; smart contracts; deep learning; graph neural networks
+
+Saeed Seraj, Ali Safaa Sadiq, Omprakash Kaiwartya, Mohammad Aljaidi, Alexandros Konios, Mohammed Ali, Mohammed Abazeed,
+MoBShield: A Novel XML Approach for Securing Mobile Banking,
+Computers, Materials and Continua,
+Volume 79, Issue 2,
+2024,
+Pages 2123-2149,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2024.048914.
+(https://www.sciencedirect.com/science/article/pii/S1546221824002388)
+Abstract: Mobile banking security has witnessed significant R&D attention from both financial institutions and academia. This is due to the growing number of mobile baking applications and their reachability and usefulness to society. However, these applications are also attractive prey for cybercriminals, who use a variety of malware to steal personal banking information. Related literature in mobile banking security requires many permissions that are not necessary for the application’s intended security functionality. In this context, this paper presents a novel efficient permission identification approach for securing mobile banking (MoBShield) to detect and prevent malware. A permission-based dataset is generated for mobile banking malware detection that consists large number of malicious adware apps and benign apps to use as training datasets. The dataset is generated from 1650 malicious banking apps of the Canadian Institute of Cybersecurity, University of New Brunswick and benign apps from Google Play. A machine learning algorithm is used to determine whether a mobile banking application is malicious based on its permission requests. Further, an eXplainable machine learning (XML) approach is developed to improve trust by explaining the reasoning behind the algorithm’s behaviour. Performance evaluation tests that the approach can effectively and practically identify mobile banking malware with high precision and reduced false positives. Specifically, the adapted artificial neural networks (ANN), convolutional neural networks (CNN) and XML approaches achieve a higher accuracy of 99.7% and the adapted deep neural networks (DNN) approach achieves 99.6% accuracy in comparison with the state-of-the-art approaches. These promising results position the proposed approach as a potential tool for real-world scenarios, offering a robust means of identifying and thwarting malware in mobile-based banking applications. Consequently, MoBShield has the potential to significantly enhance the security and trustworthiness of mobile banking platforms, mitigating the risks posed by cyber threats and ensuring a safer user experience.
+Keywords: Security; malware detection; deep learning; convolutional neural networks; deep neural networks
+
+Vyron Kampourakis, Georgios Kavallieratos, Vasileios Gkioulos, Sokratis Katsikas,
+Cracks in the chain: A technical analysis of real-life supply chain security incidents,
+Computers & Security,
+Volume 159,
+2025,
+104673,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104673.
+(https://www.sciencedirect.com/science/article/pii/S0167404825003621)
+Abstract: As Industry 5.0 drives greater digitalization and interconnectivity, supply chains have become vital to global commerce, ensuring the seamless flow of goods, services, and data. However, this reliance has also swelled the attack surface, rendering supply chains a prime target for evildoers. Meanwhile, the inherent complexity of supply chain ecosystems prevents defenders from fully applying contemporary security controls promptly and effectively. Clearly, the combination of these hindering factors has led to some of the most severe cybersecurity incidents of the past years. This study is the first to our knowledge that undertakes a comprehensive technical analysis of reported supply chain security incidents. Our analysis is done both from offensive and defensive prisms, leveraging well-established cybersecurity frameworks and guidelines, namely, the ATT&CK MITRE knowledge base matrix and the NIST SP 800-161, respectively. Furthermore, to consolidate our findings and facilitate future research initiatives, we compiled a fundamental dataset that can be used as the basis for automated analysis and potential integration with cybersecurity workflows. The key observations of a 33-incident analysis through the lens of an ATT&CK MITRE- and NIST SP 800-161-based taxonomies we propose can be wrapped up into two key points. First, the attack surface continues to expand, following an upward spiral due to the mushrooming of tactics and techniques that can facilitate the early or late stages of attacks, highlighting their complexity, sophistication, and widespread impact. Second, our findings underscore the necessity of a multifaceted approach to strengthening supply chain resilience. This includes implementing robust cybersecurity controls, comprehensive risk assessment methodologies, and transparent collaboration among suppliers, customers, and vendors to ensure adherence to state-of-the-art cybersecurity best practices.
+Keywords: Supply chain attacks; ATT&CK MITRE; Tactics; Techniques; Procedures; Classification; Security controls; NIST SP 800-161
+
+Qingna Pan, Jing Cao, Yingzhuo Xiong, Feng Qi,
+Cyber Crime Risk Classification and Anomaly Detection Based on Self-Supervised Learning,
+Journal of Organizational and End User Computing,
+Volume 38, Issue 1,
+2026,
+,
+ISSN 1546-2234,
+https://doi.org/10.4018/JOEUC.412544.
+(https://www.sciencedirect.com/science/article/pii/S1546223426000407)
+Abstract: ABSTRACT
+The proliferation of digital services has led to a surge in cyber crimes, while traditional detection methods face bottlenecks such as labeled data scarcity, data imbalance, and poor adaptability to zero-day attacks. To address these issues, this study proposes CRAD-Defender, an end-to-end framework integrating self-supervised learning (SSL), graph neural networks (GNNs), and reinforcement learning (RL). It fuses MoCo v3 and GraphSAGE-GAT to capture individual behavioral features and cross-entity relational risks, adopts One-Class SVM for initial anomaly detection, and leverages DQN for closed-loop optimization of detection parameters. Experimental evaluations on UNSW-NB15 and CSE-CIC-IDS2019 datasets show CRAD-Defender outperforms baseline models with an F1-score of 0.91 and 0.89, ultra-low FPR of 1.1% and 1.3%, and low detection latency. Ablation studies verify the synergistic effectiveness of each core module, demonstrating the framework’s superiority in accurate, real-time cyber crime risk classification and anomaly detection.
+Keywords: Self-Supervised Learning; Cyber Crime Detection; Anomaly Detection; Graph Neural Networks; Reinforcement Learning
+
+Khang Mai, Jongmin Lee, Razvan Beuran, Ryosuke Hotchi, Sian En Ooi, Takayuki Kuroda, Yasuo Tan,
+RAF-AG: Report analysis framework for attack path generation,
+Computers & Security,
+Volume 148,
+2025,
+104125,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104125.
+(https://www.sciencedirect.com/science/article/pii/S0167404824004309)
+Abstract: Information sharing is a key practice in cybersecurity for coping with the ever-changing cyberattacks that are targeting computer systems. Thus, when cyber incidents happen, cyber threat intelligence (CTI) reports are prepared and shared among cybersecurity practitioners to help them get up-to-date information about those incidents. However, reading and analyzing the report text to comprehend the included information is a cumbersome process. Although techniques based on deep learning were proposed to speed up report analysis in order to obtain the enclosed essential information, such as attack path, training data insufficiency makes these methods inefficient in practical circumstances. This paper presents RAF-AG, a report analysis framework for attack path generation. To analyze CTI reports, RAF-AG utilizes the sentence dependency tree for entity and relation extraction, and a weak supervision approach for entity labeling. This is followed by graph building and graph alignment for generating the attack paths. Our approach resolves the data insufficiency problem in the cybersecurity domain by lowering the need for expert involvement. We evaluated RAF-AG by comparing the generated attack paths with those produced by AttacKG, a state-of-the-art automatic report analysis framework. RAF-AG was able to identify cyberattack steps by matching their appearance order inside the report, and link them with techniques from the MITRE ATT&CK knowledge base with an improved F1 score compared to AttacKG (0.708 versus 0.393).
+Keywords: Automated report analysis; Attack path generation; Graph alignment; Weak supervision; MITRE ATT&CK; Cybersecurity
+
+Charles Weir, Cecilia Loureiro-Koechlin, Lucy Hunt, Louise Dennis,
+The human factor: Addressing computing risks for critical national infrastructure towards 2040,
+Computers & Security,
+Volume 157,
+2025,
+104524,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104524.
+(https://www.sciencedirect.com/science/article/pii/S0167404825002135)
+Abstract: The authors conducted a UK-based future study employing the Delphi method to explore the impact of emerging computing technologies on Critical National Infrastructure (CNI). The study engaged 22 domain experts specializing in software, cybersecurity, and CNI, whose roles all include forecasting technological trends and challenges. The findings propose making Internet Services a CNI sector, and suggested the weightiest concern to be human-centric challenges around the recovery from software disasters and cyberattacks. Other major concerns also related to human factors, such as attacks via operators, and errors stemming from poorly designed human-computer interfaces. The suggested mitigation strategies therefore concentrate on human-centred approaches. Key recommendations include promoting human-focused cyber resilience, and using legislation, regulation and standards to help establish it in CNI organizations.
+Keywords: Cybersecurity; Critical national infrastructure; CNI; Delphi method; Cyber resilience; Future studies
+
+Ade Ilham Fajri, Mohammad Isa Irawan, Faizal Mahananto,
+A decentralized approach to post-ransomware attack mitigation: The role of blockchain in real-time data recovery,
+Procedia Computer Science,
+Volume 284,
+2026,
+Pages 503-509,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.07.030.
+(https://www.sciencedirect.com/science/article/pii/S1877050926023185)
+Abstract: Ransomware attacks have emerged as one of the most critical threats to cybersecurity, causing substantial disruption and posing major challenges for real-time data recovery after an attack has occurred. Blockchain technology, recognized for its decentralized structure, transparency, and strong data integrity, presents a novel and promising solution for addressing these challenges. This study provides a comprehensive systematic review of blockchain-based models specifically designed to mitigate the effects of ransomware post-attack. We propose an enhanced theoretical framework that integrates advanced smart contract mechanisms and blockchain-based encryption protocols, which are aimed at enabling secure, efficient, and rapid recovery of data compromised by ransomware. Our findings reveal that blockchain’s immutable and decentralized properties allow for real-time data recovery with increased security and efficiency over traditional methods, which often struggle with data integrity and recovery speed. Additionally, this study identifies several key factors and potential barriers that influence the successful implementation and adaptability of blockchain solutions across diverse telecommunication environments. By highlighting these factors, this research makes a significant contribution to advancing cybersecurity strategies. Ultimately, this study introduces an innovative approach to post-attack data recovery, opening new pathways for the development and implementation of more robust and effective security protocols in telecommunication and information systems. This research thereby enhances the resilience of critical infrastructures against ransomware threats.
+Keywords: Blockchain; Cybersecurity; Ransomware; Real-Time Data Recovery; Decentralization
+
+Raghuram Bhukya, Syed Abdul Moeed, Anusha Medavaka, Alaa O. Khadidos, Adil O. Khadidos, Shitharth Selvarajan,
+SPARK and SAD: Leading-edge deep learning frameworks for robust and effective intrusion detection in SCADA systems,
+International Journal of Critical Infrastructure Protection,
+Volume 49,
+2025,
+100759,
+ISSN 1874-5482,
+https://doi.org/10.1016/j.ijcip.2025.100759.
+(https://www.sciencedirect.com/science/article/pii/S1874548225000204)
+Abstract: Considering SCADA systems operate and manage critical infrastructure and industrial processes, the need for robust intrusion detection systems-IDSs cannot be overemphasized. The complexity of these systems, added to their increased exposure to more sophisticated cyber-attacks, creates significant challenges for continuous, secure operations. Traditional approaches to intrusion detection usually fail to cope, scale, or be as accurate as is necessary when dealing with the modern, multi-faceted problem of an attack vector against SCADA networks and IIoT environments. Past works have generally proposed the use of different machine learning and deep learning anomaly detection strategies to find possible intrusions. While these methods have, in fact, been promising, their effects are not without their own set of problems, including high false positives, poor generalization to new types of attacks, and performance inefficiencies in large-scale data environments. In this work, against this background, two novel IDS models are put forward: SPARK (Scalable Predictive Anomaly Response Kernel) and SAD (Scented Alpine Descent), to further improve the security landscape in SCADA systems. SPARK enables an ensemble-based deep learning framework combining strategic feature extraction with adaptive learning mechanisms for volume data processing at high accuracy and efficiency. This architecture has stringent anomaly detection through a multi-layered deep network adapting to ever-evolving contexts in operational environments, allowing for low latency and high precision in the detections. The SAD model works in concert with SPARK by adopting a synergistic approach that embeds deep learning into anomaly scoring algorithms, enabled to detect subtle attack patterns and further reduce false-positive rates.
+Keywords: Supervisory Control and Data Acquisition (SCADA) systems; Intrusion detection system (IDS); Security; Deep learning; Classification; Optimization
+
+Attiya Khan, Muhammad Rizwan, Ovidiu Bagdasar, Abdulatif Alabdulatif, Sulaiman Alamro, Abdullah Alnajim,
+Deep Learning-Driven Anomaly Detection for IoMT-Based Smart Healthcare Systems,
+CMES - Computer Modeling in Engineering and Sciences,
+Volume 141, Issue 3,
+2024,
+Pages 2121-2141,
+ISSN 1526-1492,
+https://doi.org/10.32604/cmes.2024.054380.
+(https://www.sciencedirect.com/science/article/pii/S152614922400300X)
+Abstract: The Internet of Medical Things (IoMT) is an emerging technology that combines the Internet of Things (IoT) into the healthcare sector, which brings remarkable benefits to facilitate remote patient monitoring and reduce treatment costs. As IoMT devices become more scalable, Smart Healthcare Systems (SHS) have become increasingly vulnerable to cyberattacks. Intrusion Detection Systems (IDS) play a crucial role in maintaining network security. An IDS monitors systems or networks for suspicious activities or potential threats, safeguarding internal networks. This paper presents the development of an IDS based on deep learning techniques utilizing benchmark datasets. We propose a multilayer perceptron-based framework for intrusion detection within the smart healthcare domain. The primary objective of our work is to protect smart healthcare devices and networks from malicious attacks and security risks. We employ the NSL-KDD and UNSW-NB15 intrusion detection datasets to evaluate our proposed security framework. The proposed framework achieved an accuracy of 95.0674%, surpassing that of comparable deep learning models in smart healthcare while also reducing the false positive rate. Experimental results indicate the feasibility of using a multilayer perceptron, achieving superior performance against cybersecurity threats in the smart healthcare domain.
+Keywords: Anomaly detection; deep learning; Internet of Things (IoT); health care
+
+Clara Palacios-Castrillo, Rafael Palacios, Roberto Gesteira-Miñarro, Alejandro Chávez-Macías, Gregorio López,
+Analysis of the security and privacy of smart personal assistants with real and synthetic voices,
+Journal of Information Security and Applications,
+Volume 101,
+2026,
+104554,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2026.104554.
+(https://www.sciencedirect.com/science/article/pii/S2214212626001845)
+Abstract: Smart Personal Assistants (SPA) can be trained with the owner's voice, and its voice features act as a biometric access password. The aim of this work was to analyze what information different personal assistants reveal without verifying the owner's voice, and what real risks exist in impersonating the owner's voice. To do this, a test protocol was defined, including commands for demanding generic information, personal information, and more sensitive requests such as making calls or purchases. To deceive the personal assistants, tests were carried out with various synthetic voices, including generative AI systems to create voice models based on the user registered in the assistants, hence allowing commands to be synthetically generated with the person's voice features. This study worked with Apple HomePod, Amazon Alexa, and Google Home assistants, which are the main devices on the market. It was possible to verify what type of information each system communicates without performing user validation and how accurate was the voice verification algorithm (activation command) depending on the synthetic voices used. We proposed a Synthetic Speech Detection system as a secondary security layer to identify whether a voice mimicking a target individual was synthetically generated. To evaluate this, a preliminary study on the fidelity of modern synthetic voices was conducted through subjective listening tests. The results indicate that human participants attained only a marginal performance above the 50% stochastic baseline, confirming the high perceptual transparency of current models and the inherent difficulty of the detection task.
+Keywords: Privacy; Generative AI; Voice cloning; Smart personal assistant; Cybersecurity; DeepFake voices
+
+Roohee Khan, Sapna Bawankar,
+Attention-Enhanced Vision-Language Framework for Educational Visual Question Answering,
+Procedia Computer Science,
+Volume 275,
+2026,
+Pages 100-107,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.01.013.
+(https://www.sciencedirect.com/science/article/pii/S187705092600013X)
+Abstract: Combining vision and language comprehension is critical for educational applications, especially for interpreting visual content and answering questions about it. The goal of educational visual question answering (Edu-VQA) systems is to support learners by providing educated answers to questions regarding images, diagrams, illustrations, and charts, thereby augmenting interactivity in learning environments. However, most current models encounter challenges when there is not good alignment between either visual regions and textual questions, resulting in incomplete or incorrect answers. Many models implement a purely global representation of an image without fine-grain cross-modal interactions required for interpreting complex educational content. In this paper, we develop an Attention-Guided Vision-Language Transformer (AG-VLT) framework to confront these significant challenges. AG-VLT uses dual encoders to embed images and textual questions into a shared embedding space, employing a cross-modal attention mechanism to selectively attend to relevant regions of the image in response to tokens in a question. Multi-layer transformer modules further refine these embeddings so that the model can learn the complex relationships between visual comprehension and reasoning with language. Our experimental results demonstrate that AG-VLT outperforms current methods in terms of accuracy as well as interpretability, bridging a gap between visual comprehension and reasoning with language in educational applications.
+Keywords: Educational VQA; Vision-Language Transformers; Cross-Modal Attention; Interactive Learning; Visual Comprehension; AG-VLT
+
+Nuno Carvalho, Telmo Adão, Raul Morais, António Rio Costa, Emanuel Peres,
+Cybersecurity in Precision Agriculture: a short review and a practical status assessment over mySense IoT-based platform,
+Procedia Computer Science,
+Volume 256,
+2025,
+Pages 255-266,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.02.119.
+(https://www.sciencedirect.com/science/article/pii/S1877050925004764)
+Abstract: The digitalization of the agricultural sector has been unlocking innovative farming strategies that range from intensive and accurate crop monitoring to informed decision making for field interventions that, currently, may be carried out by humans and machines, towards an increasingly more sustainable production. Notwithstanding, digitalization also raises security threats, such as hacking, malware, and phishing attacks, which are particularly concerning due to the vulnerability of implemented systems, leaving gaps for data breaches, theft of confidential information, and disruptions in agricultural operations, with potential for severe economic and social impacts. Having such concerns in mind, this paper explores the current state of Cybersecurity in Precision Agriculture (PA) and the Internet of Things (IoT), with the goal of providing an overview of the latest trends, developments, and challenges related to digital security within the contexts of the referred areas. Additionally, a comprehensive approach addressing Cybersecurity issues is proposed, considering an PA-oriented IoT platform under development known as mySense (https://mysenseapi.utad.pt) as a case-study, aiming at identifying vulnerabilities in it and proposing recommendations to cope with the security challenges in environments characterized by the rapid technological progress and digital transformation in agriculture that have been witnessed.
+Keywords: Cybersecurity; Internet-of-Things; Precision Agriculture; Cloud computing; Edge computing
+
+Sowmya Myneni, Kritshekhar Jha, Abdulhakim Sabur, Garima Agrawal, Yuli Deng, Ankur Chowdhary, Dijiang Huang,
+Unraveled — A semi-synthetic dataset for Advanced Persistent Threats,
+Computer Networks,
+Volume 227,
+2023,
+109688,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2023.109688.
+(https://www.sciencedirect.com/science/article/pii/S1389128623001330)
+Abstract: Unraveled is a novel cybersecurity dataset capturing Advanced Persistent Threat (APT) attacks not available in the public domain. Existing cybersecurity datasets lack coherent information about sophisticated and persistent cyber-attack features, including attack planning and deployment, stealthiness of the attacker(s), longer dorm period between attack activities, etc. Our APT attack scenario in Unraveled is implemented on a real network system established on a cloud platform to emulate an organization’s network system. The new dataset provides a comprehensive network flow and host-level log information about the normal user(s) traffic and the cyber attacks traffic. To emulate realistic network traffic scenarios, Unraveled also includes attacks at different skills reflecting a typical organization’s threat posture, and by utilizing APT attack information from one of the well-known APT attack databases, i.e., MITRE’s APT-group database. Furthermore, we design and develop an Employee Behavior Generation (EBG) model to emulate multiple normal employees’ traffic and activities during a 6-week time period based on their pre-defined business functions. Using well-known machine learning models for anomaly detection, we show that the APT attack activities in Unraveled are hardly detected, indicating the need for more effective solutions that are based on datasets representing real world APT attacks.
+Keywords: Advanced Persistent Threats; Dataset; Threat detection
+
+Santosh K. Smmarwar, Govind P. Gupta, Sanjay Kumar,
+Android malware detection and identification frameworks by leveraging the machine and deep learning techniques: A comprehensive review,
+Telematics and Informatics Reports,
+Volume 14,
+2024,
+100130,
+ISSN 2772-5030,
+https://doi.org/10.1016/j.teler.2024.100130.
+(https://www.sciencedirect.com/science/article/pii/S2772503024000161)
+Abstract: The ever-increasing growth of online services and smart connectivity of devices have posed the threat of malware to computer system, android-based smart phones, Internet of Things (IoT)-based systems. The anti-malware software plays an important role in order to safeguard the system resources, data and information against these malware attacks. Nowadays, malware writers used advanced techniques like obfuscation, packing, encoding and encryption to hide the malicious activities. Because of these advanced techniques of malware evasion, traditional malware detection system unable to detect new variants of malware. Cyber security has attracted many researchers in the past for designing of Machine Learning (ML) or Deep Learning (DL) based malware detection models. In this study, we present a comprehensive review of the literature on malware detection approaches. The overall literature of the malware detection is grouped into three categories such as review of feature selection (FS) techniques proposed for malware detection, review of ML-based techniques proposed for malware detection and review of DL-based techniques proposed for malware detection. Based on literature review, we have identified the shortcoming and research gaps along with some future directives to design of an efficient malware detection and identification framework.
+Keywords: Machine learning; Deep learning; Android malware detection; Malware detection
+
+Na-Eun Park, Yu-Rim Lee, Soyoung Joo, So-Yeon Kim, So-Hui Kim, Ju-Young Park, Seo-Yi Kim, Il-Gu Lee,
+Performance evaluation of a fast and efficient intrusion detection framework for advanced persistent threat-based cyberattacks,
+Computers and Electrical Engineering,
+Volume 105,
+2023,
+108548,
+ISSN 0045-7906,
+https://doi.org/10.1016/j.compeleceng.2022.108548.
+(https://www.sciencedirect.com/science/article/pii/S0045790622007637)
+Abstract: After the COVID-19 pandemic, cyberattacks are increasing as non-face-to-face environments such as telecommuting and telemedicine proliferate. Cyberattackers exploit vulnerabilities in remote systems and endpoint devices in major enterprises and infrastructures. To counter these attacks, fast detection and response are essential because advanced persistent threat (APT) attacks intelligently infiltrate endpoint devices for long periods and spread to large-scale environments. However, because conventional security systems are signature-based, fast detection of APT attacks is challenging, and it is difficult to respond flexibly to the environment. In this study, we propose an APT fast detection and response technique using open-source tools that improves the efficiency of existing endpoint information protection systems and swiftly detects the APT attack process. Performance test results based on realistic scenarios using the open-source APT attack library and MITER ATT&CK indicated that fast detection was possible with higher accuracy for the early stages of APT attacks in scenarios where endpoint attack detectors are interworking environments.
+Keywords: Advanced persistent threat; Fast detection; MITER ATT&CK; Open-source EDR; Finite state machine; Network security
+
+Zainab Agha, Naima Samreen Ali, Jinkyung Park, Pamela J. Wisniewski,
+A systematic review on design-based nudges for adolescent online safety,
+International Journal of Child-Computer Interaction,
+Volume 43,
+2025,
+100702,
+ISSN 2212-8689,
+https://doi.org/10.1016/j.ijcci.2024.100702.
+(https://www.sciencedirect.com/science/article/pii/S2212868924000710)
+Abstract: Within the realm of digital spaces, much of the nudging research has focused on general populations, which may not be applicable to nudges for adolescents, as minors are often more vulnerable to online risks and have unique developmental needs. To address this gap, we conducted a systematic literature review of 52 articles from the past 15 years that focused on technology-mediated nudges for teens’ online safety. We found that most nudges were designed for protecting teens as victims of cyberbullying in public settings, with recent trends towards studying nudges for diverse risk types and perspectives (e.g., risk perpetrators and bystanders). Most of the nudges were designed to be triggered during or after the risk occurrence, with fewer preventative approaches. Expanding upon Caraban et al.’s nudging framework, we found that commonly used mechanisms for nudges facilitated alternate actions or education, confronted youth with the consequences of risks, or involved parents. Lastly, most of the work focused on formative understanding or designing nudges for adolescents, with fewer ecologically valid evaluations of these nudges. We recommend building context-aware nudges with positive framing that can provide personalized guidance to help teens build resilience. We call for further investigation into how nudges can effectively empower adolescents in different cultural contextsby supporting autonomy and collective safety, while also confronting perpetrators and societal challenges for improved online safety outcomes. Finally, we provide guidelines to move towards realistic evaluations of nudges, and to engage with teens at every stage; from design to evaluations of online safety nudges.
+Keywords: Nudges; Interventions; Behavior change; Online risks; Online safety; Privacy; Security
+
+Yu Yang, Zecheng Yin,
+Resilient Supply Chains to Improve the Integrity of Accounting Data in Financial Institutions Worldwide Using Blockchain Technology,
+International Journal of Data Warehousing and Mining,
+Volume 19, Issue 4,
+2023,
+,
+ISSN 1548-3924,
+https://doi.org/10.4018/ijdwm.320648.
+(https://www.sciencedirect.com/science/article/pii/S1548392423000137)
+Abstract: ABSTRACT
+Accounting information systems (AIS) gather, store, and analyze data in providing information to business leaders. Information technology resources and a computer-based accounting system are often used to monitor accounting activities in an accounting information system. Supply chain management strategies, planning, and implementation are increasingly dependent on the expertise of accountants with globalization. The accountant's job is to assist the supply chain design, development, and implementation group. Top management commitment, the kind of accounting information systems used, and input controls are all factors that affect accounting information systems' data quality. They can trace any form of theft or misappropriation using the blockchain (BC), which maintains asset transfers. In hopes of avoiding fraud, agreements loaded with economics and finance principles might be used to govern corporate operations. Using internet of things (IoT) data, banks can better understand their customers' business demands and value chain.
+Keywords:  Accounting Information ;  Artificial Intelligence ;  Blockchain ;  IoT ;  Bank ;  Supply Chain 
+
+Danish Javeed, Muhammad Shahid Saeed, Muhammad Adil, Prabhat Kumar, Alireza Jolfaei,
+A federated learning-based zero trust intrusion detection system for Internet of Things,
+Ad Hoc Networks,
+Volume 162,
+2024,
+103540,
+ISSN 1570-8705,
+https://doi.org/10.1016/j.adhoc.2024.103540.
+(https://www.sciencedirect.com/science/article/pii/S1570870524001513)
+Abstract: The rapid expansion of Internet of Things (IoT) devices presents unique challenges in ensuring the security and privacy of interconnected systems. As cyberattacks become more frequent, developing an effective and scalable Intrusion Detection System (IDS) based on Federated Learning (FL) for IoT becomes increasingly complex. Current methodologies struggle to balance spatial and temporal feature extraction, especially when dealing with dynamic and evolving cyber threats. The lack of diversity in datasets used for FL-based IDS evaluations further impedes progress. There is also a noticeable tradeoff between performance and scalability, particularly as the number of edge devices in communication increases. To address these challenges, this article introduces a horizontal FL model that combines Convolutional Neural Networks (CNN) and Bidirectional Long-Term Short Memory (BiLSTM) for effective intrusion detection. This hybrid approach aims to overcome the limitations of existing methods and enhance the effectiveness of intrusion detection in the context of FL for IoT. Specifically, CNN is used for spatial feature extraction, enabling the model to identify local patterns indicative of potential intrusions, while the BiLSTM component captures temporal dependencies and learns sequential patterns within the data. The proposed IDS follows a zero-trust model by keeping the data on local edge devices and sharing only the learned weights with the centralized FL server. The FL server then aggregates updates from various sources to optimize the accuracy of the global learning model. Experimental results using CICIDS2017 and Edge-IIoTset demonstrate the effectiveness of the proposed approach over centralized and federated deep learning-based IDS.
+Keywords: Cyber threats; Federated learning; Internet of Things; Intrusion Detection System
+
+Xiongwei Cui, Yunchao Wang, Qiang Wei,
+Sensitive Target-Guided Directed Fuzzing for IoT Web Services,
+Computers, Materials and Continua,
+Volume 83, Issue 3,
+2025,
+Pages 4939-4959,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.063592.
+(https://www.sciencedirect.com/science/article/pii/S1546221825004783)
+Abstract: The development of the Internet of Things (IoT) has brought convenience to people’s lives, but it also introduces significant security risks. Due to the limitations of IoT devices themselves and the challenges of re-hosting technology, existing fuzzing for IoT devices is mainly conducted through black-box methods, which lack effective execution feedback and are blind. Meanwhile, the existing static methods mainly rely on taint analysis, which has high overhead and high false alarm rates. We propose a new directed fuzz testing method for detecting bugs in web service programs of IoT devices, which can test IoT devices more quickly and efficiently. Specifically, we identify external input entry points using multiple features. Then we quickly find sensitive targets and paths affected by external input sources based on sensitive data flow analysis of decompiled code, treating them as testing objects. Finally, we perform a directed fuzzing test. We use debugging interfaces to collect execution feedback and guide the program to reach sensitive targets based on program pruning techniques. We have implemented a prototype system, AntDFuzz, and evaluated it on firmware from ten devices across five well-known manufacturers. We discovered twelve potential vulnerabilities, seven of which were confirmed and assigned bug id by China National Vulnerability Database (CNVD). The results show that our approach has the ability to find unknown bugs in real devices and is more efficient compared to existing tools.
+Keywords: IoT; directed fuzzing; sensitive targets; vulnerabilities
+
+MD Sarfaraz Momin, Abu Sufian, Debaditya Barman, Marco Leo, Cosimo Distante, Naser Damer,
+Explainable deepfake detection across different modalities: An overview of methods and challenges,
+Image and Vision Computing,
+Volume 163,
+2025,
+105738,
+ISSN 0262-8856,
+https://doi.org/10.1016/j.imavis.2025.105738.
+(https://www.sciencedirect.com/science/article/pii/S0262885625003269)
+Abstract: The increasing use of deepfake technology enables the creation of realistic and deceptive content, raising concerns about several serious issues, including biometric authentication, misinformation, politics, privacy, and trust. Many Deepfake Detection (DD) models are entering the market to combat the misuse of deepfakes. With these developments, one primary issue occurs in ensuring the explainability of the proposed detection models to understand the rationale of the decision. This paper aims to investigate the state-of-the-art explainable DD models across multiple modalities, including image, video, audio, and text. Unlike existing surveys that focus on detection methodologies with minimal attention to explainability and limited modality coverage, this paper directly focuses on these gaps. It offers a comprehensive analysis of advanced explainability techniques, including Grad-CAM, LIME, SHAP, LRP, Saliency Maps, and Anchors, for detecting deceptive content across the modalities. It identifies the strengths and limitations of existing models and outlines research directions to enhance explainability and interpretability in future works. By exploring these models, we aim to enhance transparency, provide deeper insights into model decisions, and bridge the gap between detection accuracy with explainability in DD models.
+Keywords: Machine learning; Deep learning; Generative AI; Deepfake; Explainable AI
+
+
+Contents,
+Procedia Computer Science,
+Volume 251,
+2024,
+Pages iii-ix,
+ISSN 1877-0509,
+https://doi.org/10.1016/S1877-0509(24)03430-6.
+(https://www.sciencedirect.com/science/article/pii/S1877050924034306)
+
+Denis Stodelov, Natalia Miloslavskaya,
+Open Source INTelligence Tools,
+Procedia Computer Science,
+Volume 213,
+2022,
+Pages 83-88,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.11.041.
+(https://www.sciencedirect.com/science/article/pii/S187705092201732X)
+Abstract: The possibility of conducting search and collecting information about the IT infrastructure of any organization and its information systems in open sources (Open Source INTelligence, OSINT) is shown. The OSINT tools for its implementation are analyzed. Using the experience of their practical application, an approach has been developed to conducting OSINT while integrating various tools. Based on the OSINT results for a particular organization, recommendations were formulated to counter the leakage of information about its IT infrastructure and information systems to open sources, as well as the early detection of such facts.
+Keywords: Open Source INTelligence (OSINT); OSINT tools; recommendations for counteracting; information leakage
+
+Hamed Taherdoost,
+A Critical Review on Cybersecurity Awareness Frameworks and Training Models,
+Procedia Computer Science,
+Volume 235,
+2024,
+Pages 1649-1663,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.04.156.
+(https://www.sciencedirect.com/science/article/pii/S1877050924008329)
+Abstract: Due to its inherent weaknesses, protecting data and maintaining its integrity is crucial in the changing world of cybersecurity. This evaluation employs a quantitative methodology to evaluate several cybersecurity awareness and training approaches to illuminate their efficacy in lowering costs and security incidents for a company while enhancing cyber resilience and security posture. Our thorough research, which is supported by actual evidence, emphasizes the real advantages of clear cybersecurity awareness and training activities. These measures enable businesses to drastically reduce security incidents and realize verifiable cost reductions. Additionally, these initiatives act as accelerators for improving overall cyber resilience, therefore bolstering an organization’s security posture. This in-depth analysis offers a data-driven perspective on these models’ respective capabilities and highlights the critical role that strategic cybersecurity education and awareness play in defending against a constantly changing threat environment.
+Keywords: Cybersecurity; Awareness; Frameworks; Education; Training; SecurityLifecycle
+
+Ilma Dinnia Al Ghani, Emny Harna Yossy,
+Development of a Face Detection System Using Convolutional Neural Network on an E-Commerce Website,
+Procedia Computer Science,
+Volume 269,
+2025,
+Pages 1474-1484,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.09.089.
+(https://www.sciencedirect.com/science/article/pii/S1877050925027577)
+Abstract: Abstract—The rapid expansion of the e-commerce sector in Indonesia has increased the risk of digital fraud, particularly involving fake identities during seller registration. This study purposes a face detection system using Convolutional Neural Network (CNN) implemented with TensorFlow. Data were collected using a webcam, annotated via LabelMe, and augmented with Albumentations. The model was built using the VGG16 architecture in a multi-output CNN for face Classification and bounding box localization. A total of 90 high resolution images were used, divided into training, validation, and testing sets. Following 40 training epochs, the model achieved an accuracy of 91%, precision of 89%, recall of 98%, and F1-score of 93%. The model was deployed in .h5 format. Future work includes integrating Optical Character Recognition (OCR) for ID validation and Wazuh for real-time monitoring.
+Keywords: Convolutiona Neural Network; E-commerce; Tensorflow; Face Detection; Seller verification
+
+Nastaran Farhadighalati, Sanaz Nikghadam-Hojjati, Jose Barata,
+RAMI 4.0-based Security Assessment of Healthcare Systems: Identifying Attacks and Quantifying Risks across Layers,
+Procedia Computer Science,
+Volume 253,
+2025,
+Pages 287-296,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.01.092.
+(https://www.sciencedirect.com/science/article/pii/S1877050925001000)
+Abstract: The integration of transformative digital technologies has revolutionized healthcare, promising enhanced efficiency and improved patient outcomes. However, this advancement also increases vulnerability to cyberattacks that threaten sensitive patient data and critical medical infrastructure. This paper proposes a novel multi-layered security framework within the RAMI 4.0 model, a reference architecture for Industry 4.0, to address these security concerns. The healthcare system is mapped onto the RAMI 4.0 framework, identifying potential threats within each layer and recognizing the original model’s limitations in providing dedicated security considerations. To enhance security, a healthcare-specific adaptation integrates a security sublayer within each primary layer, allowing security measures to cascade throughout the system. By systematically categorizing attacks and deploying strategic countermeasures, this multi-layered approach addresses the challenges posed by integrating Industry 4.0 technologies into healthcare systems, ensuring secure and efficient integration.
+Keywords: Industry 4.0; Healthcare; Security Challenges; RAMI 4.0
+
+Ahmed Bensaoud, Jugal Kalita, Mahmoud Bensaoud,
+A survey of malware detection using deep learning,
+Machine Learning with Applications,
+Volume 16,
+2024,
+100546,
+ISSN 2666-8270,
+https://doi.org/10.1016/j.mlwa.2024.100546.
+(https://www.sciencedirect.com/science/article/pii/S2666827024000227)
+Abstract: The problem of malicious software (malware) detection and classification is a complex task, and there is no perfect approach. There is still a lot of work to be done. Unlike most other research areas, standard benchmarks are difficult to find for malware detection. This paper aims to investigate recent advances in malware detection on MacOS, Windows, iOS, Android, and Linux using deep learning (DL) by investigating DL in text and image classification, the use of pre-trained and multi-task learning models for malware detection approaches to obtain high accuracy and which the best approach if we have a standard benchmark dataset. We discuss the issues and the challenges in malware detection using DL classifiers by reviewing the effectiveness of these DL classifiers and their inability to explain their decisions and actions to DL developers presenting the need to use Explainable Machine Learning (XAI) or Interpretable Machine Learning (IML) programs. Additionally, we discuss the impact of adversarial attacks on deep learning models, negatively affecting their generalization capabilities and resulting in poor performance on unseen data. We believe there is a need to train and test the effectiveness and efficiency of the current state-of-the-art deep learning models on different malware datasets. We examine eight popular DL approaches on various datasets. This survey will help researchers develop a general understanding of malware recognition using deep learning.
+Keywords: Malware detection; Multi-task learning; Malware image; Generative adversarial networks; Mobile malware; Convolutional neural network
+
+Milton Campoverde-Molina, Sergio Luján-Mora,
+Cybersecurity in smart agriculture: A systematic literature review,
+Computers & Security,
+Volume 150,
+2025,
+104284,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104284.
+(https://www.sciencedirect.com/science/article/pii/S016740482400590X)
+Abstract: Agriculture is essential because of the current and future challenges related to food that our society must face. Agriculture is a precious resource (asset), and problems with agriculture can lead to famine and migration crises that destabilize a society. Smart agriculture can increase productivity and crop yield with new operating and business models. Smart agriculture relies on information and communication technology (ICT). However, a cyberattack on a country’s agricultural ICT can jeopardize an entire nation. In light of the aforementioned challenges and threats, this research presents a systematic literature review (SLR) to address the lack of a comprehensive review of the literature on cybersecurity in smart agriculture. This SLR analyzes 58 documents extracted from Scopus, Web of Science, and IEEE Xplore. The main findings on cybersecurity in smart agriculture encompass the challenges of cybersecurity in agriculture, the detection of attacks and intrusions, the evaluation of case studies, the assessment of frameworks, and the analysis of applied models. Organizations should also train their employees to recognize and respond to cyber threats. In addition, organizations should invest in cybersecurity processes, equipment, and training. The main contribution of this SLR is the consolidation of results to identify research findings, research gaps, and trends in cybersecurity in smart agriculture. The intended audience for this article includes researchers, farmers, and agribusinesses who may utilize frameworks, models, case studies, or emerging technologies in smart agriculture with the objective of mitigating or preventing cybersecurity threats.
+Keywords: Agriculture; Cybersecurity; Frameworks; Models; Smart agriculture; Systematic literature review; Threats
+
+Xinyu Wang, Yuan Li, Xiaoyuan Luo, Xinping Guan,
+Dual-attention-based spatio-temporal detection model against false data injection attacks in smart grids,
+International Journal of Electrical Power & Energy Systems,
+Volume 172,
+2025,
+111156,
+ISSN 0142-0615,
+https://doi.org/10.1016/j.ijepes.2025.111156.
+(https://www.sciencedirect.com/science/article/pii/S0142061525007045)
+Abstract: As the next-generation power grid, the Smart Grid integrates digitization and intelligence into the system. However, its advanced intelligence also introduces potential cybersecurity risks. In particular, False Data Injection Attacks (FDIAs) exploit the Smart Grid’s heavy reliance on real-time data. By spoofing sensor measurements or manipulating network communications, these attacks inject malicious information into the grid to disrupt the topological structure of the power system. To address this challenge, this paper proposes a Dual-Attention Spatial-Temporal Fusion Network (DASTFN) for FDIA detection in Smart Grids, leveraging Graph Attention Networks (GAT) and Temporal Convolutional Networks (TCN). Given the complexity of network topology, DASTFN introduces a dual-attention mechanism that assigns varying importance to each node and dynamically aggregates information from neighboring nodes by learning adaptive weights. This enables more precise capture of mutual influences and relationships between nodes. Meanwhile, TCN automatically extracts temporal features from grid data through its causal dilated convolution property, effectively detecting attacks that leave temporal traces in sequential data. The proposed DASTFN model comprehensively captures spatial–temporal characteristics of grid data, enhancing both detection accuracy and computational efficiency. Simulations on IEEE 14-bus and 118-bus systems demonstrate its superiority over existing methods in terms of ablation analysis, detection performance, and robustness under adversarial conditions.
+Keywords: False data injection attacks; Smart grids; Dual-attention mechanism; Graph neural network; Temporal convolutional network
+
+Hesham A. Sakr, Mostafa M. Fouda, Ahmed F. Ashour, Ahmed Abdelhafeez, Magda I. El-Afifi, Mohamed Refaat Abdellah,
+Machine learning-based detection of DDoS attacks on IoT devices in multi-energy systems,
+Egyptian Informatics Journal,
+Volume 28,
+2024,
+100540,
+ISSN 1110-8665,
+https://doi.org/10.1016/j.eij.2024.100540.
+(https://www.sciencedirect.com/science/article/pii/S1110866524001038)
+Abstract: With the growing integration of IoT devices in critical infrastructure, cybersecurity threats such as Distributed Denial of Service (DDoS) attacks on Energy Hubs (EH) have become a significant concern. This study aims to address these challenges by evaluating the effectiveness of various supervised machine learning (ML) algorithms in predicting DDoS attacks targeting EH systems through IoT devices. Using the CICDDOS2019 and KDD-CUP datasets, a comprehensive analysis was conducted on several classifiers, including Decision Tree (DT), Gradient Boosting, Support Vector Machine (SVM), K-Nearest Neighbors (KNN), and Random Forest. The results highlight Gradient Boosting as the most effective model, particularly for the CICDDOS2019 dataset, demonstrating superior accuracy and predictive capability. Additionally, hybrid models combining Gradient Boosting with SVM or DT showed strong performance, though with varying precision and recall. This study provides valuable insights into the selection and tailoring of ML models for specific security challenges, emphasizing the need for ongoing research to enhance the resilience of EH systems and IoT devices against evolving DDoS threats.
+Keywords: Energy hub security; DDoS attacks; Machine learning; Detection system
+
+Deepa D. Shankar, Adresya Suresh Azhakath, Nesma Khalil, Sajeev J．, Mahalakshmi T．, Sheeba K．,
+Data mining for cyber biosecurity risk management – A comprehensive review,
+Computers & Security,
+Volume 137,
+2024,
+103627,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103627.
+(https://www.sciencedirect.com/science/article/pii/S0167404823005370)
+Abstract: The world is currently facing the era of Cyberbiosecurity, also known as Biocybersecurity, or Digital Biosecurity, which poses a few unique security vulnerabilities. A significant percentage of the scientific, agricultural, and health communities are still unaware of the unique security complexities that have resulted from fusion of the supply chain, infrastructure, cyber, and life and medical sciences. Measurement, analysis, and mitigation of cyberattacks on biological systems are the goals of Cyberbiosecurity. Data mining is a promising avenue for further investigation as a means of mitigating cyber-attacks for research purposes. Data mining is the process of extracting useful patterns, information, and expertise from massive datasets. In the domain of Cyberbiosecurity, data mining techniques have received little attention. The purpose of this survey on data mining in cybersecurity is to determine the state of the art in cybersecurity issues, including different types of assaults and data mining methods that could be used to address these issues. This review's findings shed insight on the characteristics of security issues as well as gaps in Cyberbiosecurity. Furthermore, the review's conclusions show that most responses to Cyberbiosecurity attacks advocate for national or international government/private organizations to raise public awareness of these attacks and equip their clients/dealers with secure methods to transmit data online. These attempts to raise awareness can be divided into four distinct levels, each with its own set of techniques and objectives, resulting in a holistic strategy to addressing the difficulties of Cyberbiosecurity. A notable gap found in this review is the absence of appropriate countermeasures against cyberattacks employing data mining in the biological systems domain such as healthcare, agriculture, biomedical research, and other domains. The goal of this review is to increase knowledge among Cyberbiosecurity experts and to develop innovative solutions by utilizing cutting-edge data mining techniques in this sector.
+Keywords: Cyberbiosecurity; Data mining
+
+Zhiqiang Wu,
+An Abnormal External Link Detection Algorithm Based on Multi-Modal Fusion,
+International Journal of Information Security and Privacy,
+Volume 18, Issue 1,
+2024,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.337894.
+(https://www.sciencedirect.com/science/article/pii/S1930165024000013)
+Abstract: ABSTRACT
+Website link detection is an important means to ensure the security of the external chain. In the past, it was mainly realized through blacklisting and feature engineering-based machine learning, which has the problems of slow detection speed and weak model generalization ability. The development of neural networks has brought a new solution to the security detection of the external chain of the website. To address the performance bottleneck caused by the variable content length of web pages, this article introduces an innovative approach: a website external link security detection algorithm based on multi-modal fusion. It extracts text, dynamic script, and image features separately, and constructs a deep fusion model that combines these multi-modal features. Compared with the previous research results, the proposed method is superior to the traditional single-mode method, and can quickly and accurately identify malicious web pages. The accuracy and F1 value are improved by 2.7% and 0.026.
+Keywords: feature extraction; malicious content; multimodal fusion; security detection; website external links

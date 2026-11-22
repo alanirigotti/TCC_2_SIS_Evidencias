@@ -1,0 +1,478 @@
+Weike Liu, Cheng Zhu, Zhaoyun Ding, Hang Zhang, Qingbao Liu,
+Multiclass imbalanced and concept drift network traffic classification framework based on online active learning,
+Engineering Applications of Artificial Intelligence,
+Volume 117, Part B,
+2023,
+105607,
+ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2022.105607.
+(https://www.sciencedirect.com/science/article/pii/S0952197622005978)
+Abstract: The complex problems of multiclass imbalance, virtual or real concept drift, concept evolution, high-speed traffic streams and limited label cost budgets pose severe challenges in network traffic classification tasks. In this paper, we propose a multiclass imbalanced and concept drift network traffic classification framework based on online active learning (MicFoal), which includes a configurable supervised learner for the initialization of a network traffic classification model, an active learning method with a hybrid label request strategy, a label sliding window group, a sample training weight formula and an adaptive adjustment mechanism for the label cost budget based on a periodic performance evaluation. In addition, a novel uncertain label request strategy based on a variable least confidence threshold vector is designed to address the problems of a variable multiclass imbalance ratio or even the number of classes changing over time. Experiments performed based on eight well-known real-world network traffic datasets demonstrate that MicFoal is more effective and efficient than several state-of-the-art learning algorithms.
+Keywords: Network traffic classification; Multiclass imbalance; Concept drift; Data stream; Online active learning
+
+U.S.P. Srinivas Aditya, Roshan Singh, Pranav Kumar Singh, Anshuman Kalla,
+A Survey on Blockchain in Robotics: Issues, Opportunities, Challenges and Future Directions,
+Journal of Network and Computer Applications,
+Volume 196,
+2021,
+103245,
+ISSN 1084-8045,
+https://doi.org/10.1016/j.jnca.2021.103245.
+(https://www.sciencedirect.com/science/article/pii/S1084804521002435)
+Abstract: Robotics is the multi-disciplinary domain that is booming in today’s world, and expanding its roots deep into various fields of research, manufacturing industries, healthcare, and even in our day-to-day lives. Nevertheless, as with any other evolving technology, robotics face numerous challenges. In this context, lately, blockchain technology has been identified as a promising technology to resolve many of these issues such as identification of malicious/rogue nodes, malfunctioning/faults in automated processes, non-compliance to the agreed norms and privacy rules, security attacks on robotic systems, and non-transparency in performance monitoring and audits. In particular, blockchain with its features like decentrality, immutability, provenance, low operational cost, tight access control, and trustworthy operations, can offer significant improvements to new applications and use cases driven by robotics. Thus, the paper begins with exploring the key requirements and technical challenges encountered by robots in general. Next, it provides detailed overview of blockchain technology in a tutorial style. Then, the role of blockchain for different uses cases of robotics are surveyed. Furthermore, various technical challenges that need to be mitigated to harness full potential of blockchain for robotics are highlighted. Finally, the future research directions are presented that can pave the way ahead for advancements and profitable integration of blockchain in the realm of robotics.
+Keywords: Blockchain; Robotics; Smart contracts
+
+Solomon Negash, Peter Meso, Philip Musa,
+Inattention and Forewarning on Individuals’ Smart Apps Permissions-Consenting Behavior,
+Journal of Global Information Management,
+Volume 31, Issue 1,
+2023,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.328519.
+(https://www.sciencedirect.com/science/article/pii/S1062737523000264)
+Abstract: ABSTRACT
+In the era of bring-your-own-device and general data protection regulation, corporate network managers have limited control over the non-corporate-owned devices connected onto their corporation’s network. However, they are principally responsible for the consequent liabilities that may accrue from breaches of individual consumers’ privacy traceable to the network. Hence, this study revisits the notion of information-privacy at the point of contact between an individual end user and the smart-apps that the end user employs. The authors examine the impacts of inattention on consumers’ behavioral reactions to perceived smart-app privacy concerns. The authors find that inattention’s effects on consumers’ behavioral reactions, especially pertaining to re-examination and modification of an app’s default permissions settings, is significant. Forewarning has significant impacts on mitigating inattention and altering consumers’ behavioral reactions pertaining to re-examination and modification of an app’s default permissions settings. Implications of these findings on corporate privacy management are discussed.
+Keywords: App Permissions; Forewarning; Inattention; Information Privacy Concerns (IPC); Smart-Apps
+
+Sicong Li, Jian Wang, Yafei Song, Shuo Wang,
+RETRACTED: TriCh-LKRepNet: A large kernel convolutional malicious code classification network for structure reparameterisation and triple-channel mapping,
+Computers & Security,
+Volume 144,
+2024,
+103937,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.103937.
+(https://www.sciencedirect.com/science/article/pii/S0167404824002426)
+Abstract: This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/locate/withdrawalpolicy). This article has been retracted at the request of the Author. The corresponding author requested to modify the title of the article, as the authors thought the new name of the model applied in the research would be better aligned with the research focus and innovations in the article. Title modification is not allowed after the publication of the article. The authors insisted that it is crucial to modify the title and decided to retract the article. The journal has agreed that the authors may submit a new version of the manuscript to the journal for review and publication, if accepted by the Editor-in-Chief.
+
+Shams Ajrawi, Ramesh Rao, Mahasweta Sarkar,
+Cybersecurity in Brain-Computer Interfaces: RFID-based design-theoretical framework,
+Informatics in Medicine Unlocked,
+Volume 22,
+2021,
+100489,
+ISSN 2352-9148,
+https://doi.org/10.1016/j.imu.2020.100489.
+(https://www.sciencedirect.com/science/article/pii/S2352914820306407)
+Abstract: Brain Computer Interface BCI is a real-time communication system that connects the brain and external devices. The BCI system can directly convert the information sent by the brain into commands that can drive external devices and replace human limbs or language organs to achieve hu-man communication with the outside world and the external environment Control. In other words, the BCI system can replace the normal peripheral nerve and muscle tissue to achieve communication between the human and the computer or between the human and the external environment. The objective of this paper is to assist the network security for the BCI applications to identify brain activities in a secure real-time mode. To achieve this, we proposed the design of a Radio Frequency Identification RFID-based system having semi− active RFID tags placed outside the brain on the scalp transmit the collected brain activities wirelessly to a devise SC (Scanner Controller) consist of mini-reader and timer integrated together for every patient. Additionally, the paper implemented a novel system prototype interface called BCI Identification System (BCIIS) to assist the patient in the identification process. Given the benefits of RFID, we believed that if the idea is adopted and implemented by industry, it could enhance and provide secure BCI applications.
+Keywords: Brain-computer interface; Cybersecurity; RFID; BCI; Secure; Reader
+
+Shaoxin Wang, Daniel Schlagwein, Mike Seymour,
+Socio-technical phenomena involving blockchain use: Literature review, conceptual framework, and research agenda,
+The Journal of Strategic Information Systems,
+Volume 34, Issue 2,
+2025,
+101901,
+ISSN 0963-8687,
+https://doi.org/10.1016/j.jsis.2025.101901.
+(https://www.sciencedirect.com/science/article/pii/S0963868725000162)
+Abstract: This paper reviews the emerging literature on blockchain, structuring key insights in a conceptual framework and setting out a research agenda from a socio-technical and information systems (IS) perspective. The review covers 234 blockchain-focused papers across IS, management, computer science and related fields. It categorises blockchain use into three main types and reframes blockchain use within the socio-technical phenomena of which it is a part. This broader framework enables us to aggregate, integrate and synthesise knowledge about blockchain, its values, drivers and barriers, social and technical subsystem(s), as well as potential consequences, both intended and unintended. Using this framework as a basis for analysis, we identify gaps in the existing blockchain literature and outline a research agenda for advancing blockchain studies within the IS field.
+Keywords: Blockchain use; Socio-technical systems; Information systems; Structured literature review; Conceptual framework; Research agenda
+
+Danarto Tri Sasongko, Putu Wuri Handayani, Riri Satria,
+Analysis of factors affecting continuance use intention of the electronic money application in Indonesia,
+Procedia Computer Science,
+Volume 197,
+2022,
+Pages 42-50,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.12.116.
+(https://www.sciencedirect.com/science/article/pii/S1877050921023401)
+Abstract: The adoption phase mainly dominates research on mobile payment in Indonesia. With the popularity of mobile payment and the fast growing number of payment providers, it’s important to study factors that influence mobile payment’s continuance intention, especially electronic money. This study uses an Expectation-Confirmation Model (ECM) framework to explore the Perceived Usefulness, Perceived Security & Privacy, Trust, and Satisfaction factors that affect the continuance intention. Also, this research investigates the antecedents of Perceived Security & Privacy and Trust, namely Security Technology Protection, Security Rules & Policy, Security Responsibility Commitment, Coverage of Mobile Payment Context, and Uncertainty Avoidance. This study uses a quantitative approach using online questionnaires with 426 respondents. The results show that Perceived Usefulness, Satisfaction, and Trust strongly influence the continuance use intention of electronic money applications. Application providers should improve Security Responsibility Commitment because it can affect Trust directly or indirectly through Perceived Security & Privacy. Apart from Security Responsibility Commitment, Security Technology Protection and Uncertainty Avoidance are also antecedents of Perceived Security & Privacy. This research provides understanding and guidelines for increasing the continuance use intention of electronic money applications, especially in developing countries.
+Keywords: Expectation-confirmation model; continuance use intention; electronic money; mobile payment
+
+Manuel Méndez, Mercedes G. Merayo, Manuel Núñez,
+Long-term traffic flow forecasting using a hybrid CNN-BiLSTM model,
+Engineering Applications of Artificial Intelligence,
+Volume 121,
+2023,
+106041,
+ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2023.106041.
+(https://www.sciencedirect.com/science/article/pii/S0952197623002257)
+Abstract: The increase of road traffic in large cities during the last years has produced that long and short-term traffic flow forecasting is a critical need for the authorities. The availability of good traffic flow prediction methods is a must to make informed decisions concerning (punctual) traffic congestions. Previous work has shown that the accuracy of these methods decreases if we consider urban traffic and long-term predictions. In this paper we present a hybrid model, combining a Convolutional Neural Network and a Bidirectional Long–Short-Term Memory network, and apply it to long-term traffic flow prediction in urban routes. This model combines the capability of CNN to extract hidden valuable features from the input model and the capability of BiLSTM to understand the temporal context. In order to assess the usefulness of our model, we considered four streets of the city of Madrid with different characteristics and compared the results of our proposed model with the ones obtained by eight widely used baseline models. The results show that our hybrid model outperforms the baseline models with respect to three metrics commonly used in regression: mean absolute error, root mean squared error and accuracy.
+Keywords: Deep learning; Hybrid models; Traffic flow forecasting
+
+Eric Filiol, Francesco Mercaldo, Antonella Santone,
+A Method for Automatic Penetration Testing and Mitigation: A Red Hat Approach,
+Procedia Computer Science,
+Volume 192,
+2021,
+Pages 2039-2046,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.08.210.
+(https://www.sciencedirect.com/science/article/pii/S1877050921017063)
+Abstract: Recently in the cybersecurity landscape, various figures have spread with different peculiarities. For instance there are the Black Hat hackers, aimed to perpetrate damage on the system or to silently exfiltrate sensitive information but there also the Ethical or White Hat hackers, aimed to investigate the vulnerabilities of a system under analysis only with the owner consent. In this context the Red Hat hackers, defined as vigilantes of the hacker world, are emerging. Their main aim is to independently found and solve vulnerabilities, by preventing cyberattacks. In this paper we propose a method aimed to automatise the vulnerability discover and mitigation process typically performed by Red Hat hackers. We exploit a tool-chain of several well-known tools and we evaluate the proposed method by exploiting the Metaesploitable Linux distro, showing that the proposed method is able to automatically mitigate vulnerabilities afflicting six widespread services..
+Keywords: Penetration Testing; Mitigation; Ethical Hacking; Red Hat Hacking; Vulnerability Assessment; Security
+
+Manar Alanazi, Abdun Mahmood, Mohammad Jabed Morshed Chowdhury,
+ICS-LTU2022: A dataset for ICS vulnerabilities,
+Computers & Security,
+Volume 148,
+2025,
+104143,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104143.
+(https://www.sciencedirect.com/science/article/pii/S0167404824004486)
+Abstract: Industrial control systems (ICS) are a collection of control systems and associated instrumentation for controlling and monitoring industrial processes. Critical infrastructure relies on supervisory control and data acquisition (SCADA), a subset of ICS specifically designed for monitoring and controlling industrial processes over large geographic areas. Cyberattacks like the Colonial Pipeline ransomware case have demonstrated how an adversary may compromise critical infrastructure. The Colonial Pipeline ransomware attack led to a week’s pipeline shutdown, causing a gas shortage in the United States. As existing vulnerability assessment tools cannot be used in the context of ICS systems, vulnerability datasets specified for ICSs are needed to evaluate the security weaknesses. Our secondary metadata, ICS-LTU2022, consists of multiple features that can be used for vulnerability assessment and risk evaluation in industrial control systems. A description of the dataset, its characteristics, and data analysis are also presented in this paper. Vulnerability analysis was conducted based on the top 10 vulnerabilities in terms of severity, frequency by year, impact, components of the ICS, and common weaknesses. The ICS-LTU2022 vulnerabilities dataset is updated biannually. Our proposed dataset provides security researchers with the most recent ICS critical vulnerabilities.
+Keywords: ICS vulnerabilities; ICS dataset; SCADA; Machine learning; Vulnerability analysis
+
+André Ferreira, Jianning Li, Kelsey L. Pomykala, Jens Kleesiek, Victor Alves, Jan Egger,
+GAN-based generation of realistic 3D volumetric data: A systematic review and taxonomy,
+Medical Image Analysis,
+Volume 93,
+2024,
+103100,
+ISSN 1361-8415,
+https://doi.org/10.1016/j.media.2024.103100.
+(https://www.sciencedirect.com/science/article/pii/S1361841524000252)
+Abstract: With the massive proliferation of data-driven algorithms, such as deep learning-based approaches, the availability of high-quality data is of great interest. Volumetric data is very important in medicine, as it ranges from disease diagnoses to therapy monitoring. When the dataset is sufficient, models can be trained to help doctors with these tasks. Unfortunately, there are scenarios where large amounts of data is unavailable. For example, rare diseases and privacy issues can lead to restricted data availability. In non-medical fields, the high cost of obtaining enough high-quality data can also be a concern. A solution to these problems can be the generation of realistic synthetic data using Generative Adversarial Networks (GANs). The existence of these mechanisms is a good asset, especially in healthcare, as the data must be of good quality, realistic, and without privacy issues. Therefore, most of the publications on volumetric GANs are within the medical domain. In this review, we provide a summary of works that generate realistic volumetric synthetic data using GANs. We therefore outline GAN-based methods in these areas with common architectures, loss functions and evaluation metrics, including their advantages and disadvantages. We present a novel taxonomy, evaluations, challenges, and research opportunities to provide a holistic overview of the current state of volumetric GANs.
+Keywords: Synthetic volumetric data; Generative adversarial network; Systematic review; Volumetric GANs taxonomy
+
+Aizhan Altaibek, Il’murat Tokhtakhunov, Marat Nurtas, Dinara Kozhamzharova, Murat Aitimov,
+The Efficacy of Autoencoders in the Utilization of Tabular Data for Classification Tasks,
+Procedia Computer Science,
+Volume 238,
+2024,
+Pages 492-502,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.06.052.
+(https://www.sciencedirect.com/science/article/pii/S1877050924012882)
+Abstract: This article explores the effectiveness of applying auto encoders in the context of classical machine learning tasks, particularly classification tasks on tabular data. Significant emphasis is placed on a detailed comparison of this approach with other widely adopted methods in the field. As an applied task, the creation of a look-alike model for targeted advertising is pursued. Research into the requirements for this model reveals that conventional approaches to processing tabular data and model training cannot yield a solution that qualitatively meets all specified criteria. Evaluation is conducted on a closed dataset provided by a telecommunications operator. This de-identified dataset includes subscriber descriptions, their tariff plans, and mobile devices. The research goal is to assess non-traditional approaches from the domain of deep learning and neural networks in the context of classification tasks on tabular data and compare them with established methods in this context. The research findings demonstrate that the investigated approach yields a solution that surpasses traditional approaches across all specified criteria. Furthermore, the study provides insights into the universality of this approach, indicating its applicability in various domains for tabular data classification tasks. The ability to compress information into vector representations without significant loss and identify new hidden nonlinear dependencies in data enhances the practical value of the approach. Future research will address the formation of multiple autoencoders in different knowledge domains and their integration for specific tasks. Additionally, efforts will focus on identifying the most effective algorithm for finding similar subscribers based on the vector representations obtained from autoencoders.
+Keywords: Autoencoder; Targeted advertising; Look-a-like model; Principal Component Analysis; Cosine similarity distance
+
+Shaymaa Mamdouh Khalil, Hayretdin Bahsi, Henry Ochieng’ Dola, Tarmo Korõtko, Kieran McLaughlin, Vahur Kotkas,
+Threat Modeling of Cyber-Physical Systems - A Case Study of a Microgrid System,
+Computers & Security,
+Volume 124,
+2023,
+102950,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102950.
+(https://www.sciencedirect.com/science/article/pii/S016740482200342X)
+Abstract: Cyber threat modeling is an analytical process that is used for identifying the potential threats against a system and supporting the selection of security requirements in the early stages of the system development life cycle. Thus, threat modeling is a vital instrument for the realization of the secure-by-design principle. Despite being a well-known practice in software development projects, its adaptation to cyber-physical systems still requires systematic elaboration. The complex interactions between cyber and physical spaces and their reflection on the cyber threat landscape constitute a significant challenge for the system development teams. This study proposes a detailed methodology to apply STRIDE to cyber-physical systems and demonstrates its applicability in a case study of a microgrid system. Our methodology provides a systematic threat elicitation procedure based on an attack taxonomy that was created for this research. This paper also shows how assets could be identified, data flow diagrams formed, trust boundaries determined, and threats prioritized, in the case of a cyber-physical system.
+Keywords: Threat modeling; Cyber-Physical System (CPS); Industrial Control Systems (ICS); STRIDE; Microgrid; Impact assessment
+
+Aiting Yao, Gang Li, Xuejun Li, Frank Jiang, Jia Xu, Xiao Liu,
+Differential privacy in edge computing-based smart city Applications:Security issues, solutions and future directions,
+Array,
+Volume 19,
+2023,
+100293,
+ISSN 2590-0056,
+https://doi.org/10.1016/j.array.2023.100293.
+(https://www.sciencedirect.com/science/article/pii/S2590005623000188)
+Abstract: Fast-growing smart city applications, such as smart delivery, smart community, and smart health, are generating big data that are widely distributed on the internet. IoT (Internet of Things) systems are at the centre of smart city applications, as traditional cloud computing is insufficient for satisfying the critical requirements of smart IoT systems. Due to the nature of smart city applications, massive IoT data may contain sensitive information; hence, various privacy-preserving methods, such as anonymity, federated learning, and homomorphic encryption, have been utilised over the years. Furthermore, limited concern has been given to the resource consumption for data privacy-preserving in edge computing environments, which are resource-constrained when compared with cloud data centres. In particular, differential privacy (DP) has been an effective privacy-preserving method in the edge computing environment. However, there is no dedicated study on DP technology with a focus on smart city applications in the edge computing environment. To fill this gap, this paper provides a comprehensive study on DP in edge computing-based smart city applications, covering various aspects, such as privacy models, research methods, mechanisms, and applications. Our study focuses on five areas of data privacy, including data transmitting privacy, data processing privacy, data model training privacy, data publishing privacy, and location privacy. In addition, we investigate many potential applications of DP in smart city application scenarios. Finally, future directions of DP in edge computing are envisaged. We hope this study can be a useful roadmap for researchers and practitioners in edge computing enable smart city applications.
+Keywords: Differential privacy; Edge computing; Privacy-preserving; Smart city; Smart IoT systems
+
+Rahime Belen Saglam, Jason R.C. Nurse, Duncan Hodges,
+Personal information: Perceptions, types and evolution,
+Journal of Information Security and Applications,
+Volume 66,
+2022,
+103163,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2022.103163.
+(https://www.sciencedirect.com/science/article/pii/S2214212622000503)
+Abstract: Advances in technology have made us as a society think more about cyber security and privacy, particularly how we consider and protect personal information. Such developments have introduced a temporal dimension to the definition of personal information and we have also witnessed new types of data emerging (e.g., phone sensor data, stress level measurements). These rapid technological changes introduce several challenges as legislation is often inadequate, and therefore questions regularly arise pertaining whether information should be considered personal or sensitive and thereby better protected. In this paper, therefore, we look to significantly advance research into this domain by investigating how personal information is regarded in governmental legislations/regulations, privacy policies of applications, and academic research articles. Through an assessment of how personal information has evolved and is perceived differently (e.g., in the context of sensitivity) across these key stakeholders, this work contributes to the understanding of the fundamental disconnects present and also the social implications of new technologies. Furthermore, we introduce a series of novel taxonomies of personal information which can significantly support and help guide how researchers and practitioners work with, or develop tools to protect, such information.
+Keywords: Personal information; Information sensitivity; Data protection; Regulations; Taxonomy; Cyber security
+
+Tiantian Zhang, Zhiyong Zhang, Kejing Zhao, Brij B. Gupta, Varsha Arya,
+A Lightweight Cross-Domain Authentication Protocol for Trusted Access to Industrial Internet,
+International Journal on Semantic Web and Information Systems,
+Volume 19, Issue 1,
+2023,
+,
+ISSN 1552-6283,
+https://doi.org/10.4018/IJSWIS.333481.
+(https://www.sciencedirect.com/science/article/pii/S1552628323000467)
+Abstract: ABSTRACT
+This paper proposes a hierarchical framework for industrial Internet device authentication and trusted access as well as a mechanism for industrial security state perception, and designs a cross-domain authentication scheme for devices on this basis. The scheme obtains hardware device platform configuration register (PCR) values and platform integrity measure through periodic perception, completes device identity identification and integrity measure verification when device accessing and data transmission requesting, ensures secure and trustworthy access and interoperation of devices, and designs a cross-domain authentication model for trustworthy access of devices and related security protocols. Through the security analysis, this scheme has good anti-attack abilities, and it can effectively protect against common replay attacks, impersonation attacks, and man-in-the-middle attacks.
+Keywords: Cross-Domain; Identity Authentication; Industrial Internet Security; Integrity Measurement; Trusted Access
+
+Abdullah Al-Yaari, Youjun Deng,
+Generative adversarial networks: A comprehensive survey,
+Systems and Soft Computing,
+Volume 8,
+2026,
+200460,
+ISSN 2772-9419,
+https://doi.org/10.1016/j.sasc.2026.200460.
+(https://www.sciencedirect.com/science/article/pii/S2772941926000244)
+Abstract: Generative adversarial networks have become a central framework for learning implicit generative models and producing high-fidelity synthetic data, yet their training dynamics remain fragile, and their design space has expanded rapidly. This survey provides a focused, method-oriented synthesis of the field, organizing key advances by architectural families, objective functions, regularization, optimization, stabilization techniques, and evaluation practice. We summarize representative models from the early formulation to recent large-scale and transformer-based variants, highlight how design choices influence stability, fidelity, diversity, and computational cost, and connect methodological developments to major application areas. We also discuss current limitations and open research directions, including data efficiency, reproducibility, safety, and misuse risks, and the emerging interaction between adversarial learning and other modern generative paradigms.
+Keywords: Deep learning; Adversarial training; Generative adversarial networks; Imaging process; Survey
+
+Rafael Cabello Ruiz, Andrés Jiménez Ramírez, María José Escalona Cuaresma, José González Enríquez,
+Hybridizing humans and robots: An RPA horizon envisaged from the trenches,
+Computers in Industry,
+Volume 138,
+2022,
+103615,
+ISSN 0166-3615,
+https://doi.org/10.1016/j.compind.2022.103615.
+(https://www.sciencedirect.com/science/article/pii/S0166361522000100)
+Abstract: After the initial hype on RPA, companies have more realistic expectations of this technology. Its current mature vision relegates the end-to-end robotic automation to a less suitable place and considers the human-robot collaboration as the most natural way for automating robotic processes in real-world settings. This hybrid RPA implies a vertical segmentation of process activities, i.e., some activities are conducted by humans while robots do others. The literature lacks a general method that considers the technical aspect of the solution, the psychological impact of the automation, and the governance mechanisms that a running hybrid process requires. In this sense, this paper proposes an iterative method dealing with all these aspects and results from a series of industrial experiences. Additionally, the paper deeply discusses the role of process mining in this kind of method and how it can continuously boost its iterations. The initial validation of the method in real-world processes reports substantial benefits in terms of efficiency.
+Keywords: Robotic process automation; Process mining; Computer-human interaction
+
+Serhiy Lyeonov, Wadim Strielkowski, Vitaliia Koibichuk, Serhii Drozd,
+Impact of Internet and mobile communication on cyber resilience: A multivariate adaptive regression spline modeling approach,
+International Journal of Critical Infrastructure Protection,
+Volume 47,
+2024,
+100722,
+ISSN 1874-5482,
+https://doi.org/10.1016/j.ijcip.2024.100722.
+(https://www.sciencedirect.com/science/article/pii/S1874548224000635)
+Abstract: The spread of broadband Internet and the availability of mobile communication services expand access to digital services for businesses and the public alike. However, at the same time, it aggravates the problem of ensuring digital space security, protection against cyber threats, and the fight against cybercrime. This research aims to calculate the index of a country's resilience to cyber-hacking for 143 countries, to divide these countries into groups based on this resilience (high, above-average, average, below-average, and low), compare these results with those obtained on the basis of National Cyber Security Index (NCSI), and to identify the impact of the Internet and mobile communication prevalence in a country on this level. The selection of the countries is based on the availability of statistical data for 2022 in the databases of the Surfshark VPN service, and the International Telecommunication Union. The integral index of a country's resilience to cyber-hacking is calculated through the multiplicative convolution (with weighted geometric mean) of the number of breached accounts, the Internet penetration probability (penetration into users’ data through the Internet), and the breach density per thousand users. The influence of active mobile broadband subscriptions (per 100 inhabitants), mobile broadband basket (% of Gross National Income Per Capita), mobile cellular subscriptions (per 100 inhabitants), and total fixed broadband subscriptions on the integral index of a country's resilience to cyber-hacking is investigated using multivariate adaptive regression spline. According to the calculations, France, Iceland, Montenegro, the United States, and the United Arab Emirates were the least resistant to cyber hacking in 2022. For countries with high, above-average, and below-average levels of resilience to cyber-hacking, the most relevant factor is the number of active mobile broadband subscriptions (per 100 inhabitants). For countries with an average level, it is total fixed broadband subscriptions.
+Keywords: Breached accounts; Cyber hacking; Fixed broadband subscriptions; Level of stability; Mobile broadband basket; Multivariate adaptive regression spline
+
+Haiyan Sun, Chenglong Shao, Jianwei Zhang, Kun Wang, Wanwei Huang,
+Evolution Analysis of Network Attack and Defense Situation Based on Game Theory,
+Computers, Materials and Continua,
+Volume 83, Issue 1,
+2025,
+Pages 1451-1470,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2025.059724.
+(https://www.sciencedirect.com/science/article/pii/S1546221825002917)
+Abstract: To address the problem that existing studies lack analysis of the relationship between attack-defense game behaviors and situation evolution from the game perspective after constructing an attack-defense model, this paper proposes a network attack-defense game model (ADGM). Firstly, based on the assumption of incomplete information between the two sides of the game, the ADGM model is established, and methods of payoff quantification, equilibrium solution, and determination of strategy confrontation results are presented. Then, drawing on infectious disease dynamics, the network attack-defense situation is defined based on the density of nodes in various security states, and the transition paths of network node security states are analyzed. Finally, the network zero-day virus attack-defense behaviors are analyzed, and comparative experiments on the attack-defense evolution trends under the scenarios of different strategy combinations, interference methods, and initial numbers are conducted using the NetLogo simulation tool. The experimental results indicate that this model can effectively analyze the evolution of the macro-level network attack-defense situation from the micro-level attack-defense behaviors. For instance, in the strategy selection experiment, when the attack success rate decreases from 0.49 to 0.29, the network destruction rate drops by 11.3%, in the active defense experiment, when the interference coefficient is reduced from 1 to 0.7, the network destruction rate decreases by 7%, and in the initial node number experiment, when the number of initially infected nodes increases from 10 to 30, the network destruction rate rises by 3%.
+Keywords: Network attack-defense; situation evolution; zero-day virus; NetLogo
+
+Oussama Abidi, Jean-loup Richet, Claudio Vitari,
+Digital Transformation and Resilience:,
+Journal of Global Information Management,
+Volume 33, Issue 1,
+2025,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.367873.
+(https://www.sciencedirect.com/science/article/pii/S1062737525000320)
+Abstract: ABSTRACT
+Recent global events, notably the COVID-19 pandemic, have posed significant challenges to information systems (IS) companies, highlighting the critical importance of system resilience and its relationship with digital transformation (DT) during disruptive times. Despite this, there is a notable lack of literature examining the interactions between DT and resilience. To address this gap, this article presents a comprehensive review of the various types of interactions between these two concepts. Drawing on 73 articles published between 2010 and 2021 in leading IS research journals, our study identifies multiple dimensions of both DT and resilience. Mobilizing these dimensions, we explore their interactions to enhance our understanding of their causal dynamics. This review provides valuable insights for researchers and practitioners interested in the mutual interactions between DT and resilience, especially in the context of disruptive events.
+Keywords: Resilience; Digital Transformation (DT); Dimensions; Interactions; Causality
+
+Alok Mishra, Yehia Ibrahim Alzoubi, Memoona Javeria Anwar, Asif Qumer Gill,
+Attributes impacting cybersecurity policy development: An evidence from seven nations,
+Computers & Security,
+Volume 120,
+2022,
+102820,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102820.
+(https://www.sciencedirect.com/science/article/pii/S0167404822002140)
+Abstract: Cyber threats have risen as a result of the growing usage of the Internet. Organizations must have effective cybersecurity policies in place to respond to escalating cyber threats. Individual users and corporations are not the only ones who are affected by cyber-attacks; national security is also a serious concern. Different nations' cybersecurity rules make it simpler for cybercriminals to carry out damaging actions while making it tougher for governments to track them down. Hence, a comprehensive cybersecurity policy is needed to enable governments to take a proactive approach to all types of cyber threats. This study investigates cybersecurity regulations and attributes used in seven nations in an attempt to fill this research gap. This paper identified fourteen common cybersecurity attributes such as telecommunication, network, Cloud computing, online banking, E-commerce, identity theft, privacy, and smart grid. Some nations seemed to focus, based on the study of key available policies, on certain cybersecurity attributes more than others. For example, the USA has scored the highest in terms of online banking policy, but Canada has scored the highest in terms of E-commerce and spam policies. Identifying the common policies across several nations may assist academics and policymakers in developing cybersecurity policies. A survey of other nations' cybersecurity policies might be included in the future research.
+Keywords: Cybersecurity; Policy; Cyberspace; Infrastructure; Protection; Security; Threats
+
+Lyn E. Pleger, Katharina Guirguis, Alexander Mertes,
+Making public concerns tangible: An empirical study of German and UK citizens’ perception of data protection and data security,
+Computers in Human Behavior,
+Volume 122,
+2021,
+106830,
+ISSN 0747-5632,
+https://doi.org/10.1016/j.chb.2021.106830.
+(https://www.sciencedirect.com/science/article/pii/S0747563221001539)
+Abstract: Digitisation processes in the public sector have led to an increase in innovative approaches for better service delivery using information and communication technology. Citizens, however, often have reservations towards e-government efforts due to concerns regarding data protection (DP) and data security (DS). This article is based on a mixed-methods design consisting of a media analysis and an online survey of 1000 respondents from the UK and Germany, which investigates the conception of DP and DS from the citizens’ point of view. Results demonstrate that citizens do not fully understand the terminology used in newspaper articles concerning DP and DS. Moreover, findings show that DP and DS are of great importance to citizens. However, the perceived relevance of DP and DS varies between services, being strongest for online banking. Compared to the German citizens surveyed, the UK citizens displayed greater concerns about disclosing personal data online. Despite some differences, however, findings across both samples indicate a common lack of understanding of the two concepts DP and DS. The resulting citizen concept of DP and DS can help to mediate between politics, technology and the public in the discourse of e-government initiatives and the requirements for DP and DS. We argue that citizens’ understanding of DP and DS is a prerequisite for governments to adequately address citizens’ concerns regarding e-government initiatives.
+Keywords: Data security; Data protection; Information privacy; User perspective; Comparison; UK; Germany; E-government
+
+Sara Salim, Nour Moustafa, Benjamin Turnbull,
+Privacy preservation of Internet of Things–integrated social networks: a survey and future challenges,
+International Journal of Web Information Systems,
+Volume 21, Issue 4,
+2024,
+Pages 372-431,
+ISSN 1744-0084,
+https://doi.org/10.1108/IJWIS-04-2024-0120.
+(https://www.sciencedirect.com/science/article/pii/S1744008424000065)
+Abstract: Purpose
+This paper aims to provide a comprehensive understanding of the evolving landscape of Privacy Preservation (PP) techniques within the context of Web 3.0, where Social Media (SM) integrated with Internet of Things (IoT). It explores the challenges and opportunities inherent in safeguarding user privacy amidst the convergence of these technologies, with a focus on examining the efficacy of existing PP methods and identifying areas for further research and development.
+Design/methodology/approach
+This study adopts a structured approach, beginning with a detailed overview of SM, IoT and the data generated by IoT-integrated SM networks, emphasising their significance in contemporary applications. It proceeds to explore privacy concerns specific to these networks, followed by an exhaustive analysis of PP techniques, including Differential Privacy (DP), Federated Learning (FL) and blockchain. In addition, this study examines prevalent cyber threats and vulnerabilities related to PP in IoT-integrated SM networks, providing insights into emerging challenges and the need for robust security measures.
+Findings
+The analysis reveals the critical importance of PP in striking a delicate balance between harnessing the benefits of enhanced connectivity and data insights while ensuring the protection of user privacy. DP, FL and blockchain emerge as prominent techniques for PP, each offering unique advantages and limitations in preserving user privacy within IoT-integrated SM networks. Moreover, this study underscores the dynamic nature of the threat landscape, necessitating continual adaptation and innovation in cybersecurity practices to mitigate evolving risks effectively.
+Originality/value
+This paper contributes to the existing literature by offering a comprehensive and structured overview of PP techniques tailored specifically to the context of IoT-integrated SM networks. By synthesising insights from diverse sources and providing a detailed understanding of the challenges and opportunities in PP, it advances the ongoing discussion on privacy in the digital age. Furthermore, by outlining future research directions, this paper encourages further inquiry and innovation in safeguarding user privacy within IoT-integrated environments.
+Keywords: Web 3.0; Social media; Internet of Things; Privacy preservation; Federated learning; Differential privacy; Blockchain; Smart contract
+
+Rafael Martínez-Peláez, Pablo Velarde-Alvarado, Vanessa G. Félix, Alberto Ochoa-Brust, Rodolfo Ostos, Luis J. Mena,
+Assessing Employee Susceptibility to Cybersecurity Risks,
+International Journal of Information Security and Privacy,
+Volume 18, Issue 1,
+2024,
+,
+ISSN 1930-1650,
+https://doi.org/10.4018/IJISP.359412.
+(https://www.sciencedirect.com/science/article/pii/S1930165024000128)
+Abstract: ABSTRACT
+This research challenges assumptions about cybersecurity risk factors, revealing that age, gender, and educational background are not significant determinants of employee susceptibility. It highlights the importance of inclusive cybersecurity training programs that cater to individuals of all age groups, dispelling the misconception that older employees are inherently less tech-savvy and more susceptible to cybersecurity threats. The findings show that cybersecurity teams within organizations significantly impact the adoption of security policies and data handling practices among employees, even though their influence on password and account security practices is limited. Organizations can adopt a holistic approach to cybersecurity training and awareness programs by leveraging these insights. This approach transcends traditional demographics and focuses on enhancing password and account security, ultimately strengthening cybersecurity postures, fostering a culture of cybersecurity consciousness, and fortifying defenses against the evolving landscape of digital threats.
+Keywords: Cybersecurity Awareness; Demographics; Human Factors; Privacy Concern; Responsibility
+
+Yaser Baseri, Vikas Chouhan, Ali Ghorbani, Aaron Chow,
+Evaluation framework for quantum security risk assessment: A comprehensive strategy for quantum-safe transition,
+Computers & Security,
+Volume 150,
+2025,
+104272,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104272.
+(https://www.sciencedirect.com/science/article/pii/S0167404824005789)
+Abstract: The rise of large-scale quantum computing poses a significant threat to traditional cryptographic security measures. Quantum attacks, particularly targeting the mathematical foundations of current asymmetric cryptographic algorithms, render them ineffective. Even standard symmetric key cryptography is susceptible, albeit to a lesser extent, with potential security enhancements through longer keys or extended hash function outputs. Consequently, the cryptographic solutions currently employed to safeguard data will be inadequately secure and vulnerable to emerging quantum technology threats. In response to this impending quantum menace, organizations must chart a course towards quantum-safe environments, demanding robust business continuity plans and meticulous risk management throughout the migration process. This study provides an in-depth exploration of the challenges associated with migrating from a non-quantum-safe cryptographic state to one resilient against quantum threats. We introduce a comprehensive security risk assessment framework that scrutinizes vulnerabilities across algorithmic, certificate, and protocol layers, covering the entire migration journey, including pre-migration, through-migration, and post-migration stages. Our methodology links identified vulnerabilities to the well-established STRIDE threat model, establishing precise criteria for evaluating their potential impact and likelihood throughout the migration process. Moving beyond theoretical analysis, we address vulnerabilities practically, especially within critical components like cryptographic algorithms, public key infrastructures, and network protocols. Our study not only identifies potential attacks and vulnerabilities at each layer and migration stage but also suggests possible countermeasures and alternatives to enhance system resilience, empowering organizations to construct a secure infrastructure for the quantum era. Through these efforts, we establish the foundation for enduring security in networked systems amid the challenges of the quantum era.
+Keywords: Quantum security; Risk assessment; Quantum-safe migration; STRIDE threat analysis
+
+Ferda Özdemir Sönmez, Chris Hankin, Pasquale Malacaria,
+Decision support for healthcare cyber security,
+Computers & Security,
+Volume 122,
+2022,
+102865,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102865.
+(https://www.sciencedirect.com/science/article/pii/S0167404822002590)
+Abstract: The pandemic has demonstrated that healthcare systems are prime targets for attackers. Finding an optimal security control set is a constant challenge for health organizations, where cost is a major consideration. The purpose of this paper is to demonstrate a healthcare cost optimization system as well as a case study based on two IT setup configurations that have been evaluated by medical experts as well as IT experts. These configurations would aid in conveying the complexity of the decision parameters and demonstrating how CySecTool handles this difficulty. In the study, 64 different security controls were linked to 70 vulnerabilities that could occur at any level of a hospital system dealing with both internal and external attacks/risks. The study also includes a novel visualization scheme that allows for the observation of vulnerabilities and also their subcategories based on Microsoft's STRIDE categorization.
+Keywords: Healthcare; Cyber Security; Optimization; CySecTool; Visualization; Attack Graph; Mixed Integer Programming
+
+Mohammad Borhani, Gurjot Singh Gaba, Juan Basaez, Ioannis Avgouleas, Andrei Gurtov,
+A critical analysis of the industrial device scanners’ potentials, risks, and preventives,
+Journal of Industrial Information Integration,
+Volume 41,
+2024,
+100623,
+ISSN 2452-414X,
+https://doi.org/10.1016/j.jii.2024.100623.
+(https://www.sciencedirect.com/science/article/pii/S2452414X24000670)
+Abstract: Industrial device scanners allow anyone to scan devices on private networks and the Internet. They were intended as network security tools, but they are commonly exploited as attack tools, as scanning can reveal vulnerable devices. However, from a defensive perspective, this vulnerability disclosure could be used to secure devices if characteristics such as type, model, manufacturer, and firmware could be identified. Automated scanning reports can help to apply security measures before an attacker finds a vulnerability. A complete device recognition procedure can then be seen as the basis for auditing networks and identifying vulnerabilities to mitigate cyber-attacks, especially among Industrial Internet of Things (IIoT) devices that are part of critical systems. In this survey, considering SCADA (Supervisory Control and Data Acquisition) systems as monitoring and control components of essential infrastructure, we focus on analyzing the architectures, specifications, and constraints of several industrial device scanners. In addition, we examine the information revealed by the scanners to identify the threats posed by them on industrial systems and networks. We analyze monthly and yearly statistics of cyber-attack incidents to investigate the role of these scanners in accelerating attacks. By presenting the findings of an experimentation, we highlight how easily anyone could identify hundreds of Internet-connected industrial devices in Sweden, which could lead to a major service interruption in industrial environments designed for minimal human involvement. We also discuss several methods to avoid scanners or reduce their identifying capabilities to conceal industrial devices from unauthorized access.
+Keywords: Industrial Internet of Things (IIoT); ICS/SCADA; Industry 4.0; Industrial device scanners; Ambient intelligence
+
+U Sakthi, J DafniRose,
+Blockchain-Enabled Smart Agricultural Knowledge Discovery System using Edge Computing,
+Procedia Computer Science,
+Volume 202,
+2022,
+Pages 73-82,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2022.04.011.
+(https://www.sciencedirect.com/science/article/pii/S1877050922005452)
+Abstract: Blockchain empowered agricultural knowledge discovery system provides the secured environment for the people to store and exchange agricultural data. The integration of the Internet of Things (IoT), blockchain technology, and edge computing supports the agricultural fields to increase crop productivity and reduce the usage of natural resources. The smart decision support system provides efficient data management to the farmer to make the best decision to increase crop productivity and profit. In the agriculture field, different sensors and devices collect different data about the land then it can be sent to the server in the cloud environment. These data are highly sensitive and need to be securely stored and protected against unauthorized access. The farmers can communicate with the intelligent decision support system using the mobile app and web applications to get information about the land from domain experts. The proposed system used blockchain technology to provide privacy, security, easy accessibility, and availability of information to the people to use natural resources effectively and reduce the effect of soil and water pollution by using pesticides and fertilizer based on data stored in the knowledge base. We have implemented a knowledge discovery system using the platform hyperledger for efficient storage and sharing of sensor data which provides security and data privacy. Precision agriculture with IoT and Edge computing allows people and devices to be connected anywhere, anytime in a smart cloud environment to provide intelligent service to the farmers.
+Keywords: Knowledge Support System; Block Chain; Smart Agriculture; Edge Computing
+
+Fabian Widmer, Severin Nowak, Benjamin Bowler, Patrick Huber, Antonios Papaemmanouil,
+Data-driven comparison of federated learning and model personalization for electric load forecasting,
+Energy and AI,
+Volume 14,
+2023,
+100253,
+ISSN 2666-5468,
+https://doi.org/10.1016/j.egyai.2023.100253.
+(https://www.sciencedirect.com/science/article/pii/S2666546823000253)
+Abstract: Residential short-term electric load forecasting is essential in modern decentralized power systems. Load forecasting methods mostly rely on neural networks and require access to private and sensitive electric load data for model training. Conventional neural network training aggregates all data on a centralized server to train one global model. However, the aggregation of user data introduces security and data privacy risks. In contrast, this study investigates the modern neural network training methods of federated learning and model personalization as potential solutions to security and data privacy problems. Within an extensive simulation approach, the investigated methods are compared to the conventional centralized method and a pre-trained baseline predictor to compare their respective performances. This study identifies that the underlying data structure of electric load data has a significant influence on the loss of a model. We therefore conclude that a comparison of loss distributions will in fact be considered a comparison of data structures, rather than a comparison of the model performance. As an alternative method of comparison of loss values, this study develops the ”differential comparison”. The method allows for the isolated comparison of model loss differences by only comparing the losses of two models generated by the same data sample to build a distribution of differences. The differential comparison method was then used to identify model personalization as the best performing model training method for load forecasting among all analyzed methods, with a superior performance in 59.1 % of all cases.
+Keywords: Federated learning; Machine learning; Model personalization; Temporal convolutional network; Electric load forecast; Differential comparison
+
+Sabina Szymoniak, Aleksandra Pyrkosz-Dziubczyk,
+Device-to-device IoT system-based security protocol for agreeing on social meetings,
+Computer Networks,
+Volume 274,
+2026,
+111762,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2025.111762.
+(https://www.sciencedirect.com/science/article/pii/S1389128625007285)
+Abstract: The Internet of Things (IoT) comprises a wide range of interconnected devices capable of autonomous communication. As these devices exchange sensitive information, ensuring secure communication becomes critical. This paper addresses the challenge of securing peer-to-peer communication in IoT environments, particularly in scenarios involving social meeting arrangements. We propose a dedicated security protocol supporting device-to-device interactions for coordinating real-world meetings based on users’ proximity preferences. The protocol includes an initialisation phase, session key establishment, and a secure communication phase. Additionally, we present a supporting theoretical framework involving user applications, a semi-trusted server, and an algorithm for optimal meeting point selection. To validate the protocol’s effectiveness, we conduct a comprehensive evaluation using formal methods (BAN logic), informal reasoning, and automated verification tools. The results confirm that our protocol ensures key security properties, including mutual authentication, anonymity, revocation support, and resilience against common cyberattacks such as impersonation, replay, and man-in-the-middle attacks. To our knowledge, this is the first verified D2D protocol designed for real-time, privacy-aware social meeting coordination without relying on centralised infrastructure.
+Keywords: Security protocols; Meetings security; Social networks; Pervasive computing; Data exchange
+
+Nur Azreen Zulkefly, Norjihan Abdul Ghani, Suraya Hamid, Muneer Ahmad, Brij B. Gupta,
+Harness the Global Impact of Big Data in Nurturing Social Entrepreneurship:,
+Journal of Global Information Management,
+Volume 29, Issue 6,
+2021,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.20211101.oa18.
+(https://www.sciencedirect.com/science/article/pii/S1062737521000500)
+Abstract: ABSTRACT
+The global impact of social values, norms, and cultures set the growth and future dimensions of most businesses. In global business governess, the sustainability of social entrepreneurship is heavily dependent on peoples' opinions and their social interactions. Nowadays, social media platforms represent the big global repositories of publicly available information that can be exploited by social entrepreneurs to measure and assess the social impact of their business. There is still inadequate research that focuses on assessing social entrepreneurship impact in the area of big data. This paper aims to investigate the potential of big data in global social entrepreneurship. It examines the possibility of global impact of big data in social entrepreneurship.
+Keywords: Big Data; Global E-Commerce; Global Enterprise; Global Impact; Social Entrepreneurship; Social Interaction; Social Platforms; Systematic Literature Review
+
+Vyron Kampourakis, Vasileios Gkioulos, Sokratis Katsikas,
+A systematic literature review on wireless security testbeds in the cyber-physical realm,
+Computers & Security,
+Volume 133,
+2023,
+103383,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103383.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002936)
+Abstract: The Cyber-Physical System (CPS) lies in the core of Industry 4.0, accelerating the convergence of formerly barricaded operational technology systems with modern information technology ones. Nevertheless, the increased connectivity in terms of both wired and wireless links and associated attack surfaces that comes along, requires higher security for safeguarding critical industrial systems and manufacturing lines from cyberattacks. In this rapidly evolving ecosystem, security testbeds have emerged as a versatile, cost-effective solution for investigating potential attack vectors and devising appropriate countermeasures, without putting the real system at risk. The present work seeks to address a prominent literature gap, namely, the lack of a systematic review regarding the use of wireless-oriented security testbeds in CPS. We contribute an overarching, manifold review on this topic from 2016 onward, examining the various literature works from diverse angles, namely, the wireless technologies used, the implemented attacks, the employed security controls, and more. The analysis is done on a per-sector basis, including water and wastewater systems, healthcare, transportation, agriculture, energy, maritime, unmanned aircraft systems, and others. Finally yet importantly, we discuss key takeaways, open issues, and challenges. The key observations of our analysis, including almost 50 articles, can be wrapped up into two salient points: on the one hand, wireless technologies are increasingly penetrating into the CPS domain as an orthogonal, versatile solution to their wired counterparts, but on the other, they widen the window of opportunity for threat actors targeting wireless links. In this context, testbed thoroughness and security as a trade-off seem to be of major importance, alongside a modular, possibly sector-neutral reference architecture that overarches the peculiarities of CPS. Overall, to our knowledge, this work provides the first full-fledged survey on the use of wireless-oriented security testbeds in CPS, and it is therefore anticipated to serve as a groundwork and touchstone for several stakeholders at different levels.
+Keywords: SLR; CPS; CI; Security testbeds; Wireless technologies; Cybersecurity
+
+Maha Driss, Daniah Hasan, Wadii Boulila, Jawad Ahmad,
+Microservices in IoT Security: Current Solutions, Research Challenges, and Future Directions,
+Procedia Computer Science,
+Volume 192,
+2021,
+Pages 2385-2395,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.09.007.
+(https://www.sciencedirect.com/science/article/pii/S1877050921017440)
+Abstract: In recent years, the Internet of Things (IoT) technology has led to the emergence of multiple smart applications in different vital sectors including healthcare, education, agriculture, energy management, etc. IoT aims to interconnect several intelligent devices over the Internet such as sensors, monitoring systems, and smart appliances to control, store, exchange, and analyze collected data. The main issue in IoT environments is that they can present potential vulnerabilities to be illegally accessed by malicious users, which threatens the safety and privacy of gathered data. To face this problem, several recent works have been conducted using microservices-based architecture to minimize the security threats and attacks related to IoT data. By employing microservices, these works offer extensible, reusable, and reconfigurable security features. In this paper, we aim to provide a survey about microservices-based approaches for securing IoT applications. This survey will help practitioners understand ongoing challenges and explore new and promising research opportunities in the IoT security field. To the best of our knowledge, this paper constitutes the first survey that investigates the use of microservices technology for securing IoT applications.
+Keywords: Internet of Things; Security; Microservices; Survey
+
+Emmanuel Vargas Penagos,
+The digital prior restraint: Applying human rights safeguards to upload filters in the EU,
+Computer Law & Security Review,
+Volume 59,
+2025,
+106219,
+ISSN 2212-473X,
+https://doi.org/10.1016/j.clsr.2025.106219.
+(https://www.sciencedirect.com/science/article/pii/S2212473X25000914)
+Abstract: This article examines the human rights standards relevant to the use of upload filters for content moderation within EU secondary legislation. Upload filters, which automatically screen user-generated content before publication, are a type of prior restraint, which raises critical concerns on freedom of expression. EU secondary legislation establishes rules for both mandatory and voluntary use of these technologies, which must be read in light of human rights protections. This article analyses the characteristics of both mandatory and voluntary upload filters as prior restraints, the relevant EU legal provisions governing their use, and the safeguards required to prevent disproportionate restrictions on speech. Additionally, it explores the procedural and institutional safeguards under EU law, viewed through the lens of the CJEU and ECtHR case law on prior restraints and the rights to a fair trial and to an effective remedy.
+Keywords: Upload filters; freedom of expression; Social media; Digital services act; TERREG; Copyright directive; Prior restraints; Very large online platforms; VLOPs
+
+Rajesh Kumar, Rewa Sharma,
+Leveraging blockchain for ensuring trust in IoT: A survey,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 34, Issue 10, Part A,
+2022,
+Pages 8599-8622,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2021.09.004.
+(https://www.sciencedirect.com/science/article/pii/S131915782100255X)
+Abstract: Internet of Things (IoT) refers to a technology where computing devices are connected and form a network. IoT faces many security and privacy issues due to less computation power, heterogeneity, and limited resources available with its devices. Data is transferred among these devices with little or no human interaction. Data Confidentiality and Integrity are very critical parameters and can be achieved by securely sharing information in IoT scenarios. Managing and maintaining trust in exchanging information over IoT becomes very significant. Recent researches have focused on the applications of Blockchain technology for assuring trust management in IoT networks. Blockchain provides completely distinct and more secure approaches. This survey paper aims to illustrate the significance of integrating Blockchain technology in the IoT environment to ensure trust among IoT devices. Particularly, first we give an overview and security aspects of IoT and Blockchain technologies. Then we trace out some important challenges and issues of trusted IoT with potential solutions by Blockchain. Following this, we highlight some complications in the integration of Blockchain with IoT. Finally, we present a comparative analysis between traditional and Blockchain-based trust management techniques as proof of work to represent the significance of Blockchain in ensuring trust.
+Keywords: Internet of things; Trust management; Blockchain; Security of internet of things; IoT
+
+Olusogo Popoola, Marcos Rodrigues, Jims Marchang, Alex Shenfield, Augustine Ikpehai, Jumoke Popoola,
+A critical literature review of security and privacy in smart home healthcare schemes adopting IoT & blockchain: Problems, challenges and solutions,
+Blockchain: Research and Applications,
+Volume 5, Issue 2,
+2024,
+100178,
+ISSN 2096-7209,
+https://doi.org/10.1016/j.bcra.2023.100178.
+(https://www.sciencedirect.com/science/article/pii/S2096720923000532)
+Abstract: Protecting private data in smart homes, a popular Internet-of-Things (IoT) application, remains a significant data security and privacy challenge due to the large-scale development and distributed nature of IoT networks. Recently, smart healthcare has leveraged smart home systems, thereby compounding security concerns in terms of the confidentiality of sensitive and private data and by extension the privacy of the data owner. However, proof-of-authority (PoA)-based blockchain distributed ledger technology (DLT) has emerged as a promising solution for protecting private data from indiscriminate use and thereby preserving the privacy of individuals residing in IoT-enabled smart homes. This review elicits some concerns, issues, and problems that have hindered the adoption of blockchain and IoT (BCoT) in some domains and suggests requisite solutions using the aging-in-place scenario. Implementation issues with BCoT were examined as well as the combined challenges BCoT can pose when utilised for security gains. The study discusses recent findings, opportunities, and barriers, and provides recommendations that could facilitate the continuous growth of blockchain applications in healthcare. Lastly, the study explored the potential of using a PoA-based permission blockchain with an applicable consent-based privacy model for decision-making in the information disclosure process, including the use of publisher-subscriber contracts for fine-grained access control to ensure secure data processing and sharing, as well as ethical trust in personal information disclosure, as a solution direction. The proposed authorisation framework could guarantee data ownership, conditional access management, scalable and tamper-proof data storage, and a more resilient system against threat models such as interception and insider attacks.
+Keywords: IoT; Smart home healthcare; PoA-based permissioned blockchain; Authorisation framework; Fine-grained access control; Interception; Privacy model; Consent
+
+Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng,
+Navigating the quantum computing threat landscape for blockchains: A comprehensive survey,
+Computer Science Review,
+Volume 59,
+2026,
+100846,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2025.100846.
+(https://www.sciencedirect.com/science/article/pii/S1574013725001224)
+Abstract: Quantum computers pose a significant threat to blockchain technology’s security, which heavily relies on public-key cryptography and hash functions. The cryptographic algorithms used in blockchains, based on large odd prime numbers and discrete logarithms, can be easily compromised by quantum computing algorithms like Shor’s algorithm and its future qubit variations. This survey paper comprehensively examines the impact of quantum computers on blockchain security and explores potential mitigation strategies. The survey focuses on the quantum security of blockchain’s fundamental building blocks, including digital signatures, hash functions, consensus algorithms, and smart contracts. We analyze the vulnerabilities introduced by quantum computers and discuss potential countermeasures and enhancements to ensure the integrity and confidentiality of blockchain systems. Furthermore, we investigate the quantum attack surface of blockchains, identifying potential avenues for exploiting quantum computing to strengthen existing attacks. We emphasize the need for developing quantum-resistant defenses and explore solutions for mitigating the threat of quantum computers to blockchains, including the adoption of quantum and post-quantum blockchain architectures. The paper also discusses the limitations of current efforts, such as the computational overhead of post-quantum algorithms and the practical challenges in real-world deployment, illustrated through case studies of Bitcoin and Ethereum. Future research directions include developing scalable quantum-resistant blockchain protocols, optimizing cryptographic implementations for embedded devices, and establishing standardized security frameworks to mitigate emerging quantum attacks.
+Keywords: Blockchain; Quantum computing; Postquantum cryptography; Consensus algorithm; Zero-knowledge proof
+
+Bonan Zhang, Chao Chen, Ickjai Lee, Kyungmi Lee, Kok-Leong Ong,
+A survey on security and privacy issues in wearable health monitoring devices,
+Computers & Security,
+Volume 155,
+2025,
+104453,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104453.
+(https://www.sciencedirect.com/science/article/pii/S0167404825001427)
+Abstract: Recent developments in mobile computing power and wireless communication speeds have significantly improved the efficiency of medical systems. This paper focuses on passive wearable sensor devices, which are integral to noninvasive monitoring of physiological data in healthcare observation. Beyond data collection, some wearables play an active role in patient treatment, underscoring the critical importance of protecting their security and privacy. Breach in these areas can severely affect patient health. However, the distinctive characteristics of wearable technologies introduce unique security and privacy challenges, including the potential for unauthorized access to sensitive location, medical, and physiological data. This review delves into the security and privacy concerns associated with wearable devices and proposes potential remedies. Its value lies in providing insights for researchers and manufacturers, aiming to advance the development of safer and more effective wearable medical technologies.
+Keywords: Wearable devices; Security; Privacy; Survey; Biometric

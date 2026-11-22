@@ -1,0 +1,1254 @@
+Saman Tariq, Eva Rodriguez Luna, Xavier Masip Bruin, Rodrigo Diaz, Josep Martrat, Panagiotis Trakadas,
+A survey on 5G private and B5G network threats and safeguarding AI-based security mechanisms through the layered analysis,
+Computer Networks,
+Volume 271,
+2025,
+111594,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2025.111594.
+(https://www.sciencedirect.com/science/article/pii/S1389128625005614)
+Abstract: The fifth-generation (5G) mobile network has shifted the paradigm in connectivity, high-speed data transmission, ultra-low latency, ultra-high throughput, multisense transmission, and ultra-high reliability. Today, industries are increasingly adopting 5G private networks, which also handle sensitive data related to business information, trade secrets, and personal data. Attacks on 5G private networks can potentially result in losing a competitive advantage since different security threats and vulnerabilities progressively target these networks. The unique infrastructure of the 5G network architecture and key enabling technologies exposes them to various vulnerabilities that attackers can target to breach sensitive data, steal information, and disrupt critical systems. Therefore, paying special attention to the security issues of 5G private networks is essential. The advancement of future wireless technology came about because of the different and diverse nature of connected devices, in contrast to the previous generation of mobile networks. The B5G network provides support to open network platforms, open interfaces, and the integration of different key enabling technologies helps manage network services and deploy new services needed for diverse requirements. At the same time, it has increased the attack surface compared to previous-generation networks. Therefore, it is imperative to conduct a review that focuses on addressing and classifying the different emerging threats in the private 5G and B5G networks in a distinctive way. In this paper, we have adopted a layered architecture from an industrial use case of 5G private networks to identify and classify different threats in 5G private networks. The study also characterized and modeled the different threats using information on the type of attack, entry points, and impact of the attack on the architecture layer. Moreover, an analysis of key enablers in 5G private and B5G networks and information on security threats and cyber-attacks is also presented. To accommodate the emerging threats in next-generation wireless technology, we have classified and modeled the different threats in the B5G domain using the common involved layer, which includes perception, network, and application layers in Hexa-x E2E and 6G IoT-enabled architecture. Organizations and projects that do not actively engage in cutting-edge technologies will lose their competitive advantage in the evolving technological landscape. This study has mapped the identified threat categories with different types of threats that could occur at different layers and assessed the entry points of the attacker. We have also identified the attack’s impact at each layer using security requirements related to confidentiality, availability, and integrity. Furthermore, this study reviews different AI-enabled solutions that can add value in preserving the security of 5G and B5G networks. Through this review analysis, we can conclude that the layered approach is quite beneficial in identifying the different threats and what security solutions can be offered to mitigate them.
+Keywords: 5G private network; 5G security; B5G/6G networks; B5G security; Key-enabling technologies; Physical technologies; Threat classification; Threat modeling; Threat impact; Security solutions; AI/ML in B5G
+
+Morteza Eskandarian, Mahdi Rabbani, Arun Kaniyamattam, Fatemeh Nejati, Mansur Mirani, Gunjan Piya, Igor Opushnyev, Ali A. Ghorbani, Sajjad Dadkhah,
+A lightweight defense mechanism against next-generation of phishing emails using distilled attention-augmented BiLSTM,
+Journal of Information Security and Applications,
+Volume 101,
+2026,
+104552,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2026.104552.
+(https://www.sciencedirect.com/science/article/pii/S2214212626001821)
+Abstract: The current generation of large language models produces sophisticated social-engineering content that bypasses standard text screening systems in business communication platforms. Our proposed solution for mail gateway and endpoint deception detection operates in a privacy-protective manner while handling the performance requirements of network and mobile security systems. The MobileBERT teacher receives fine-tuning before its transformation into a BiLSTM model with multi-head attention which maintains semantic discrimination only with 4.5 million parameters. The hybrid dataset contains human-written messages together with LLM-generated paraphrases that use masking techniques and personalization methods to enhance modern attack resistance. The evaluation system uses five testing protocols which include human-only and LLM-only tests and two cross-distribution transfer tests and a production-like mixed traffic test to assess performance in native environments and across different distribution types and combined traffic scenarios. The distilled model maintains a weighted-F1 score difference of 1–2.5 points compared to the mixture split results of strong transformer baselines including ModernBERT, DeBERTaV3-base, T5-base, DeepSeek-R1 Distill Qwen-1.5B and Phi-4 mini while achieving 80–95% faster inference times and 95–99% smaller model sizes. The system demonstrates excellent performance in terms of accuracy and latency while maintaining a compact size which enables real-time filtering without acceleration hardware and supports policy-based management. The paper examines system performance under high traffic conditions and security measures for privacy protection and implementation methods for operational deployment. The research team will release all necessary code and training scripts and corpus splits to support security researchers who want to reproduce experiments and implement practical solutions.
+Keywords: Knowledge distillation; LLM-Resilient phishing detection; Edge/on-device inference; Application-layer security; Accuracy-latency trade-offs
+
+Ammar Almomani, Mohammad Alauthman, Mohd Taib Shatnawi, Mohammed Alweshah, Ayat Alrosan, Waleed Alomoush, Brij B. Gupta,
+Phishing Website Detection With Semantic Features Based on Machine Learning Classifiers:,
+International Journal on Semantic Web and Information Systems,
+Volume 18, Issue 1,
+2022,
+,
+ISSN 1552-6283,
+https://doi.org/10.4018/IJSWIS.297032.
+(https://www.sciencedirect.com/science/article/pii/S155262832200045X)
+Abstract: ABSTRACT
+The phishing attack is one of the main cybersecurity threats in web phishing and spear phishing. Phishing websites continue to be a problem. One of the main contributions to the study was working and extracting the URL and domain identity feature, abnormal features, HTML and JavaScript features, and domain features as semantic features to detect phishing websites, which makes the process of classification using those semantic features more controllable and more effective. The current study used the machine learning model algorithms to detect phishing websites, and comparisons were made. The authors have used 16 machine learning models adopted with 10 semantic features that represent the most effective features for the detection of phishing webpages extracted from two datasets. The GradientBoostingClassifier and RandomForestClassifier had the best accuracy based on the comparison results (i.e., about 97%). In contrast, GaussianNB and the stochastic gradient descent (SGD) classifier represent the lowest accuracy results, 84% and 81% respectively, in comparison with other classifiers.
+Keywords: Machine Learning Models; Phishing Website; Semantic Classification; Semantic Features
+
+Bilal Naqvi, Kseniia Perova, Ali Farooq, Imran Makhdoom, Shola Oyedeji, Jari Porras,
+Mitigation strategies against the phishing attacks: A systematic literature review,
+Computers & Security,
+Volume 132,
+2023,
+103387,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103387.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002973)
+Abstract: Phishing attacks are among the most prevalent attack mechanisms employed by attackers. The consequences of successful phishing include (and are not limited to) financial losses, impact on reputation, and identity theft. The paper presents a systematic literature review featuring 248 articles (from the beginning of 2018 until March 2023) across the main digital libraries to identify, (1) the existing mitigation strategies against phishing attacks, and the underlying technologies considered in the development of these strategies; (2) the most considered phishing vectors in the development of the mitigation strategies; (3) anti-phishing guidelines and recommendations for organizations and end-users respectively; and (4) gaps and open issues that exist in the state of the art. The paper advocates for the need to consider the abilities of human users during the design and development of the mitigation strategies as only technology-centric solutions will not suffice to cater to the challenges posed by phishing attacks.
+Keywords: Guidelines and recommendations; Mitigation strategies; Phishing attacks; Systematic; Literature review
+
+Zsófia Tóth, Markus Blut,
+Ethical compass: The need for Corporate Digital Responsibility in the use of Artificial Intelligence in financial services,
+Organizational Dynamics,
+Volume 53, Issue 2,
+2024,
+101041,
+ISSN 0090-2616,
+https://doi.org/10.1016/j.orgdyn.2024.101041.
+(https://www.sciencedirect.com/science/article/pii/S0090261624000147)
+Abstract: Service research and business ethics literature intersect concerning the question of artificial intelligence (AI) service robot accountability. In financial services, there is a broad spectrum of potential ethical issues, from data usage to customer vulnerabilities. This article scrutinizes the impact of morality and where accountability resides in the use of AI service robots in financial services. To address this challenge, we discuss the role of Corporate Digital Responsibility (CDR) for firms and illustrate how to implement a conceptual framework on the ethical implications of AI service robot applications, drawing on normative ethical theory. The framework elaborates on how the locus of morality (from human to AI agency) and moral intensity combine within context-specific AI service robot applications, and how this might influence associated accountability. We provide examples of AI robots’ use for different purposes, differentiating between four 'accountability clusters': (1) professional norms, (2) business responsibility, (3) inter-institutional normativity, and (4) supra-territorial regulations cluster. We also discuss the CDR implications in different clusters. Ethical implications of using AI service robots and associated accountability challenges are relevant for a network of actors—from customers and designers to firms and the government. Implementation of the framework incorporates a range of internal and external stakeholders that firms need to consider. We also provide a CDR roadmap to incorporate a time perspective and to inform implementation efforts.
+Keywords: Artificial Intelligence; Business ethics; Corporate Digital Responsibility; Accountability; Moral intensity; Locus of morality
+
+Boyang Ma, Hechuan Guo, Peizhuo Lv, Minghui Xu, Xuelong Dai, Yechao Zhang, Yijun Yang, Yue Zhang,
+What breaks embodied AI security: LLM vulnerabilities, CPS flaws, or something else?,
+High-Confidence Computing,
+Volume 6, Issue 2,
+2026,
+100403,
+ISSN 2667-2952,
+https://doi.org/10.1016/j.hcc.2026.100403.
+(https://www.sciencedirect.com/science/article/pii/S266729522600022X)
+Abstract: Embodied AI systems (e.g., autonomous vehicles, service robots, and LLM-driven interactive agents) are rapidly transitioning from controlled environments to safety-critical real-world deployments. Unlike disembodied AI, failures in embodied intelligence lead to irreversible physical consequences, raising fundamental questions about security, safety, and reliability. While existing research predominantly analyzes embodied AI through the lenses of Large Language Model (LLM) vulnerabilities or classical Cyber–Physical System (CPS) failures, this survey argues that these perspectives are individually insufficient to explain many observed breakdowns in modern embodied systems. We posit that a significant class of failures arises from embodiment-induced system-level mismatches, rather than from isolated model flaws or traditional CPS attacks. Specifically, we identify four core insights that explain why embodied AI is fundamentally harder to secure: (i) semantic correctness does not imply physical safety, as language-level reasoning abstracts away geometry, dynamics, and contact constraints; (ii) identical actions can lead to drastically different outcomes across physical states due to nonlinear dynamics and state uncertainty; (iii) small errors propagate and amplify across tightly coupled perception–decision–action loops; and (iv) safety is not compositional across time or system layers, enabling locally safe decisions to accumulate into globally unsafe behavior. These insights suggest that securing embodied AI requires moving beyond component-level defenses toward system-level reasoning about physical risk, uncertainty, and failure propagation.
+Keywords: Embodied intelligence security; Embodied AI security; LLM security; IoT security
+
+Stefanos Tsigdinos, Christos Karolemeas, Erika Aliaj, Efthimios Bakogiannis, Charles Musselwhite, Alexandros Nikitas,
+Could connected, autonomous and digitised transport technologies improve older people's lives and sense of belonging? Evidence from a Southern European metropolis,
+Transportation Research Part F: Traffic Psychology and Behaviour,
+Volume 120,
+2026,
+103654,
+ISSN 1369-8478,
+https://doi.org/10.1016/j.trf.2026.103654.
+(https://www.sciencedirect.com/science/article/pii/S136984782600149X)
+Abstract: This study investigates whether connected, autonomous and digitised transport technologies could improve the lives of older people and strengthen their sense of belonging using as a case study, the metropolitan environment of Athens, Greece. Data was collected from 205 participants aged 60 and over via hard copy questionnaires to explore their awareness, accessibility-themed perceptions and approval of emerging transport technologies. Although participants had little familiarity with technologies such as Autonomous Vehicles, Mobility-as-a-Service, travel guidance apps, assistive and real-time information technologies, they recognised the potential benefits of improved quality of life and social inclusion. Through ordinal regression modelling we found that existing Internet usage and perceptions reflecting the possibility for increased autonomy significantly predicted positive perceptions towards these emerging transport technologies, while concerns about cybersecurity breaches, extra costs and employment market disruption emerged as significant barriers to acceptance. The results show a significant digital divide among participants, almost half of whom said they do not use the Internet and most of whom reported dissatisfaction with current institutional support for technology adoption. While connected, autonomous and digitised transport technologies hold significant potential for improving the mobility and social inclusion of older adults in Athens, realising this potential will require targeted efforts to overcome the digital divide, address safety concerns, ensure affordability and provide adequate support and training systems for technology adoption.
+Keywords: Older people; Emerging transport technologies; Connected, autonomous and digitised mobility; Future mobility services; Social inclusion and accessibility
+
+Samson O. Oruma, Mary Sánchez-Gordón, Vasileios Gkioulos,
+Enhancing security, privacy, and usability in social robots: A software development framework,
+Computer Standards & Interfaces,
+Volume 96,
+2026,
+104052,
+ISSN 0920-5489,
+https://doi.org/10.1016/j.csi.2025.104052.
+(https://www.sciencedirect.com/science/article/pii/S0920548925000819)
+Abstract: The field of social robotics is witnessing a transformative shift in public interaction and service provision with the advent of Social Robots in Public Spaces (SRPS). However, this progress brings forth significant software security challenges. Developers and stakeholders struggle with designing secure SRPS software without specific standards and frameworks. Existing Secure Software Development Life Cycles fall short in addressing the intricate security needs of SRPS, often prioritizing functionality over security. Integrating various technologies within SRPS and the dynamic nature of public spaces compounds the challenge of ensuring security and user acceptance. To bridge this gap, this study proposes SecuRoPS, a framework designed specifically to address the unique security, safety, and usability requirements of SRPS throughout the software development lifecycle by emphasizing stakeholder engagement, regulatory compliance, and continuous iterative improvements. Built on a robust technology transfer model, the framework is validated through expert interviews, real-world use cases, and laboratory testing, ensuring practical applicability and adaptability to evolving threats. This iterative framework aims to guide various stakeholders, including software developers, organizations, researchers, and end-users, fostering wider acceptance and facilitating the safe integration of social robots into everyday life.
+Keywords: Secure software; Social robots; Public space software; Human–robot interaction; Safety
+
+Alexandros Nikitas, Stefanos Tsigdinos, Christos Karolemeas, Alexandra-Elena Vitel, Corneliu Cotet, Kalliopi Michalakopoulou, Georgios Nikitas, Athanasios Angelis-Dimakis, Grigoris Antoniou, Efthimios Bakogiannis,
+Older people's perceptions of emerging transport technologies and intentions to use them: Are mobility innovations like AVs and MaaS ageing-friendly?,
+Transport Policy,
+Volume 183,
+2026,
+104156,
+ISSN 0967-070X,
+https://doi.org/10.1016/j.tranpol.2026.104156.
+(https://www.sciencedirect.com/science/article/pii/S0967070X26001666)
+Abstract: This study explores how older people perceive emerging transport technologies, designed to reform the future of mobility. With older populations rising dramatically and being on the one hand the age group most vulnerable to social exclusion and on the other hand increasingly influential in societal structures, the transport sector is under pressure to adapt to their diverse and sometimes specialised mobility needs. In this context, the study explores older people's perceptions of Autonomous Vehicles (AVs), Mobility-as-a-Service (MaaS), assistive technologies, real-time information systems and travel apps, focusing on their potential to enhance autonomy, accessibility, and mobility. In particular, we study older people's self-reported intention to use them. Data were collected via a face-to-face quantitative survey targeting residents aged 60 and over living in North England; a rare and laborious data collection approach in a dynamic UK region, fit for people often underrepresented in digital mobility research. We used descriptive statistics, ANOVA tests and ordinal regression to study their technology adoption decision-making. Findings reveal mixed attitudes: while older people recognise the benefits of increased independence and tailored mobility, concerns about affordability, ease of use, and digital literacy also emerge. ANOVA tests demonstrate that socio-economic characteristics like the educational background, driving license holding, internet usage and income are major factors underpinning older people's perceptions of emerging transport technologies. Moreover, the intention to use these initiatives is statistically associated with the importance a participant ascribed to their own transport accessibility, experience with technology, concerns of safety, cost savings, access to training and driving license holding. Our study ultimately voices the importance of inclusive design and policymaking to prevent the digital marginalisation of older people and calls for targeted older age-specific educational and awareness-raising initiatives to build trust and engagement with a future mobility paradigm that seems inevitable.
+Keywords: Emerging transport technologies; New mobilities; Older people; Future mobility; Intended travel behaviour
+
+Diogo Ribeiro, Vítor Fonte, Luis Felipe Ramos, João Marco Silva,
+Assessing the information security posture of online public services worldwide: Technical insights, trends, and policy implications,
+Government Information Quarterly,
+Volume 42, Issue 2,
+2025,
+102031,
+ISSN 0740-624X,
+https://doi.org/10.1016/j.giq.2025.102031.
+(https://www.sciencedirect.com/science/article/pii/S0740624X25000255)
+Abstract: The fast global expansion of online public services has transformed how governments interact with citizens, offering convenience and efficiency. However, this digital transformation also introduces significant security risks, as sensitive data exchanged between users and service providers over public networks are exposed to cyber threats. Thus, ensuring the security and trustworthiness of these services is critical to the success of Electronic Government (EGOV) initiatives. This study evaluates the information security posture of 3068 public service platforms across all 193 UN Member States through non-intrusive assessments conducted in 2023 and 2024. The evaluation focuses on three key dimensions: (i) the adoption of secure end-to-end communication protocols, (ii) the trustworthiness of digital certificate chains, and (iii) the exposure of hosting servers to known vulnerabilities. The findings reveal that while some progress has been made in securing online public services, substantial gaps remain in the implementation of international security standards and best practices. Many platforms continue to rely on outdated cryptographic protocols, misconfigured certificates, and unpatched vulnerabilities, leaving citizens and services vulnerable to cyber threats due to weaknesses that malicious actors can easily and inconspicuously identify. These insights emphasize the need for effective implementation of more comprehensive cybersecurity policies, proactive security assessments, and improved regulatory compliance checks. Additionally, this work provides actionable guidance for governments and system administrators to enhance the security of EGOV infrastructures by addressing persistent vulnerabilities and adopting robust cybersecurity practices.
+Keywords: EGOV; Information security; Cybersecurity; Public services
+
+Maiju Kyytsönen, Jonna Ikonen, Anna-Mari Aalto, Tuulikki Vehko,
+The self-assessed information security skills of the Finnish population: A regression analysis,
+Computers & Security,
+Volume 118,
+2022,
+102732,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2022.102732.
+(https://www.sciencedirect.com/science/article/pii/S0167404822001274)
+Abstract: Instead of traditional services, citizens are increasingly being offered e-services, which require information security skills. However, the majority of research on information security skills has been conducted in homogenous groups of people. The purpose of this study was to describe self-assessed information security skills of the population of Finland and factors associated with the skills. A population survey covering inhabitants aged 20 and upwards was conducted from September 2020 to February 2021. The cross-sectional dataset was weighted (n = 6023) to ensure it represented the population. Descriptive statistics were used to establish an initial understanding. Then a regression analysis was conducted to identify the variables that were associated with information security skills. The results demonstrate that 78% of the respondents assessed their information security skills as good. There was a strong positive association between Internet skills and information security skills. Other factors that demonstrated a statistically significant association were age, level of education, financial situation, e-service use, information security concerns, functional health deficits, and major depression. Even though the majority of people were confident in their information security skills in the online environment, there was evidence of a skills gap that affected people in all age groups, more often senior citizens. The findings of this study increase our understanding of information security skills at the population level. The results can be used to identify groups who are not confident in their information security skills and for designing safer e-services and education or guidelines on information security.
+Keywords: Information security; Cybersecurity; Data protection; Data privacy; Skills; Logistic regression analysis; Population survey
+
+Cooper A. Maher, Rachel L. McNealey, Camille I. Figueroa,
+Financial fragility and fear of fraud: Findings from the crime survey of England and Wales,
+Journal of Economic Criminology,
+Volume 12,
+2026,
+100222,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2026.100222.
+(https://www.sciencedirect.com/science/article/pii/S2949791426000175)
+Abstract: Fear of crime is more widespread than crime itself and carries significant consequences. While research has identified the concept of financial fragility—lacking liquid assets to handle an unanticipated expense—as a factor associated with fraud victimization risk, it remains less clear whether this phenomenon influences fear of fraud, and how varying degrees of financial fragility may be related to fear of fraud. Using data from the 2023–2024 Crime Survey of England and Wales (n = 5486), the study examines the association between fear of fraud and financial fragility while controlling for other known correlates of fear. Findings suggest that financial fragility was associated with fear and that the association between financial fragility and fear of fraud was moderated by employment status. Findings highlight the importance of expanding contemporary frameworks of fear to acknowledge financial vulnerability, particularly as it relates to fraud. Findings also indicate that financial fragility and employment may be indicators of perceived financial vulnerability that may play a role in shaping other outcomes associated with fear.
+Keywords: Fear of crime; Financial fragility; Fraud; Identity theft
+
+Lindsey M Philpot, Abhinav Singla, Sagar B Dugani, Rachel E Canning, Christina M Smith, Meredith A DeZutter, Priya Ramar, Jennifer M P Hovell, Jon O Ebbert,
+Patient-Derived Design Principles for Technology-Enabled Healing at Home Following Hospital Discharge: Mixed Methods Study,
+JMIR Human Factors,
+Volume 12,
+2025,
+,
+ISSN 2292-9495,
+https://doi.org/10.2196/72913.
+(https://www.sciencedirect.com/science/article/pii/S2292949525001774)
+Abstract: Background
+As more patients transition from hospital to home for postacute care, a growing interest exists in leveraging technology to support recovery, yet a limited understanding exists on how to design these tools to align with patient and caregiver needs and preferences.
+Objective
+This study aimed to explore the perceptions, attitudes, and beliefs of recently discharged patients to develop user-centered design principles for digital tools that support safe and effective transitions from hospital to home.
+Methods
+A vignette-based, mixed methods survey was conducted, grounded in the technology acceptance model, to explore patient perceptions of digital tools supporting postdischarge care. A random sample of 1000 recently discharged adult patients received a survey featuring validated vignettes and technology acceptance model–informed questions, with both quantitative and qualitative items. Open-ended responses were analyzed using grounded theory to derive design principles that inform the development and implementation of patient-centered digital health tools. Quantitative items were descriptive and are summarized as counts (n) and frequencies (%).
+Results
+Of the 967 eligible patients contacted, 116 completed the survey (response rate of 2%), with respondents having a median age of 71 (IQR 61-78) years, high rates of chronic illness, and access to smartphones (98/116, 84.5%) and in-home internet (111/116, 95.7%). Qualitative analysis revealed 6 key themes—connection to care, technical ease of use, solution usability, human connection, cost, and privacy—informing 3 patient-centered design principles focused on user experience, affordability, and transparent communication to guide future technology-supported hospital discharge interventions. Respondents reported the following factors as highly important: reassurance that a care team member would reach out if something seemed wrong (107/116, 92.2%), responsiveness to patient needs (95/116, 81.9%), ability to see their data (95/116, 81.9%), and out-of-pocket cost (94/116, 81.0%). Less important factors included duration of device use (22/116, 19.0%) and battery life (21/116, 18.0%).
+Conclusions
+Grounded in patient perspectives, this study identified the 3 core design principles of user experience and accessibility, cost and privacy, and communication and transparency that should guide the development and implementation of digital tools to support safe, effective, and human-centered transitions from hospital to home.
+Keywords: hospital discharge; technology; user-centered design; patient transitions; digital health; remote patient monitoring; ecological momentary assessments; accelerometers
+
+Maxime Fabian Veit, Oliver Wiese, Fabian Lucas Ballreich, Melanie Volkamer, Douglas Engels, Peter Mayer,
+SoK: The past decade of user deception in emails and today’s email clients’ susceptibility to phishing techniques,
+Computers & Security,
+Volume 150,
+2025,
+104197,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104197.
+(https://www.sciencedirect.com/science/article/pii/S0167404824005029)
+Abstract: User deception in emails is still one of the biggest security risks companies and end-users face alike. Attackers try to mislead their victims when assessing whether emails are dangerous to interact with, e.g., by using techniques based on dangerous links, dangerous attachments, or both. In this work, we present a systematic literature research of deception techniques discussed in the scientific literature of the last decade. We systematize the deception techniques, focusing on techniques that use misleading sender, link, and/or attachment information. We identify 23 deception techniques which we classify as either those that email clients should protect users against (13) and those that email clients cannot protect against and thus should be addressed in security awareness measures (10). We propose a security rating for the susceptibility of email clients to these 13 deception techniques and perform an empirical evaluation to analyze the susceptibility of seven representative email clients (web, mobile apps, desktop apps) to these deception techniques. The results of our evaluation indicate that most email clients are in need of improvement to defend against the deception techniques. Hardening email clients against these deception techniques is necessary to increase the resistance against them — without unnecessarily burdening users.
+Keywords: Email; Email clients; Deception Techniques; Phishing Attacks; Human-Computer Interaction; Secure Mobile User Interfaces; Systemization of Knowledge
+
+Yuxiang Hong, Majid Mohammad Shafiee, Merrill Warkentin,
+The role of life satisfaction in cybersecurity awareness: A broaden-and-build perspective,
+Technology in Society,
+Volume 85,
+2026,
+103206,
+ISSN 0160-791X,
+https://doi.org/10.1016/j.techsoc.2025.103206.
+(https://www.sciencedirect.com/science/article/pii/S0160791X25003963)
+Abstract: Cybersecurity awareness refers to basic literacy in the digital age. This study discusses the influencing mechanism of an individual's life satisfaction on cybersecurity awareness, considering the mediating effects of internet dependence and burnout based on the broaden-and-build theory (BBT) of positive emotions as well as compensatory internet use (CIU) theory. We constructed a theoretical framework and tested hypotheses using regression analysis of a sample of 951 subjects based on a longitudinal survey. The empirical results showed that life satisfaction - as a stable cognitive indicator of subjective well-being - was associated with higher cybersecurity awareness, both directly and indirectly through pathways informed by the BBT and CIU theory. This study provides managers with actionable insights for promoting cybersecurity awareness by fostering psychological resources (e.g., life satisfaction) that buffer against security fatigue and burnout.
+Keywords: Life satisfaction; Cybersecurity awareness; Internet dependence; Burnout
+
+Moatsum Alawida, Abiodun Esther Omolara, Oludare Isaac Abiodun, Murad Al-Rajab,
+A deeper look into cybersecurity issues in the wake of Covid-19: A survey,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 34, Issue 10, Part A,
+2022,
+Pages 8176-8206,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2022.08.003.
+(https://www.sciencedirect.com/science/article/pii/S1319157822002762)
+Abstract: This study analyzed the Coronavirus (COVID-19) crisis from the angle of cyber-crime,highlighting the wide spectrum of cyberattacks that occurred around the world. The modus operandi of cyberattack campaigns was revealed by analyzing and considering cyberattacks in the context of major world events. Following what appeared to be substantial gaps between the initial breakout of the virus and the first COVID-19-related cyber-attack, the investigation indicates how attacks became significantly more frequent over time, to the point where three or four different cyber-attacks were reported on certain days. This study contributes in the direction of fifteen types of cyber-attacks which were identified as the most common pattern and its ensuing devastating events during the global COVID-19 crisis. The paper is unique because it covered the main types of cyber-attacks that most organizations are currently facing and how to address them. An intense look into the recent advances that cybercriminals leverage, the dynamism, calculated measures to tackle it, and never-explored perspectives are some of the integral parts which make this review different from other present reviewed papers on the COVID-19 pandemic. A qualitative methodology was used to provide a robust response to the objective used for the study. Using a multi-criteria decision-making problem-solving technique, many facets of cybersecurity that have been affected during the pandemic were then quantitatively ranked in ascending order of severity. The data was generated between March 2020 and December 2021, from a global survey through online contact and responses, especially from different organizations and business executives. The result show differences in cyber-attack techniques; as hacking attacks was the most frequent with a record of 330 out of 895 attacks, accounting for 37%. Next was Spam emails attack with 13%; emails with 13%; followed by malicious domains with 9%. Mobile apps followed with 8%, Phishing was 7%, Malware 7%, Browsing apps with 6%, DDoS has 6%, Website apps with 6%, and MSMM with 6%. BEC frequency was 4%, Ransomware with 2%, Botnet scored 2% and APT recorded 1%. The study recommends that it will continue to be necessary for governments and organizations to be resilient and innovative in cybersecurity decisions to overcome the current and future effects of the pandemic or similar crisis, which could be long-lasting. Hence, this study's findings will guide the creation, development, and implementation of more secure systems to safeguard people from cyber-attacks.
+Keywords: Cybersecurity; COVID-19 and organization cybersecurity challenges; Trending insight of cyber-attack; Internet security; Business security; Economic disruption; Cyberspace future
+
+Timothy A. Engle, Cooper A. Maher, Michael Jones,
+Afraid of the unknown: Crypto literacy and fear of online fraud,
+Journal of Economic Criminology,
+Volume 7,
+2025,
+100135,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2025.100135.
+(https://www.sciencedirect.com/science/article/pii/S2949791425000119)
+Abstract: The proliferation of cryptocurrency throughout society has led to widespread usage within criminal offending. Despite this, limited research has investigated fear of cryptocurrency-based victimization, or the role that financial or cryptocurrency literacy play in influencing such fears. This study examines the influence in which financial and cryptocurrency literacy plays in both personal and altruistic fear of financial and cryptoeconomic crimes. Using a sample of college undergraduates (n = 433), and employing a validated scale of cryptocurrency literacy, results indicate that cryptocurrency literacy is not significantly associated with all modalities of fear of crime investigated, with the exception of altruistic fear of non-cryptocurrency financial crimes. Conversely, general financial literacy was negatively associated with personal fear of both financial crimes and non- cryptoeconomic financial crimes. Findings are discussed in light of research and policy implication as well as limitations.
+Keywords: Altruistic fear; Cryptocurrency; Cryptocurrency literacy; Cybercrime; Fear of crime; Financial literacy
+
+Arthur Josias Simon Runturambi, Ridwan Arifin,
+New patterns and trends of migration: Hybrid-crimes among indonesian migrant workers in Southeast Asia,
+Regional Science Policy & Practice,
+Volume 17, Issue 10,
+2025,
+100215,
+ISSN 1757-7802,
+https://doi.org/10.1016/j.rspp.2025.100215.
+(https://www.sciencedirect.com/science/article/pii/S1757780225000459)
+Abstract: Indonesian government is responsible for failing to harmonize border law enforcement efforts with migration policy, ignoring the considerations of border security, cyberspace, human rights, and migrant workers welfare. The existing migration policies lacked cohesive integration effectively balancing the humane treatment of migrant employees with the requirement of strict security measures. This study examines the evolving patterns of human trafficking and cybercrime among Indonesian migrant workers in Southeast Asia, particularly in the post-pandemic era. It explores the integration of cybercrime with traditional trafficking methods, revealing new mixed-transnational crimes, such as human trafficking combined with cybercrime, with future possibilities in more complex hybrid forms of criminal activities. The study proposes a balancing policy framework that incorporates human securitization and border cybersecurity, emphasizing the need for Southeast Asias countries to enhance cooperation and adopt advanced security protocols to effectively combat these evolving transnational crimes.
+Keywords: Human trafficking; Cybercrime; Indonesian migrant workers; Border security; Human security
+
+David Tayouri, Nick Baum, Alina Marchenko, Ortal Lavi, Asaf Shabtai, Rami Puzis,
+Extending the ATT&CK coverage of logical attack graphs,
+Computers & Security,
+Volume 170,
+2026,
+105040,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.105040.
+(https://www.sciencedirect.com/science/article/pii/S0167404826002166)
+Abstract: Logical attack graphs (LAGs) are used to analyze non-trivial relationships between organizational assets and vulnerabilities for cybersecurity risk assessment in complex computerized environments. They help identify dangerous attack scenarios that extend beyond the immediate impact of vulnerability exploitations. In this article, we focus on MulVAL, one of the most popular open-source LAG frameworks. The expressiveness and extensibility of LAG frameworks allow the addition of new attack scenarios in the form of logical interaction rules. However, the existing set of rules developed for MulVAL covers just 20% of the adversarial techniques listed in the MITRE ATT&CK knowledge base. Furthermore, due to the absence of common coding conventions, the previously proposed interaction rules could not be incorporated into one unified library. In this paper, we define uniform coding conventions based on an ontology proposed by Iannacone et al. and incorporate 351 interaction rules identified in the literature into one comprehensive library supported by a software tool for exploring and managing the interaction rules. Further, we propose a methodology and a semi-automated framework for developing new interaction rules to fill the gap in MITRE ATT&CK coverage and demonstrate them using techniques associated with the MITRE Engenuity ATT&CK Evaluations APT29 scenario.
+Keywords: Network risk assessment; Attack graphs; Logical attack graphs extension; MulVAL; MITRE ATT&CK
+
+Daniel Sturman, Jaime C. Auton, Ben W. Morrison,
+Security awareness, decision style, knowledge, and phishing email detection: Moderated mediation analyses,
+Computers & Security,
+Volume 148,
+2025,
+104129,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104129.
+(https://www.sciencedirect.com/science/article/pii/S0167404824004346)
+Abstract: This study examines whether the negative relationship between email information security awareness and phishing email susceptibility is mediated by less intuitive decision-making when assessing emails, and whether this relationship is moderated by phishing email knowledge. Participants (N = 291) completed an online email sorting task, a measure of email use information security awareness, a measure of preference for intuitive decision-making with emails, and a measure of phishing email knowledge. Moderated mediation analyses indicated that information security awareness predicted positive behavioural intentions directly and indirectly through lower preference for intuitive decision-making, and these relationships were stronger when phishing email knowledge was lower. Further, both the direct and indirect relationships between information security awareness and sensitivity through intuitive decision styles were moderated by phishing email knowledge, with information security awareness positively predicting ability to discriminate phishing from genuine emails when phishing knowledge was average or high but not low. These findings suggest that in the absence of phishing knowledge, information security awareness and less intuitive decision styles reduce susceptibility to phishing attacks through increased caution. Further, the findings provide strong support for the proposition that some level of phishing knowledge is required before email security behaviours and decision-making processes aid in the detection of phishing emails. From an applied perspective, the outcomes suggest that focusing on a combination of awareness, knowledge, and decision-making processes could increase the effectiveness of anti-phishing and cybersecurity training programs.
+Keywords: Cybersecurity; Decision making; Information security awareness; Phishing Email; Phishing Susceptibility
+
+Ojelanki Ngwenyama, Saeed Akhlaghpour, Karin Hedström, Frantz Rowe, Daniel Schlagwein, Monideepa Tarafdar,
+Social values dilemmas of the digital society: Considering the implications of pervasive digitalization,
+Technology in Society,
+Volume 87,
+2026,
+103376,
+ISSN 0160-791X,
+https://doi.org/10.1016/j.techsoc.2026.103376.
+(https://www.sciencedirect.com/science/article/pii/S0160791X2600165X)
+Abstract: The rapid and wide proliferation of digital technologies and ‘digital first’ ideology has exposed society to significant risks. While useful or even transformative, these technologies often advance without adequate consideration of their societal implications, leading to potentially degraded resilience in social systems and threats to civic and social values. We explore the social values dilemmas arising from societal digitalization, characterized by the tension between the promises of digital innovation and unintended consequences, which challenge foundational values such as privacy, equity, and democratic participation. By critiquing the dominance of neoliberal market logic in shaping digital infrastructure, we reveal how current trajectories can undermine public institutions and exacerbate societal inequalities. Using examples from the embeddedness of digital infrastructures, mass surveillance, and disinformation, we highlight cascading failures that destabilize critical systems and erode social cohesion. To address these challenges, we trace the origins of the social values dilemma to the neoliberal policies of the 1990s and show how these have evolved into existential societal crises in the 21st century. We advocate for a sociotechnical systems approach that prioritizes participatory governance, ethical design, and long-term evaluation of digital technologies. Collaboration among governments, scientific communities, and civil society is essential to ensure digital advancements align with collective social values, mitigate risks, and foster a resilient digital society. By incorporating diverse stakeholder perspectives and embracing both digital and non-digital alternatives, societies can achieve a balanced approach to digitalization that preserves human agency, civic participation and democratic values.
+Keywords: Digital society; Social values dilemmas; Digital risk society; Digital surveillance; Digital infrastructure; Digital misinformation
+
+Renato Solimar Alves, Jady Pamella Barbacena da Silva, Luiz Antonio Ribeiro Junior, Rafael Rabelo Nunes,
+Enhancing cybersecurity in the judiciary: Integrating additional controls into the CIS framework,
+Computers & Security,
+Volume 157,
+2025,
+104584,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104584.
+(https://www.sciencedirect.com/science/article/pii/S0167404825002731)
+Abstract: The Judiciary faces considerable challenges protecting its critical operations from cyber threats in an increasingly digital and vulnerable landscape. This article explores the need to enhance information security practices beyond basic security controls to address operational and technological risks targeting the Judiciary. Intending to propose an expansion of the security controls suggested by the CIS Controls framework, this article focuses on critical areas such as information security management, personnel management, and technological requirements specific to the judicial context. Through qualitative analysis and consultations with experts in the field, preventive and corrective measures were identified, encompassing effective communication practices, mental health programs, and a strong culture of integrity complemented by advanced cybersecurity technologies. The results highlight the need for additional, comprehensive controls ranging from physical security to digital protection, promoting an integrated approach to risk management. The contributions of this article extend to establishing a strengthened foundation for security controls, creating a more effective defense mechanism against emerging threats, and ensuring the sustainability and efficiency of court operations. This article contributes to the evolution of security strategies in the Judiciary, with direct practical implications for risk mitigation and the protection of information assets. The work contributes to the debate on information security in the Judiciary and how to adapt and expand the application of the CIS framework.
+Keywords: Critical security controls; Cybersecurity measures; Data protection; Information security management; Judicial system security; Operational risk management; Threat mitigation; Strategies; Tailoring
+
+Karen Renaud, Karl van der Schyff, Stuart MacDonald,
+Would US citizens accept cybersecurity deresponsibilization? Perhaps not,
+Computers & Security,
+Volume 131,
+2023,
+103301,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103301.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002110)
+Abstract: Responsibilizing governments provide advice about how to manage a variety of risks. If citizens do not heed the advice and things go wrong, they are expected to accept the adverse consequences without complaint. However, in some cases, citizens are unable or unwilling to embrace these government-assigned responsibilities and to act on the advice, for a variety of valid reasons. It may be appropriate for governments to provide more direct support: in essence, deresponsibilizing citizens who struggle to embrace the responsibility. In this paper, we explore whether US citizens would be willing to accept more help from their government in the cyber realm. Using two studies, we find that perceptions related to the government's competence and benevolence are necessary pre-requisites for a willingness to be deresponsibilized, and also that many respondents did not have confidence that either of these were sufficient. This deficiency might well render governments’ well-intended deresponsibilization endeavours futile. We conclude by proposing deresponsibilization strategies that acknowledge and accommodate this.
+Keywords: Cybersecurity Responsibilization; Cybersecurity deresponsibilization; Government competence and benevolence
+
+Hongliang Chen, Yunsha Pu, David Atkin,
+Migration stress, risky Internet uses, and scam victimization: An empirical study among Chinese migrant workers,
+Telematics and Informatics,
+Volume 83,
+2023,
+102022,
+ISSN 0736-5853,
+https://doi.org/10.1016/j.tele.2023.102022.
+(https://www.sciencedirect.com/science/article/pii/S0736585323000862)
+Abstract: In China, Internet scams against migrant workers have grown increasingly prevalent. This study uses routine activity theory and uses and gratifications theory to investigate how migration stress affects susceptibility to risky internet use and scam-related outcomes among Chinese migrant workers. The present study utilized a survey of 543 migrant workers. Findings revealed that migration stress was a significant predictor of engaging in risky online leisure activities, risky online shopping, privacy disclosure, and a lack of protective measures. The failure to adopt protective behaviors and engagement in risky online leisure activities, online loaning, and privacy disclosure were also found to increase migrant workers’ exposure to scam information and victimization. Study results sheds light on the impact of migration stress on the online behavior of migrant workers in China and provides insights into protecting them from Internet scams. Our findings may inform the development of interventions aimed at preventing online scams against migrant workers and promoting safer Internet use.
+Keywords: Migrant workers; Migration stress; Risky Internet uses; Scam information exposure; Scam victimization
+
+Milad Taleby Ahvanooey, Wojciech Mazurczyk, Zefan Wang, Jun Zhao,
+A novel framework for assessing determinant risk factors on cyber (dis)trust behaviors of netizens in deepfakes,
+Engineering Applications of Artificial Intelligence,
+Volume 159, Part B,
+2025,
+111319,
+ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2025.111319.
+(https://www.sciencedirect.com/science/article/pii/S0952197625013211)
+Abstract: Nowadays, Generative Artificial Intelligence (GenAI) tools or trainable agents can craft synthetic media (hereafter referred to as deepfakes) in the form of realistic texts, images, videos, and audios, incorporating events or things that never occurred in real life. These GenAI tools empower marketers and malicious actors to create deepfakes, both authorized and weaponized multimedia, which allows them to include celebrities without appearing in front of cameras or creating seductive phishing scams. Although GenAI tools can reduce the cost of content construction, they enable new risky opportunities (e.g., deepfake phishing and cyberbullying) that negatively impact netizens’ learning and (dis)trust behaviors in cyberspace. To address such risks, this study proposes a Multi-Criteria-Multi-Decision-Makers (MCMDM)-based Deepfake Risk Assessment Framework (DeepFakeR-MF) to evaluate determinant factors that impact the cyber (dis)trust behaviors of netizens in deepfakes. Moreover, DeepFakeR-MF deploys a combination of a novel optimized spherical fuzzy analytic hierarchy process method and a game theory-based MCMDM approach to prioritize and recommend alternative strategies that can be taken by five management sectors (e.g., industrial enterprises, governmental organizations, media outlets, social non-profit, and educational institutes) to mitigate GenAI-associated risks. Then, we collect 100 experts’ judgments by analyzing their responses to our questionnaire and prioritize the importance of determinant factors considering their preferences. To validate the prioritized factors on the performance of DeepFakeR-MF, we conduct a sensitivity analysis applying Monte Carlo statistical modeling. Finally, our results confirm that DeepFakeR-MF provides effective strategic alternatives for policymakers, educators, media professionals, engineers, and netizens, hopefully reducing the socio-economic risks of deepfakes.
+Keywords: Multi-criteria-multi-decision makers; Spherical fuzzy sets; Strategic information management; Socio-economic risks of deepfakes; Generative artificial intelligence risks; Game-theoretic framework
+
+Morteza Safaei Pour, Christelle Nader, Kurt Friday, Elias Bou-Harb,
+A Comprehensive Survey of Recent Internet Measurement Techniques for Cyber Security,
+Computers & Security,
+Volume 128,
+2023,
+103123,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103123.
+(https://www.sciencedirect.com/science/article/pii/S0167404823000330)
+Abstract: As the Internet has transformed into a critical infrastructure, society has become more vulnerable to its security flaws. Despite substantial efforts to address many of these vulnerabilities by industry, government, and academia, cyber security attacks continue to increase in intensity, diversity, and impact. Thus, it becomes intuitive to investigate the current cyber security threats, assess the extent to which corresponding defenses have been deployed, and evaluate the effectiveness of risk mitigation efforts. Addressing these issues in a sound manner requires large-scale empirical data to be collected and analyzed via numerous Internet measurement techniques. Although such measurements can generate comprehensive and reliable insights, doing so encompasses complex procedures involving the development of novel methodologies to ensure accuracy and completeness. Therefore, a systematic examination of recently developed Internet measurement approaches for cyber security must be conducted to enable thorough studies that employ several vantage points, correlate multiple data sources, and potentially leverage past successful techniques for more recent issues. Unfortunately, performing such an examination is challenging, as the literature is highly scattered. In large part, this is due to each research effort only focusing on a small portion of the many constituent parts of the Internet measurement domain. Moreover, to the best of our knowledge, no studies have offered an in-depth examination of this critical research domain in order to promote future advancements. To bridge these gaps, we explore all pertinent facets of utilizing Internet measurement techniques for cyber security, ranging from threats within specific application domains to threats themselves. We provide a taxonomy of cyber security-related Internet measurement studies across two dimensions. One dimension relates to the many vertical layers (and components) of the Internet ecosystem, while the other relates to internal normal functions vs. the negative impact of external parties in the Internet and physical world. A comprehensive comparison of the gathered studies is also offered in terms of measurement technique, scope, measurement size, vantage size, and the analysis approach that was leveraged. Finally, a discussion of the roadblocks to performing effective Internet measurements and possible future research directions is elaborated.
+Keywords: Internet measurement; Cyber security; Large-scale analysis; Security threats
+
+Nathan Beu, Asangi Jayatilaka, Manssoreh Zahedi, Muhammad Ali Babar, Laura Hartley, Winston Lewinsmith, Irina Baetu,
+Falling for phishing attempts: An investigation of individual differences that are associated with behavior in a naturalistic phishing simulation,
+Computers & Security,
+Volume 131,
+2023,
+103313,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103313.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002237)
+Abstract: Social engineering cyber-attacks such as phishing emails pose a serious threat to the safety of many organizations. Given that the effectiveness of these attacks heavily relies on poor human decision making, an improved understanding of the individual characteristics that increase cybersecurity vulnerability could inform more targeted training. The current study aimed to identify whether several factors, including phishing email detection ability, confidence in one's phishing identification decisions, general attitudes towards one's level of responsibility and efficacy, and employee satisfaction and loyalty to the organization, may predict behavior in a naturalistic phishing simulation in an employment setting. We followed up employees of a large organization who had been recently targeted by a phishing simulation and asked them to complete a survey that included a phishing detection task. The employees’ behavior in the phishing simulation was ranked according to its safety: reporting the suspicious email, neither reporting nor clicking on the embedded link, and clicking on the link. We found that fewer years of employment at the organization and lower employee satisfaction and loyalty predicted increasingly unsafe behavior in the simulation. This suggests that newer and unsatisfied employees are most vulnerable to phishing attempts and might benefit most from targeted cybersecurity training.
+Keywords: Phishing; Cybersecurity behavior; Naturalistic simulation; Detection accuracy; Attitudes
+
+Pegah Mirzania, Nazmiye Balta-Ozkan, Lorraine Whitmarsh,
+Improved convenience or a cyber security threat? Public acceptance of mobility-as-a-service in Great Britain,
+Energy Research & Social Science,
+Volume 127,
+2025,
+104309,
+ISSN 2214-6296,
+https://doi.org/10.1016/j.erss.2025.104309.
+(https://www.sciencedirect.com/science/article/pii/S2214629625003901)
+Abstract: This study examines public perceptions of Mobility-as-a-Service (MaaS)—an emerging transport model that integrates multiple services such as public transit, ridesharing, and cycling into a single, user-friendly digital platform, offering travellers a comprehensive multimodal transportation solution. While MaaS is gaining traction, it remains a relatively new concept, and public understanding and acceptance are still developing. To explore this, we conducted four online focus groups in January 2024 with 24 participants from both urban and rural areas across Great Britain, including London, Greater Manchester, rural Exeter, and rural Norwich. Using the Technology Acceptance Model as a framework, we investigated factors influencing willingness to adopt MaaS, including practical concerns and digital trust. Our findings indicate that adoption is influenced by location, technological familiarity, cost, and socio-demographic factors such as age. Participants in rural areas questioned the feasibility of MaaS in their local contexts. While concerns about data privacy and cyber security were not initially raised, once prompted, they emerged as important factors shaping trust and adoption. Based on these findings, we recommend that MaaS providers prioritise data security, transparency, and effective communication to support broader adoption. Incorporating security features into the core service design is also essential for building user trust and encouraging wider acceptance.
+Keywords: Mobility-as-a-service (MaaS); Technology acceptance model (TAM); Traveller perspectives; Adaptation; Data privacy; Cyber security
+
+Paul Ntim Yeboah, A.S.M. Kayes, Wenny Rahayu, Eric Pardede, Syed Mahbub,
+A framework for phishing and web attack detection using ensemble features of self-supervised pre-trained models,
+Journal of Network and Computer Applications,
+Volume 250,
+2026,
+104474,
+ISSN 1084-8045,
+https://doi.org/10.1016/j.jnca.2026.104474.
+(https://www.sciencedirect.com/science/article/pii/S1084804526000494)
+Abstract: Cyber-attacks on industrial applications, specifically, phishing and web attacks are the most common data breach vectors and, as such, have attracted significant research attention. To mitigate these types of attacks, many countermeasures based on machine learning (ML) have been proposed. Although ML-based countermeasures are reported to yield satisfactory detection performance on phishing and web attacks, they often require massive amounts of manually labelled email and web request data to build these countermeasures. The manual generation of labels, however, can be laborious, error-prone and infeasible to scale. To cope with the evolution of web attacks and phishing emails, methods which exploit the vast volumes of unlabelled email texts and web request data should be adopted. Recent studies have primarily employed sequential models such as BERT, to learn semantic contextual features from unlabelled email and HTTP request text. In this study, we take a step further by extracting complementary features from unlabelled email and web request data represented in two-dimensional structures. Our method applies computer vision-based transformations to these structured representations and employing a self-supervise learning approach, we pre-train a convolutional neural network model to recognise these transformations, enabling the model to learn syntactic structural features from unlabelled data. We then adopt concatenation as our ensemble strategy to combine contextual and syntactic features, yielding robust representation of email and HTTP request text, which we leverage in a downstream fully connected neural network model for phishing and web attack detection. Extensive experiments conducted on three phishing datasets including Nazario, Enron and Subhadeep’s email corpus, as well as the benchmark SR-BH web attack dataset show that, the proposed method outperforms baseline sequential models developed in this work, which rely solely on contextual representations for detecting phishing and web attacks.
+Keywords: Cyber-attacks; Machine learning; Self-supervised learning; Pre-training; Ensemble learning; Security framework; Natural language processing; Web attacks; Phishing emails
+
+Dimas Agung Perkasa, Bambang Setiawan, Airlangga Bayu Satriawan, Tabhrany Odi Asmoro,
+Measuring information security behaviour of high school students and teachers,
+Procedia Computer Science,
+Volume 284,
+2026,
+Pages 1455-1462,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.07.135.
+(https://www.sciencedirect.com/science/article/pii/S1877050926024233)
+Abstract: The increasing adoption of information technology by educational institutions requires effective information security awareness among high school teachers and students. This study aimed to assess information security behaviour awareness levels within this group and propose targeted improvement strategies. A quantitative methodology, utilizing the HAIS-Q questionnaire, was administered to 190 participants (100 students, 90 teachers) from six different schools in Surabaya and Sidoarjo (5 Public Schools, 1 Private School). Data collection was conducted between June 2024 and January 2025. Findings revealed a significant gap, students demonstrated overall "Good" (86.0%) awareness, whereas teachers’ overall awareness was "Poor" (46.4%), with notable vulnerabilities in password management and email use focus area. Several policies and training are recommended to enhance teacher awareness in these identified critical focus areas.
+Keywords: Information Security Behaviour; Information Security Awareness; HAIS-Q; High School Students; High School Teachers
+
+Junyi Yang, Xuecong Lu, Yuyan Wei, Milena Head,
+The human firewall: Investigating the impact of chronic motivational orientation, message framing, and cognitive constraints on phishing detection,
+Information & Management,
+Volume 63, Issue 6,
+2026,
+104387,
+ISSN 0378-7206,
+https://doi.org/10.1016/j.im.2026.104387.
+(https://www.sciencedirect.com/science/article/pii/S037872062600087X)
+Abstract: Phishing attacks, often disguised as legitimate communications, exploit human psychology to compromise security. Research on phishing susceptibility suggests that the way phishing messages are framed acts as an external motivational cue, enticing individuals to click on malicious links. However, these studies often overlook the role of individuals’ internal motivational orientation and its interplay with cognitive constraints and message design. The paper investigates how a promotion vs. prevention focus interacts with message framing (gain vs. loss), working memory load (WML), and need for cognition (NFC) to shape phishing detection. Across two experiments, we find that prevention-focused individuals exhibit higher detection accuracy for phishing emails but lower detection accuracy for legitimate emails. For phishing emails, this motivational gap is more pronounced under conditions of low WML or among low-NFC individuals, particularly when emails include gain-framed content. For legitimate emails, the gap is especially salient under low WML and when evaluating messages with gain-framed content. Our findings advance phishing research by demonstrating the joint influence of motivation, cognition, and message design, and offer practical insights for personalized cybersecurity training that adapts to users’ cognitive and motivational profiles to reduce cyber risks.
+Keywords: Detection accuracy; Phishing emails; Motivational orientation; Regulatory focus; Working memory load; Email framing; Need for cognition
+
+Layla Boroon, Babak Abedin, Eila Erfani,
+The Dark Side of Using Online Social Networks:,
+Journal of Global Information Management,
+Volume 29, Issue 6,
+2021,
+,
+ISSN 1062-7375,
+https://doi.org/10.4018/JGIM.20211101.oa34.
+(https://www.sciencedirect.com/science/article/pii/S1062737521000597)
+Abstract: ABSTRACT
+Research on online social networks (OSNs) has focused overwhelmingly on their benefits and potential, with their negative effects overlooked. This study builds on the limited existing work on the so-called ‘dark side’ of using OSNs. The authors conducted a systematic review of selected databases and identified 46 negative effects of using OSNs from the users’ perspective, which is a rich spectrum of users’ negative experiences. This article then proposed nomenclature and taxonomy for the dark side of using OSNs by grouping these negative effects into six themes: cost of social exchange, cyberbullying, low performance, annoying content, privacy concerns, and security threats. This study then conducted structured interviews with experts to confirm the sense-making and validity of the proposed taxonomy. This study discusses the confirmed taxonomy and outlines directions for future research.
+Keywords: Adverse Consequences; Dark Side; Negative Effects; Online Social Networks
+
+Jostein Jensen, Farzana Quayyum, Lillian Røstad, Olav Lysne,
+Strategic illusion and symbolic oversight: An empirical study of cybersecurity in healthcare boardrooms,
+Computers & Security,
+Volume 170,
+2026,
+105051,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.105051.
+(https://www.sciencedirect.com/science/article/pii/S0167404826002270)
+Abstract: Cybersecurity is increasingly formalized as a board-level fiduciary responsibility, with regulatory frameworks such as NIS2 imposing explicit accountability on directors. Yet empirical evidence of how boards operationalize this responsibility within safety-critical environments remains limited. This study presents a mixed-methods case study of the Norwegian specialist healthcare sector, triangulating survey responses from 103 board members with a retrospective analysis of 594 board protocols comprising 6441 agenda items across 33 health trusts. The findings reveal a divergence between perceived and formally documented cybersecurity governance activity. While 92.2% of directors reported that cybersecurity strategy was at least somewhat aligned with organizational objectives, formal board records were dominated by informational agenda items (77.4%) rather than decision items (22.6%), with limited documented evidence of recurring evaluative deliberation. Qualitative analysis further indicates that more active board engagement was episodically triggered by audits, threat assessments, or tactical risk decisions. We conceptualize this divergence as a Strategic Illusion, referring to a condition in which perceived strategic integration exceeds documented governance intervention. Using the Five Lines of Accountability framework, the study interprets these findings as consistent with patterns of “ostensible adoption”, where governance structures formally reflect accountability expectations while substantive evaluative engagement remains unevenly institutionalized. The study contributes mechanism-based insights into how boards navigate the tension between perceived strategic involvement and auditable governance practice. It also proposes a four-pillar framework for strengthening substantive cybersecurity governance. Overall, the analysis suggests that regulatory visibility alone may be insufficient to produce substantive cybersecurity oversight without recurring evaluative engagement and independent inquiry-based monitoring.
+Keywords: Cybersecurity; Governance; Board of directors; Healthcare; NIS2; Empirical
+
+Ai Suzuki, Ko Shikata, Takahito Shimada,
+Patterns and predictors of cyber fraud victimization: Testing routine activity theory and general theory of crime in Japan,
+Journal of Economic Criminology,
+Volume 9,
+2025,
+100186,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2025.100186.
+(https://www.sciencedirect.com/science/article/pii/S2949791425000624)
+Abstract: Although previous research on the predictors of cyber fraud victimization has provided evidence of the impact of routine activity and low self-control on the risk of cyber fraud victimization, little knowledge is available in Japan. In addition, to the best of our knowledge, no study has yet explored how victims change their risky online behaviors after victimization. Using data from a nationwide survey of cyber fraud victimization, this study aims to determine whether the characteristics of victims of cyber fraud in other advanced nations are applicable to Japan, with a special focus on those explained by routine activity theory and general theory of crime, and how the subsequent behavior of victims changed after victimization. The results of the ordinary least squares regression analyses demonstrate the applicability of routine activity theory and general theory of crime in explaining the predictors of cyber fraud victimization in Japan. Importantly, this study indicates that only a few victims of cyber fraud changed their behavior after victimization.
+Keywords: Cyber fraud; Routine activity theory; Risky online behavior; General theory of crime; Low self-control; Behavior changes
+
+Serhiy Lyeonov, Wadim Strielkowski, Vitaliia Koibichuk, Serhii Drozd,
+Impact of Internet and mobile communication on cyber resilience: A multivariate adaptive regression spline modeling approach,
+International Journal of Critical Infrastructure Protection,
+Volume 47,
+2024,
+100722,
+ISSN 1874-5482,
+https://doi.org/10.1016/j.ijcip.2024.100722.
+(https://www.sciencedirect.com/science/article/pii/S1874548224000635)
+Abstract: The spread of broadband Internet and the availability of mobile communication services expand access to digital services for businesses and the public alike. However, at the same time, it aggravates the problem of ensuring digital space security, protection against cyber threats, and the fight against cybercrime. This research aims to calculate the index of a country's resilience to cyber-hacking for 143 countries, to divide these countries into groups based on this resilience (high, above-average, average, below-average, and low), compare these results with those obtained on the basis of National Cyber Security Index (NCSI), and to identify the impact of the Internet and mobile communication prevalence in a country on this level. The selection of the countries is based on the availability of statistical data for 2022 in the databases of the Surfshark VPN service, and the International Telecommunication Union. The integral index of a country's resilience to cyber-hacking is calculated through the multiplicative convolution (with weighted geometric mean) of the number of breached accounts, the Internet penetration probability (penetration into users’ data through the Internet), and the breach density per thousand users. The influence of active mobile broadband subscriptions (per 100 inhabitants), mobile broadband basket (% of Gross National Income Per Capita), mobile cellular subscriptions (per 100 inhabitants), and total fixed broadband subscriptions on the integral index of a country's resilience to cyber-hacking is investigated using multivariate adaptive regression spline. According to the calculations, France, Iceland, Montenegro, the United States, and the United Arab Emirates were the least resistant to cyber hacking in 2022. For countries with high, above-average, and below-average levels of resilience to cyber-hacking, the most relevant factor is the number of active mobile broadband subscriptions (per 100 inhabitants). For countries with an average level, it is total fixed broadband subscriptions.
+Keywords: Breached accounts; Cyber hacking; Fixed broadband subscriptions; Level of stability; Mobile broadband basket; Multivariate adaptive regression spline
+
+Gerardo Petroccione, Elvira Anna Graziano,
+Trust by design: behavioural insights on financial literacy and fraud mitigation in the digital Euro framework,
+EuroMed Journal of Business,
+Volume 21, Issue 5,
+2026,
+Pages 76-95,
+ISSN 1450-2194,
+https://doi.org/10.1108/EMJB-07-2025-0280.
+(https://www.sciencedirect.com/science/article/pii/S1450219425000039)
+Abstract: 
+Purpose This study examines the relationship between financial literacy, vulnerability to financial fraud, and perceptions of the digital euro, highlighting their influence on trust and readiness to adopt central bank digital currencies (CBDCs). In particular, it investigates the potential of the digital euro not only as a tool for enhancing the efficiency and security of cross-border payments but also as a means to foster financial inclusion and mitigate fraud-related risks through increased transparency and traceability.
+
+Design/methodology/approach The research adopts a quantitative approach using data from a Computer-Assisted Web Interviewing (CAWI) survey. The questionnaire included 38 items on financial literacy, fraud risk, and attitudes toward digital payments, including the digital euro. A total of 502 valid responses were analysed. Chi-square tests were performed to assess associations among categorical variables across demographic groups.
+
+Findings Results show that higher financial literacy significantly reduces vulnerability to fraud and promotes more favourable views of the digital euro. Financially literate people are more aware of risks, adopt preventive behaviours and show greater openness to emerging financial technologies.
+
+Research limitations/implications The study is limited by its regional scope and cross-sectional design, which can restrict the generalisability of the findings in different cultural and institutional contexts. Future research could employ longitudinal and cross-country analyses using advanced statistical methods to strengthen causal interpretation and capture dynamic changes in financial behaviour.
+
+Originality/value The article demonstrates the dual role of financial literacy as both a safeguard against fraud and a catalyst for the adoption of digital currencies, offering insights for policy and education in the evolving European financial landscape.
+Keywords: Financial literacy; Fraud prevention; Payment efficiency; Digital euro; Survey
+
+Helen Huiru Lou, Peyton Richmond, Tianxing Cai, Xingya Liu, Lucy Tsado, Julia Yoo, Md Abdus Sabuj,
+Integrating Cybersecurity Into Chemical Engineering Education,
+International Journal of Information and Communication Technology Education,
+Volume 21, Issue 1,
+2025,
+,
+ISSN 1550-1876,
+https://doi.org/10.4018/IJICTE.393451.
+(https://www.sciencedirect.com/science/article/pii/S1550187625000150)
+Abstract: ABSTRACT
+A gap exists between traditional chemical engineering curricula and the growing need for cybersecurity awareness in the chemical process industry. For chemical engineering education, we developed cybersecurity education modules for Plant Design, Advanced Analysis, and Process Control Laboratory courses. Students engaged in interactive social engineering games and hacking simulations to learn cyber threats and defenses. Industry expert lectures provided real-world insights. Student feedback showed strong engagement and positive reception. This article shares implementation insights, challenges, successes, and best practices for integrating cybersecurity education into engineering curricula.
+Keywords: Cybersecurity; Chemical Engineering; Industrial Control Systems; Cyber-Physical Systems; Process Safety; Pedagogy; Engineering Education
+
+Eider Iturbe, Oscar Llorente-Vazquez, Angel Rego, Erkuden Rios, Nerea Toledo,
+Unleashing offensive artificial intelligence: Automated attack technique code generation,
+Computers & Security,
+Volume 147,
+2024,
+104077,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104077.
+(https://www.sciencedirect.com/science/article/pii/S0167404824003821)
+Abstract: Artificial Intelligence (AI) technology is revolutionizing the digital world and becoming the cornerstone of the modern digital systems. The capabilities of cybercriminals are expanding as they adopt new technologies like zero-day exploits or new business models such as hacker-as-a-service. While AI capabilities can improve cybersecurity measures, this same technology can also be utilized as an offensive cyber weapon to create sophisticated and intricate cyber-attacks. This paper describes an AI-powered mechanism for the automatic generation of attack techniques, ranging from initial attack vectors to impact-related actions. It presents a comprehensive analysis of simulated attacks by highlighting the attack tactics and techniques that are more likely to be generated using AI technology, specifically Large Language Model (LLM) technology. The work empirically demonstrates that LLM technology can be easily used by cybercriminals for attack execution. Moreover, the solution can complement Breach and Attack Simulation (BAS) platforms and frameworks that automate the security assessment in a controlled manner. BAS could be enhanced with AI-powered attack simulation by bringing forth new ways to automatically program multiple attack techniques, even multiple versions of the same attack technique. Therefore, AI-enhanced attack simulation can assist in ensuring digital systems are bulletproof and protected against a great variety of attack vectors and actions.
+Keywords: Offensive AI; Cybersecurity; Artificial intelligence; Large Language Model; Risk assessment
+
+Konstantinos Mersinas, Maria Bada, Steven Furnell,
+Cybersecurity behavior change: A conceptualization of ethical principles for behavioral interventions,
+Computers & Security,
+Volume 148,
+2025,
+104025,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104025.
+(https://www.sciencedirect.com/science/article/pii/S0167404824003304)
+Abstract: The importance of changing behaviors is gradually being acknowledged in cybersecurity, and the reason is the realization that a notable portion of security incidents have a human-related component. Thus, enhancing behaviors at individual level, can bring a significant reduction in security breaches overall. Behavior change refers to any modification of human behavior through some type of intervention. Interventions from behavioral economics and psychology are being increasingly introduced in the field, however, the ethics surrounding such interventions are largely neglected. In this paper, we raise the ethical issues associated with behavioral intervention approaches. We draw on the traditionally more mature field of biomedical ethics and propose six clusters of ethical principles suitable for cybersecurity behavior change. We conducted a survey (N = 141) to identify individuals’ perceptions on the proposed ethical principles and validate their perceived usefulness. We analyze an existing intervention in the light of our six-principle conceptualization to showcase how it can be used as a practical apparatus. Our set of ethical principles are aimed for cybersecurity professionals, policy makers, and behavioral intervention designers, and can serve as a starting point for best-practice development in cybersecurity behavior change ethics.
+Keywords: Cybersecurity behavior change; Behavioral interventions; Ethics; Autonomy; Justice; Nonmaleficence; Beneficence; Transparency; Privacy
+
+Luís Pimentel, Maria do Rosário Matos Bernardo, Tânia Rocha,
+The role of public service chatbots in raising awareness of computer crimes: A systematic literature review,
+Computer Law & Security Review,
+Volume 61,
+2026,
+106328,
+ISSN 2212-473X,
+https://doi.org/10.1016/j.clsr.2026.106328.
+(https://www.sciencedirect.com/science/article/pii/S2212473X26000696)
+Abstract: The intensive use of electronic equipment and the expanding range of services provided via the Internet have led to an increase in computer crime. Although some public measures aim to improve citizens' digital skills concerning the security and privacy of electronic devices, they often fail to address the more complex and specific aspects of this type of crime. The Public Administration has implemented emerging technologies based on Artificial Intelligence (AI) to improve communication between the State and citizens. Preliminary literature research has identified chatbots as a technological tool with potential for this purpose, especially in raising awareness of computer crime. This study, conducted using the Systematic Literature Review (SLR) methodology, aims to gather scientific evidence on the relevance, acceptability, and implementation of conversational assistants (chatbots) within a public service context, with the goal of enhancing awareness of computer crime. The findings suggest that chatbots possess a wide range of attributes suitable for this purpose and are supported by various measures and legal frameworks that recognise their importance. The conclusion highlights that deploying chatbots to raise awareness of computer crime within Public Administration is an underexplored area with significant potential for development and growth.
+Keywords: Accessibility; Chatbot; Computer crime awareness; E-government; Systematic literature review
+
+Anuar Yerzhanov, Gulmira Nurzhanova, Nataliya Annenskaya, Tatiana Butova, Suzana Balova, Svetlana Anzorova, Gulsim Aimakova, Bagdad Bissenbayev,
+Building information security skills among young transport professionals,
+Transportation Research Procedia,
+Volume 63,
+2022,
+Pages 1481-1488,
+ISSN 2352-1465,
+https://doi.org/10.1016/j.trpro.2022.06.159.
+(https://www.sciencedirect.com/science/article/pii/S2352146522004148)
+Abstract: Today the world is faced with the problem of information security of young transport professionals’ safety in the information space because it is not possible to track the social impact on young people, and it is not even ethical. We are faced with the task of developing young transport professionals’ information security skills in the information space. In order to prevent the impact of adverse incidents or threats in developed countries, information protection is implemented at all levels of education, where teachers do the largest part, though, this is an issue of national security and requires the protection and control of the state. It is necessary to instill the skills of information security culture in the family, starting from preschool age, but often parents are not experts in modern technologies and are not informed about the existing threat or find out about the consequences quite late. According to the authors, the issue of information security of young transport professionals in the information space should acquire a national scale; otherwise, society will get incorrect informational behavior of young transport professionals and young people in general, examples of which are aggressive dialogues in social networks, increased interest in immoral, immoral sites, ignorance of security rules in the network, inability to protect themselves from virtual criminals.
+Keywords: Information security; information protection; information filter; social engineering; young transport professionals
+
+Thomas Kingo, Diego F. Aranha,
+User-centric security analysis of MitID: The Danish passwordless digital identity solution,
+Computers & Security,
+Volume 132,
+2023,
+103376,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103376.
+(https://www.sciencedirect.com/science/article/pii/S0167404823002869)
+Abstract: MitID is the new electronic identification (eID) solution in Denmark. It provides access to many online services, including online banking, insurance, taxes, and health information. In this paper, we analyze the security of the new solution from the user experience perspective concerning Denial of Service (DoS), Social Engineering (SocEng), and other possible attacks that can be mounted without special privileges or obtaining unauthorized access. Our analysis shows that, even though the solution is of paramount importance to the Danish online infrastructure, the analyzed version did not adequately defend against simple attacks targeting specific users. With simple automated scripts, we were able to prevent a targeted user from authenticating for a period of 9 days; and show how an attacker can collect information to mount convincing SocEng attacks aiming at identity theft. Our findings were disclosed to the affected parties in December 2021, and since then, the solution has been updated two times. The first update in January 2022 rendered the SocEng attacks ineffective. However, due to the inherent design trade-offs, targeted DoS attacks were still unmitigated. The second update was in June 2023 and appears to address all of our findings.
+Keywords: Security analysis; Digital identity; MitID; Denial of service; Social engineering
+
+Amjad Alsirhani, Sijjad Ali, Mamoona Humayun, Shafique U. Rehman, Mona Saleh Alzahrani,
+NLP in cybersecurity: Advances, applications, and future directions for threat analysis and dark web intelligence,
+Neurocomputing,
+Volume 699,
+2026,
+134365,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2026.134365.
+(https://www.sciencedirect.com/science/article/pii/S0925231226017637)
+Abstract: The rapid evolution of cyber threats requires advanced techniques for analyzing large amounts of textual data from threat reports, security bulletins, and dark web forums. Natural Language Processing (NLP) has emerged as a powerful tool for automating the extraction of actionable intelligence from unstructured cybersecurity data. This review paper explores the role of NLP in cybersecurity, focusing on its applications in processing threat reports and dark web data to identify, predict, and mitigate cyber risks. We begin by discussing the challenges in cybersecurity text analysis, including noisy data, multilingual content, and adversarial language obfuscation. Next, we review key NLP techniques—such as named entity recognition (NER), sentiment analysis, topic modeling, and deep learning-based approaches—that enhance threat intelligence by classifying malware, detecting phishing attempts, and uncovering threat actor communications. We also examine how large language models (LLMs) such as BERT and GPT are being adapted for cybersecurity tasks. Furthermore, the paper highlights the ethical and privacy concerns associated with dark web data scraping and the risks of AI-powered cyberattacks. We compare existing NLP-based cybersecurity frameworks and identify gaps in real-time threat detection and cross-domain adaptability. Finally, we outline future research directions, including multimodal threat analysis, adversarial NLP defenses, and explainable AI for security analysts. This review serves as a comprehensive resource for researchers and practitioners, bridging the gap between NLP advancements and cybersecurity applications while addressing emerging challenges in the field.
+Keywords: Natural language processing (NLP); Cybersecurity; Threat intelligence; Dark web; Large language models (LLMs); Adversarial attacks
+
+Musa Ndow, Apol Pribadi, Ansumana F Jadama,
+Security as a determinant of e-banking adoption: a systematic literature review,
+Procedia Computer Science,
+Volume 284,
+2026,
+Pages 35-43,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2026.06.616.
+(https://www.sciencedirect.com/science/article/pii/S187705092602257X)
+Abstract: The digitization of the financial industry has made cybersecurity a critical factor in the adoption and retention of e-banking platforms. This study explores cybersecurity’s role in e-banking adoption through a systematic review of 31 peer-reviewed studies. Major threats, such as phishing, identity theft, and AI-driven attacks undermine user trust, while frameworks like TAM, UTAUT, and PMT emphasize how perceived security influences adoption decisions. Using the PRISMA framework, the study identifes strategies including MFA, AI-driven monitoring, regulatory compliance, and user education. The findings recommend the adoption of adaptive, user-centered security frameworks and call for future research on balancing robust protection with usability.
+Keywords: E-banking; cybersecurity; digital banking; adoption; information security awareness; online fraud
+
+Dennik Baltuttis, Timm Teubner, Marc T.P. Adam,
+A typology of cybersecurity behavior among knowledge workers,
+Computers & Security,
+Volume 140,
+2024,
+103741,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.103741.
+(https://www.sciencedirect.com/science/article/pii/S0167404824000427)
+Abstract: While the cybersecurity literature on behavioral factors has expanded, current countermeasures often overlook employee-specific behavioral differences, leading to generic solutions. This study addresses this gap by introducing a typology of knowledge worker cybersecurity behaviors through cluster analysis. Based on online survey data (n = 264), we identify six main dimensions of cybersecurity attitude and behavior and, based on these, four behavioral cybersecurity types with distinct characteristics and demographic profiles: Naïve Greenhorns, Traditional Examiners, Flexible Mavericks, and Reliable Troupers. Contrary to common beliefs, the study found that older employees demonstrate high cybersecurity resilience, while younger ones pose a higher risk. These findings underscore the importance of tailored, human-centered cybersecurity approaches.
+Keywords: Cybersecurity; Cluster analysis; Knowledge worker behavior; User typology
+
+Abebe Diro, Shahriar Kaisar, Akanksha Saini, Samar Fatima, Pham Cong Hiep, Fikadu Erba,
+Workplace security and privacy implications in the GenAI age: A survey,
+Journal of Information Security and Applications,
+Volume 89,
+2025,
+103960,
+ISSN 2214-2126,
+https://doi.org/10.1016/j.jisa.2024.103960.
+(https://www.sciencedirect.com/science/article/pii/S221421262400262X)
+Abstract: Generative Artificial Intelligence (GenAI) is transforming the workplace, but its adoption introduces significant risks to data security and privacy. Recent incidents underscore the urgency of addressing these issues. This comprehensive survey investigates the implications of GenAI integration in workplaces, focusing on its impact on organizational operations and security. We analyze vulnerabilities within GenAI systems, threats they face, and repercussions of AI-driven workplace monitoring. By examining diverse attack vectors like model attacks and automated cyberattacks, we expose their potential to undermine data integrity and privacy. Unlike previous works, this survey specifically focuses on the security and privacy implications of GenAI within workplace settings, addressing issues like employee monitoring, deepfakes, and regulatory compliance. We delve into emerging threats during model training and usage phases, proposing countermeasures such as differential privacy for training data and robust authentication for access control. Additionally, we provide a comprehensive analysis of evolving regulatory frameworks governing AI tools globally. Based on our comprehensive analysis, we propose targeted recommendations for future research and policy-making to promote responsible and secure adoption of GenAI in the workplace, such as incentivizing the development of explainable AI (XAI) and establishing clear guidelines for ethical data usage. This survey equips stakeholders with a comprehensive understanding of GenAI’s complex workplace landscape, empowering them to harness its benefits responsibly while mitigating risks.
+Keywords: Cybersecurity; Generative AI; ChatGPT; Bard; Privacy; Security; Ethics
+
+Yanjun Li, Ziyu Wang, Yitong Ren, Xu Yang, Yuan Liu, Zhihong Tian,
+When semantic plausibility becomes a liability: LLM-based phishing detection from an adversarial asymmetry perspective,
+Cyber Security and Applications,
+Volume 4,
+2026,
+100126,
+ISSN 2772-9184,
+https://doi.org/10.1016/j.csa.2026.100126.
+(https://www.sciencedirect.com/science/article/pii/S2772918426000032)
+Abstract: With the rise of generative AI, a new generation of intelligent phishing has emerged, where attackers leverage Large Language Models (LLMs) to craft websites with high semantic plausibility, posing critical challenges to traditional defenses. Although existing LLM-powered detection approaches utilize semantic analysis, they often treat linguistic coherence as an indicator of legitimacy. Consequently, this reliance on semantic plausibility becomes a liability, creating a vulnerability that attackers adversarially exploit to bypass detection. To address this, we investigate the problem from an adversarial asymmetry perspective: while attackers can easily manipulate surface semantics at low cost, they face inherent constraints in concealing infrastructural evidence. Based on this observation, this paper proposes DEMO (Detection mechanism by integrating network Evidences and LLM-based semantic Optimization). DEMO operationalizes the adversarial asymmetry principle by explicitly incorporating network evidence auditing into semantic reasoning and employing Cyber Threat Intelligence (CTI) as knowledge anchors, thereby exposing the deep cross-layer inconsistencies in intelligent phishing. The proposed DEMO is evaluated on a real-world dataset containing 10,365 websites, achieving an F1-score of 95.97% and a recall of 99.05%, significantly outperforming state-of-the-art baseline models. Extensive experiments further demonstrate its strong robustness against adversarial perturbations and low inference latency, indicating its potential capacity for large-scale, real-time detection.
+Keywords: Phishing detection; Large language models; Adversarial robustness; Knowledge anchoring; Bias-aware calibration
+
+Alladean Chidukwani, Sebastian Zander, Polychronis Koutsakis,
+Cybersecurity preparedness of small-to-medium businesses: A Western Australia study with broader implications,
+Computers & Security,
+Volume 145,
+2024,
+104026,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.104026.
+(https://www.sciencedirect.com/science/article/pii/S0167404824003316)
+Abstract: This study was prompted by the scarcity of focused quantitative research on the cybersecurity of SMBs. Our research aimed to understand the factors influencing SMBs' approach to cybersecurity, their level of threat awareness and the importance placed on cybersecurity. It also explored the extent to which NIST CSF practices are implemented by SMBs while also detecting and ranking the prevalent challenges faced by SMBs. Additionally, resources that SMBs turn to for help and guidance were also evaluated. While the survey-based study was on Western Australian SMBs, the results are of more general and wider interest. Our study found the lack of funds to be the biggest hindrance to cybersecurity, along with a lack of knowledge on where to start implementing good security practices. SMBs also lacked familiarity with relevant regulations and frameworks. The study highlights areas for improvement, such as access control mechanisms, individual user accounts, formalised policies and procedures, and dedicated budgets. SMBs heavily rely on Google search for cybersecurity information, emphasising the need for optimised search results from authoritative sources. IT service providers and informal networks also emerge as important sources of cybersecurity guidance, while local universities could assist SMBs but remain underutilised in this regard. Interestingly, factors such as organisational size, industry sector, and revenue level did not significantly impact SMBs' perception of vulnerability to cyber threats. However, further investigation is needed to evaluate the effectiveness of different IT service models for SMBs' cybersecurity needs. Overall, the research provides valuable insights into the specific gaps and challenges faced by SMBs in the cybersecurity domain, as well as their preferred methods of seeking and consuming cybersecurity assistance. The findings can guide the development of targeted strategies and policies to enhance the cybersecurity posture of SMBs.
+Keywords: Cybersecurity threat awareness; Cybersecurity challenges in SMBs; Cybersecurity controls; Cybersecurity factors in SMBs; Cybersecurity guidance for SMBs; Cybersecurity gaps in SMBs; Cybersecurity legislation and SMBs; Cybersecurity legislation compliance; SMB cybersecurity awareness; NIST CSF in SMBs
+
+Joakim Kävrestad, Jana Rambusch, Marcus Nohlberg,
+Design principles for cognitively accessible cybersecurity training,
+Computers & Security,
+Volume 137,
+2024,
+103630,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103630.
+(https://www.sciencedirect.com/science/article/pii/S0167404823005400)
+Abstract: Exploiting human behavior to gain unauthorized access to computer systems has become common practice for modern cybercriminals. Users are expected to adopt secure behavior to avoid those attackers. This secure behavior requires cognitive processing and is often seen as a nuisance which could explain why attacks exploiting user behavior continues to be a fruitful approach for attackers. While adopting secure behavior can be difficult for any user, it can be even more difficult for users with cognitive disabilities. This research focuses on users with cognitive disabilities with the intent of developing design principles for the development of cognitively accessible cybersecurity training. The target group is estimated to include almost 10 % of all users but is previously understudied. The results show that the target group experience cybersecurity as cognitively demanding, sometimes to a degree that becomes incapacitating. Participating in cybersecurity training requires cognitive energy which is a finite resource. Cognitively accessible cybersecurity training requires a minimalist design approach and inclusion of accessibility functions. A minimalist design approach, in this case, means that both informative and design elements should be kept to a minimum. The rationale is that all such elements require cognitive processing which should be kept to a minimum.
+Keywords: Cybersecurity training; Cognitive accessibility; Accessible security; Usable security; Cybersecurity training design
+
+Jeb Webb, Sophie McKenzie, Robin Doss, Radhika Gorur, Graeme Pye, William Yeoh,
+A user-centric taxonomy of cyber harm in the metaverse,
+International Journal of Law, Crime and Justice,
+Volume 81,
+2025,
+100734,
+ISSN 1756-0616,
+https://doi.org/10.1016/j.ijlcj.2025.100734.
+(https://www.sciencedirect.com/science/article/pii/S1756061625000102)
+Abstract: This paper proposes a user-centric taxonomy of cyber harm for use in development of a metaverse-oriented harm prevention approach for children. This contrasts with extant models of cyber harm which consider harm from an organisational perspective, with an eye to business impact. The taxonomy is a synthesis resulting from analyses of Australian legislation, the IEEE 3527.1 international standard, term definitions given in law and psychology dictionaries, specific government provisions, and peer-reviewed literature. It comprises a list of harmful or potentially harmful behaviours, each of which serves as a parent category for different types of harmful scenarios. An iterative approach to analysis was employed to develop the taxonomy, which was then tested through a review of scholarly literature.
+Keywords: Metaverse; Online risk; User awareness; Cyber harm prevention; Taxonomy; e-safety
+
+Joana Canelas, António Carvalho,
+The dark side of the energy transition: Extractivist violence, energy (in)justice and lithium mining in Portugal,
+Energy Research & Social Science,
+Volume 100,
+2023,
+103096,
+ISSN 2214-6296,
+https://doi.org/10.1016/j.erss.2023.103096.
+(https://www.sciencedirect.com/science/article/pii/S2214629623001561)
+Abstract: Focusing on a case study in Northern Portugal, this research mobilizes an energy justice lens to unpack multiple forms of violence reproduced by lithium mining projects, advanced as urgent and necessary for the energy transition. Framed under ‘green transition’ discourses, a ‘corporate energy transition’ follows a mineral-intensive pathway which increases demand for critical raw materials and expands extractivism to new commodities and marginal territories. Lithium (Li) is central to this transition, with an estimated 1500 % rise in the global demand of this rare earth mineral by 2050. Yet, the socio-ecological impacts of Li-mining remain largely overlooked, despite driving significant environmental conflicts in Portugal and elsewhere. Based on empirical research, this article examines how Li-mining projects in Portugal reproduce distributive, recognition and procedural (in)justices which assist the ‘green grabbing’ and infrastructural colonization of peripheral territories, turned into new ‘green sacrifice zones’. By attending to the voices and experiences of those resisting Li-mining projects, the results present the energy transition as a ‘trojan horse’ for extractivism, with Li-mining driving multiple energy injustice(s), reproducing violence against local communities and disrupting wider multispecies relationalities in traditionally sustainable rural territories. The research contributes to: (1) unravel the empirical contradictions of a corporate energy transition, problematizing hegemonic socio-technical responses to address the climate crisis, which expand extractivism through depletion, segregation and exclusion; and (2) reveal links between energy (in)justices and the constitution of ‘green sacrifice zones’, highlighting how territorial struggles embed a clash between different relational ontologies in more-than-human territories.
+Keywords: Extractivism; Energy justice; Energy transition; Lithium mining; Local resistance
+
+Nikolaos Sachpelidis-Brozos, Efklidis Katsaros, Panagiotis Radoglou-Grammatikis, Georgios Kalitsios, Antonios Sarigiannidis, George Calin Seritan, Ilias Politis, Christos Xenakis, Sotirios Goudos, Panagiotis Sarigiannidis,
+Hacking intelligence: Mapping the anatomy of adversarial threats in artificial intelligence with MITRE ATLAS,
+Computer Science Review,
+Volume 61,
+2026,
+100923,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2026.100923.
+(https://www.sciencedirect.com/science/article/pii/S1574013726000328)
+Abstract: Recent advancements in digital technologies and the integration of artificial intelligence (AI) with software systems have introduced new challenges in cybersecurity. Traditional frameworks such as MITRE ATT&CK have proven expressive enough for the analysis of software threats, yet they are limited in accommodating the vulnerabilities of ML systems. In response, MITRE ATLAS was developed to extend the threat analysis specifically to AI and machine learning (ML) environments, providing a structured taxonomy for adversarial tactics and techniques attempting to compromise them. In this paper, we extend the conversation by reviewing papers related to adversarial attacks and examining their categorization, their theoretical foundations, and their advancements compared to prior work. Specifically, we analyze a total of 63 papers across the entire AI attack spectrum and further delve into their objectives, threat models, scientific advancements, and evaluation. Our contributions include the first, to-date analysis of attack vectors following the MITRE ATLAS paradigm, a synthesis of recent advancements, and a discussion on the limitations in the current body of knowledge. We hope that our analysis clarifies the present challenges and serves as a foundation for future research towards securing AI systems.
+Keywords: Adversarial attacks; Artificial intelligence; Cybersecurity; MITRE ATLAS
+
+Mark Button, Vasileios Karagiannopoulos, Julak Lee, Joon Bae Suh, Jeyong Jung,
+Preventing fraud victimisation against older adults: Towards a holistic model for protection,
+International Journal of Law, Crime and Justice,
+Volume 77,
+2024,
+100672,
+ISSN 1756-0616,
+https://doi.org/10.1016/j.ijlcj.2024.100672.
+(https://www.sciencedirect.com/science/article/pii/S1756061624000247)
+Abstract: The prevention of fraud against older adults and other age groups, has been the subject of limited research with very few systematic attempts to map different tools and strategies that are used. This paper using the UK and South Korea as a starting point, but other countries too, maps some of the most common tools and strategies used to prevent frauds that target older adults. It develops the first comprehensive typology of strategies built upon the degree to which they embrace modern technology. It shows much of the prevention used is low tech, but high-tech solutions rooted in the fourth industrial revolution technologies are emerging and growing. The paper draws these different strategies and tools together to offer a holistic model for the prevention of fraud against older adults for further debate and utilisation by professionals.
+Keywords: Older adults; Fraud; Scams; Cybercrime; Financial abuse; Prevention
+
+Nina Marshall, Daniel Sturman, Jaime C. Auton,
+Exploring the evidence for email phishing training: A scoping review,
+Computers & Security,
+Volume 139,
+2024,
+103695,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103695.
+(https://www.sciencedirect.com/science/article/pii/S0167404823006053)
+Abstract: Background
+Phishing emails are a pervasive threat to the security of confidential information. To mitigate this risk, a range of training measures have been developed to target the human factors involved in phishing email susceptibility. Despite the widespread use of anti-phishing training programs, there is no clear understanding of the extent to which these approaches have been assessed.
+Objective
+The primary aim of this scoping review was to identify and describe the nature of available training interventions and their measurable outcomes on user susceptibility, as reported in published articles.
+Methods
+Systematic searches identified 42 studies that met the inclusion criteria. Each study was critically analysed, and a standardised data extraction spreadsheet used to systemise the data that informed the descriptive narrative review.
+Results
+Findings revealed that near-term training impact is well documented, however evidence on the success of programs in driving sustained behavioral change is limited. Components of training design influencing the effectiveness of outcomes included training intensity, active approaches to learning, the provision of detailed feedback, and supplementing attentional awareness skills-based training with traditional cue-based approaches.
+Conclusions
+Improved user resilience to phishing emails confirms the utility of training as an important defensive mechanism, although current approaches continue to leave trainees at risk.
+Keywords: Phishing email; Phishing susceptibility; Training; Cybersecurity; Human cognition
+
+Mark Button, Branislav Hock, David Shepherd, Paul Gilmour,
+Understanding the rise of fraud in England and Wales through field theory: Blip or flip?,
+Journal of Economic Criminology,
+Volume 1,
+2023,
+100012,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2023.100012.
+(https://www.sciencedirect.com/science/article/pii/S294979142300012X)
+Abstract: There is a debate at the highest levels of government and civil society over whether the rise in fraud is a blip exacerbated by the pandemic or a more fundamental transformation (or flip) in the structure of crime. This paper examines this debate by exploring the social factors influencing the level of fraud. It does so by conceptualising these factors as a fraud field, offering a novel way to visualise and consider vulnerability through the broad categories of ‘threats’ and ‘safeguards’ which influence levels of fraud. In doing so it offers the first attempt to map the wide range of ‘forces’ that influence levels of fraud and produces a mathematical expression of this, which will provide a basis for further debate, refinement and research. The threats include the myriad of opportunities, the large population of fraudsters, and the range of human and technology enablers that support the fraudsters. The principal safeguards that resist the fraud threat are culture, the law and the defensive resilience of individuals and organisations. Using the fraud field and official crime statistics, the paper argues that the safeguards are so structurally weak that the fraud epidemic is not a blip, but an opportunistic flip from traditional acquisitive crimes. The forces influencing levels of fraud mean high volumes of fraud will continue at the current levels or even accelerate further, unless there is a collective national strategy to strengthen the safeguards.
+Keywords: Fraud; Trends; Vulnerabilities; Enablers
+
+Steve van de Weijer, Rutger Leukfeldt, Asier Moneva,
+Cybercrime during the COVID-19 pandemic: Prevalence, nature and impact of cybercrime for citizens and SME owners in the Netherlands,
+Computers & Security,
+Volume 139,
+2024,
+103693,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103693.
+(https://www.sciencedirect.com/science/article/pii/S016740482300603X)
+Abstract: The outbreak of the COVID-19 virus in December 2019 and the restrictive measures that were implemented to slow down the spread of the virus have had a significant impact on our way of life. The sudden shift from offline to online activities and work may have resulted in new cybersecurity risks. The present study therefore examined changes in the prevalence, nature and impact of cybercrime among Dutch citizens and SME owners, during the pandemic. Qualitative interviews with ten experts working at various public and private organizations in the Netherlands that have insights into cybercrime victimization and data from victim surveys administrated in 2019 and 2021 were analyzed. The results show that there was only a small, non-statistically significant increase in the prevalence of cybercrime during the pandemic among citizens and SME owners. Nevertheless, the COVID-19 pandemic did have an impact on the modus operandi of cybercriminals: victims indicated that a considerable proportion of the offenses was related to the COVID-19 pandemic, particularly in the case of online fraud. Moreover, the use of new applications and programs for work was associated with an increased risk of cybercrime victimization during the COVID-19 crisis. These results suggest that increases in rates of registered cybercrime that were found in previous studies might be the consequence of a reporting effect and that cybercriminals adapt their modus operandi to current societal developments.
+Keywords: Cybercrime; Online crime; Internet; Remote work; Businesses; Victimization; COVID-19; Pandemic; coronavirus
+
+Marte Eidsand Kjørven, Kristian Gjøsteen, Tone Linn Wærstad,
+Safe and inclusive or unsafe and discriminatory? European digital identity wallets and the challenges of ‘sole control’,
+Computer Law & Security Review,
+Volume 60,
+2026,
+106235,
+ISSN 2212-473X,
+https://doi.org/10.1016/j.clsr.2025.106235.
+(https://www.sciencedirect.com/science/article/pii/S2212473X25001075)
+Abstract: To promote autonomy, safety, and inclusion in the digital age, the eIDAS 2.0 Regulation obliges all member states to provide citizens with a European Digital Identity Wallet (EDIW). A central principle underpinning this framework is sole control, which ensures that the use of EDIWs – as well as electronic IDs and signatures – can be attributed to their rightful users. While the cryptographic understanding of sole control focuses on technical safeguards, its real-world application is far more complex. Practical control over one’s digital identity is often out of reach for individuals with limited digital skills, disabilities, or for those who rely on third-party assistance. Others may fall victim to fraud, coercion, or social engineering attacks. This paper critically examines how the cryptographic concept of sole control has shaped Scandinavian legal frameworks, turning a debatable assumption about user behaviour into a legal obligation. The result is increased exclusion and a troubling shift in legal responsibility from perpetrators to victims of identity theft and abuse. eIDAS 2.0 risks replicating this dynamic, raising serious human rights concerns across the EU. We explore how exclusion, fraud, and coercion can be mitigated through a combination of legal and technical safeguards. We propose a balanced approach – one that acknowledges the inevitability of some fraudulent use without placing the legal responsibility on end users. Otherwise, the EDIW may end up deepening digital inequality or compromising security, thus failing those it was meant to empower.
+Keywords: eIDAS 2.0; Sole control; Electronic identity (eID); Human rights; The UN convention on the rights of persons with disabilities (CRPD); Cryptography
+
+Grzegorz Chmielarz,
+Deepfakes, a blessing in/or disguise – challenges of applying Generative AI tools,
+Procedia Computer Science,
+Volume 270,
+2025,
+Pages 6278-6287,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.10.098.
+(https://www.sciencedirect.com/science/article/pii/S1877050925034313)
+Abstract: The primary goal of the article is to analyse the Generative Artificial Intelligence (Gen AI tools) with respect to their potential utility level for legitimate purposes as well as malicious use in the cybersecurity area. With this end in view, the author summarises the benefits and drawbacks of the deepfake technology in an attempt to determine whether the overall evaluation of the phenomenon should be positive or negative. The paper presents potential areas for legitimate use of deepfakes confronted with examples of the negative impact of the manipulated content on the area of cybersecurity. In addition, the author also classifies deepfakes into two categories depending on their type and utility level. In the part devoted to cybersecurity threats risks for the organisational cybersecurity area have been summarised, social engineering techniques used in deepfake campaigns presented and remedial actions to curb the dissemination of deepfakes proposed. The paper’s main objective is to answer the two research questions formulated: RQ 1: Can online users benefit from the deepfake technology? and RQ 2: What actions are required to mitigate the harmful impact of deepfakes on the cybersecurity area? The paper finishes with the conclusion and indication of potential further research avenues.
+Keywords: cyberthreats; cybersecurity; Generative Artificial Intelligence; Deepfake
+
+Suleman Lazarus, Jack M. Whittaker, Michael R. McGuire, Lucinda Platt,
+What do we know about online romance fraud studies? A systematic review of the empirical literature (2000 to 2021),
+Journal of Economic Criminology,
+Volume 2,
+2023,
+100013,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2023.100013.
+(https://www.sciencedirect.com/science/article/pii/S2949791423000131)
+Abstract: We aimed to identify the critical insights from empirical peer-reviewed studies on online romance fraud published between 2000 and 2021 through a systematic literature review using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) protocol. The corpus of studies that met our inclusion criteria comprised twenty-six studies employing qualitative (n = 13), quantitative (n = 11), and mixed (n = 2) methods. Most studies focused on victims, with eight focusing on offenders and fewer investigating public perspectives. All the victim-focused studies relied on data from the Global North, except for Malaysia. Five offender-focused studies used online data available in the public domain, and three derived their data from West Africa. Our review highlights offenders' techniques to deceive and manipulate victims, as revealed in these studies, and highlights some limitations of offender- and victim-focused studies. The dominant framework used across the studies was found to be the “Scammers Persuasive Techniques Model.” While this framework provides a helpful way of considering the stages of victim involvement, it also faces some limitations, which we highlight. Our study reviews the current state of empirical knowledge on romance fraud and identifies certain gaps and biases in the literature. We argue there is a need for further research into online romance fraud to enhance our understanding of it both from the perspective of the offender as well as the experience of the victim. We also highlight the need for a more inclusive and greater range of regional and global diverse range of data sources and perspectives. Given the scale and impact of online romance fraud, we conclude that its study would benefit from a richer empirical engagement that recognizes it as both a regional and global phenomenon.
+Keywords: Romance fraud; Romance scam; Victims and offenders; Online dating; Scammers persuasive technique model; Cyber intimacy; Catfishing; Sweetheart swindles
+
+Rawan Alraddadi, Mohammad Alshayeb, Sajjad Mahmood, Mahmood Niazi,
+Towards Understanding the Critical Role of Human Behavior in Smart and Cognitive City Cybersecurity,
+Procedia Computer Science,
+Volume 257,
+2025,
+Pages 1039-1046,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.03.135.
+(https://www.sciencedirect.com/science/article/pii/S1877050925008725)
+Abstract: The rapid development of cognitive cities, driven by IoT and AI technologies, introduces unique cybersecurity challenges aggravated by human-centric vulnerabilities. The objective of this paper is to examine the role of human factors in the cybersecurity landscape of both smart and cognitive cities. Through a literature review, we investigate how human interactions with digital infrastructures impact security and privacy. We highlight the need to address human errors, social engineering attacks, and insider threats while distinguishing how differences in infrastructure, intelligence, and citizen roles between smart and cognitive cities shape the management of human-centric vulnerabilities. Our review of existing research on integrating human behavioral data into AI systems suggests significant threat detection and response improvements. The findings suggest that human-centric AI detection tools not only mitigate risks of human errors and latent failures but also significantly improve protection for vulnerable populations, thereby promoting stronger human-AI collaboration. Ultimately, this paper advocates for advancing these tools to bolster urban cybersecurity frameworks.
+Keywords: human-centric vulnerabilities; smart city; cognitive cities; AI; cybersecurity
+
+Refat Othman, Diaeddin Rimawi, Bruno Rossi, Barbara Russo,
+From attack descriptions to vulnerabilities: A sentence transformer-based approach,
+Journal of Systems and Software,
+Volume 231,
+2026,
+112615,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2025.112615.
+(https://www.sciencedirect.com/science/article/pii/S0164121225002845)
+Abstract: In the domain of security, vulnerabilities frequently remain undetected even after their exploitation. In this work, vulnerabilities refer to publicly disclosed flaws documented in Common Vulnerabilities and Exposures (CVE) reports. Establishing a connection between attacks and vulnerabilities is essential for enabling timely incident response, as it provides defenders with immediate, actionable insights. However, manually mapping attacks to CVEs is infeasible, thereby motivating the need for automation. This paper evaluates 14 state-of-the-art (SOTA) sentence transformers for automatically identifying vulnerabilities from textual descriptions of attacks. Our results demonstrate that the multi-qa-mpnet-base-dot-v1 (MMPNet) model achieves superior classification performance when using attack Technique descriptions, with an F1-score of 89.0, precision of 84.0, and recall of 94.7. Furthermore, it was observed that, on average, 56% of the vulnerabilities identified by the MMPNet model are also represented within the CVE repository in conjunction with an attack, while 61% of the vulnerabilities detected by the model correspond to those cataloged in the CVE repository. A manual inspection of the results revealed the existence of 275 predicted links that were not documented in the MITRE repositories. Consequently, the automation of linking attack techniques to vulnerabilities not only enhances the detection and response capabilities related to software security incidents but also diminishes the duration during which vulnerabilities remain exploitable, thereby contributing to the development of more secure systems.
+Keywords: Cyber threat intelligence; MITRE ATT&CK; CAPEC; CVE; Sentence transformer; Attack–vulnerability linking; Pretrained language models
+
+Gabriella Laatikainen, Mekhail Mustak, Nicky Hickman,
+Self-sovereign identity adoption: Antecedents and potential outcomes,
+Technology in Society,
+Volume 82,
+2025,
+102859,
+ISSN 0160-791X,
+https://doi.org/10.1016/j.techsoc.2025.102859.
+(https://www.sciencedirect.com/science/article/pii/S0160791X25000491)
+Abstract: Self-Sovereign Identity (SSI) technology is transforming digital identity management by enabling individuals and organizations to control personal data securely. Its adoption promises enhanced privacy, data security, and trust in digital ecosystems. However, despite its rising importance, the key drivers and broader impacts of SSI adoption remain unclear. Understanding these factors is essential to support informed decision-making by organizations and policymakers, ensuring successful implementation and widespread adoption. This study addresses this critical research gap. We employed a qualitative field study, gathering data through interviews with senior SSI practitioners, participatory observations, and document analysis. This multi-method approach facilitated a comprehensive exploration of factors shaping SSI adoption. Our findings identify four categories of adoption antecedents. Organizational factors include leadership attitudes and financial stability. Societal and environmental drivers involve regulatory frameworks and public sector involvement. Ecosystem dynamics cover governance models and technological readiness. Individual traits such as risk tolerance and technical expertise also play a central role. We also highlight significant outcomes of SSI adoption. These include enhanced organizational efficiency, strengthened data privacy, and expanded ecosystem collaboration. Additionally, SSI adoption improves trust and scalability within digital ecosystems. Theoretically, this study advances technology adoption research by integrating ecosystem governance and individual-level factors into established frameworks. Practically, it provides actionable insights for organizational leaders and policymakers.
+Keywords: SSI; Self-sovereign identity; Decentralized identity; Technology adoption
+
+Amirah Almutairi, BooJoong Kang, Nawfal Alhashimy,
+Business email compromise: A systematic review of understanding, detection, and challenges,
+Computers & Security,
+Volume 158,
+2025,
+104630,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2025.104630.
+(https://www.sciencedirect.com/science/article/pii/S0167404825003190)
+Abstract: Business Email Compromise (BEC) is a widespread fraud targeting businesses and individuals to obtain financial benefits and gain access to highly sensitive data. BEC fraud significantly impacts almost all organizations worldwide, resulting in substantial losses. Despite its prevalence, there is a shortage of research on understanding and protecting against this fraud. Consequently, this paper aims to survey existing BEC detection techniques. It first provides an overview of the methods and strategies used by attackers in BEC schemes. It also reviews existing BEC detection and prevention techniques, including both technical and non-technical solutions. The strengths of each technique are objectively discussed, and their limitations are critically analyzed. Finally, this study offers a thorough set of current challenges in BEC detection and outlines future research directions, providing valuable guidance for improving security measures against BEC fraud.
+Keywords: Business Email Compromise (BEC); Systematic literature review; Email threat; BEC detection
+
+Xiaoxiao Wang, Wilson Weixun Li, Alvin Chung Man Leung, Wei Thoo Yue,
+To alert or alleviate? A natural experiment on the effect of anti-phishing laws on corporate IT and security investments,
+Decision Support Systems,
+Volume 179,
+2024,
+114173,
+ISSN 0167-9236,
+https://doi.org/10.1016/j.dss.2024.114173.
+(https://www.sciencedirect.com/science/article/pii/S016792362400006X)
+Abstract: In the United States, between 2005 and 2017, 23 states enacted anti-phishing laws to prosecute those suspected of phishing. As the primary targets of phishing attacks, firms' interpretations and reactions toward these laws are worth investigating. Utilizing a unique dataset in a natural experimental setting, this study employed the difference-in-differences method to contrast firms' investment decisions related to IT and cybersecurity in states in which such laws had been enacted and those in states without such laws, both before and after their enactment. We found that firms with different operational experiences react to the enactment of the anti-phishing laws in different ways. We further demonstrate the moderating roles of the industry risk landscape and IT capability. Specifically, firms with high-IT increased investments in both IT and cybersecurity while the risk landscape stimulated investments in cybersecurity only. This suggests that the risk landscape facilitates sensitivity to the immediate risk signaled by enactment of the laws, and IT capability further enables the alignment between IT investments and security objectives. This study also discusses the policy implications of our findings.
+Keywords: Anti-phishing laws; Security investment; IT investment; Signaling effect; Difference-in-difference
+
+Yunfeng Zhao, Jincheng Gong, Huanhuan Li, Trung Thanh Nguyen, Christian Matthews, Zaili Yang,
+Cybersecurity in smart port systems: A systematic review and data-driven research agenda,
+Transport Policy,
+Volume 187,
+2026,
+104268,
+ISSN 0967-070X,
+https://doi.org/10.1016/j.tranpol.2026.104268.
+(https://www.sciencedirect.com/science/article/pii/S0967070X26002787)
+Abstract: The digital transformation of the maritime industry is reshaping global supply chains, with smart ports emerging as critical hubs of increasingly interconnected cyber-physical operations. Technologies such as Internet of Things (IoT), Artificial Intelligence (AI), and blockchain have significantly enhanced operational efficiency, automation capability, and supply chain coordination. However, the growing integration of digital and physical infrastructures has also expanded cybersecurity vulnerabilities and increased exposure to cyber threats, including ransomware, phishing, and Distributed Denial-of-Service (DDoS) attacks, which may disrupt critical port operations and maritime logistics networks. Existing research on smart port cybersecurity remains fragmented and has paid limited attention to the interrelationship between port digitalisation, evolving cyber risks, and governance challenges. Accordingly, this study aims to systematically review the current state of the art in cybersecurity research within port environments through the integration of a systematic literature review conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) protocol, CiteSpace-based bibliometric visualisation analysis, and empirical analysis of real-world cyberattack data. The findings indicate that smart port digitalisation simultaneously enhances operational capability while expanding cyberattack surfaces, increasing cyber-physical interdependencies, and amplifying the operational consequences of cyber incidents. The analysis further identifies major challenges associated with digital infrastructure vulnerabilities, Cyber-Physical System (CPS) security, governance fragmentation, human factors, and emerging AI-driven threats. Based on these findings, the study outlines future research directions concerning technological optimisation, resilience engineering, governance coordination, and socio-technical integration. The study contributes to both theory and practice by providing a systematic understanding of cybersecurity risk evolution in smart port ecosystems and offering insights for the development of more resilient and adaptive maritime cybersecurity governance strategies.
+Keywords: Cybersecurity; Smart ports; Digital transformation; Port digitalisation; Maritime security
+
+Felipe Romero-Moreno,
+The enforced technical mandate: A multi-layered governance model for deepfake fraud and biometric integrity,
+Computer Law & Security Review,
+Volume 62,
+2026,
+106376,
+ISSN 2212-473X,
+https://doi.org/10.1016/j.clsr.2026.106376.
+(https://www.sciencedirect.com/science/article/pii/S2212473X26001173)
+Abstract: The rapid escalation of financial deepfake fraud—driven by the emergence of Fraud-as-a-Service—has outpaced existing regulatory frameworks, creating a critical vulnerability in global digital security. This paper argues that the current legal response remains fragmented, trapped between the European Union’s rights-based architecture (General Data Protection Regulation, AI Act, Digital Services Act) and the United Kingdom’s safety-oriented technology-forcing imperatives (Online Safety Act). Through a doctrinal and functional comparative analysis, this study constructs a three-layered governance paradigm for the digital economy: Layer 1 (Source Control) identifies a compliance black hole in biometric data erasure; Layer 2 (Distribution Control) contrasts systemic risk management with proactive technical detection; and Layer 3 (Accountability) evaluates the shift toward strict corporate criminal liability. Critically, the study evaluates the June 2026 Digital Omnibus updates, identifying a 12-month governance vacuum created by the disparity between the December 2026 functional bans and the delayed December 2027 application timelines for high-risk systems. The paper concludes by advancing six strategic policy recommendations to counter scalable injection attacks, including the enforcement of NIST IAL2 zero-retention biometric standards and obligatory digital provenance (C2PA). Most notably, it proposes a Transatlantic Regulatory and Financial Interoperability Framework, advocating for the integration of biometric integrity protocols directly into ISO 20022 messaging schemas to enforce a real-time financial blockade against non-compliant jurisdictions.
+Keywords: Deepfake fraud; Generative AI; Agentic AI; Biometric integrity; Privacy-Enhancing Technologies; Online Safety Act; General Data Protection Regulation; EU AI Act; Digital Services Act; Digital identity assurance
+
+Orvila Sarker, Asangi Jayatilaka, Sherif Haggag, Chelsea Liu, M. Ali Babar,
+A Multi-vocal Literature Review on challenges and critical success factors of phishing education, training and awareness,
+Journal of Systems and Software,
+Volume 208,
+2024,
+111899,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2023.111899.
+(https://www.sciencedirect.com/science/article/pii/S0164121223002947)
+Abstract: Background:
+Phishing is a malicious attempt by cyber attackers to steal personal information through deception. Phishing attacks are often aided by carefully crafted phishing emails, which can go undetected by automated anti-phishing tools due to their limited accuracy. Studies found that user education, training, and awareness can thwart phishing attacks. Understanding diverse interconnected challenges and critical success factors of phishing education, training, and awareness (PETA) approaches can help improve organizations’ defense against phishing.
+Objective:
+This study presents a comprehensive, structured view of the challenges and critical success factors of the design, implementation, and evaluation stages of PETA.
+Method:
+We have conducted a Multi-vocal Literature Review (MLR) by systematically collecting 53 academic studies and 16 grey studies from popular databases by following a well-known MLR guideline.
+Results:
+We identified 20 challenges and 23 critical success factors, some of which involve human-centric and socio-technical factors in PETA. Our findings point out the need for designing explainable anti-phishing systems and developing automated tools and platforms to conduct real-world phishing studies.
+Conclusion:
+Our systematic analysis of 69 studies has enabled us to highlight the need for addressing human-centric issues, incorporating users’ knowledge gaps, and adopting personalized approaches in PETA.
+Keywords: Phishing education; Phishing training; Phishing awareness; Human factors; Human-centric security; Usable security
+
+Tinshu Sasi, Arash Habibi Lashkari, Rongxing Lu, Pulei Xiong, Shahrear Iqbal,
+A comprehensive survey on IoT attacks: Taxonomy, detection mechanisms and challenges,
+Journal of Information and Intelligence,
+Volume 2, Issue 6,
+2024,
+Pages 455-513,
+ISSN 2949-7159,
+https://doi.org/10.1016/j.jiixd.2023.12.001.
+(https://www.sciencedirect.com/science/article/pii/S2949715923000793)
+Abstract: The Internet of Things (IoT) has set the way for the continuing digitalization of society in various manners during the past decade. The IoT is a vast network of intelligent devices exchanging data online. The security component of IoT is crucial given its rapid expansion as a new technology paradigm since it may entail safety-critical procedures and the online storage of sensitive data. Unfortunately, security is the primary challenge when adopting Internet of Things (IoT) technologies. As a result, manufacturers’ and academics’ top priority now is improving the security of IoT devices. A substantial body of literature on the subject encompasses several issues and potential remedies. However, most existing research fails to offer a comprehensive perspective on attacks inside the IoT. Hence, this survey aims to establish a structure to guide researchers by categorizing attacks in the taxonomy according to various factors such as attack domains, attack threat type, attack executions, software surfaces, IoT protocols, attacks based on device property, attacks based on adversary location and attacks based on information damage level. This is followed by a comprehensive analysis of the countermeasures offered in academic literature. In this discourse, the countermeasures proposed for the most significant security attacks in the IoT are investigated. Following this, a comprehensive classification system for the various domains of security research in the IoT and Industrial Internet of Things (IIoT) is developed, accompanied by their respective remedies. In conclusion, the study has revealed several open research areas pertinent to the subject matter.
+Keywords: Internet of Things; IoT attacks; Taxonomy; Vulnerabilities; Detection methods; Challenges
+
+Emilie Ferriès, William Payre, Loïc Caroux, Amélie Rousseau, Céline Lemercier,
+What if passengers experienced cyberattacks in a level 5 automated and connected shuttle? Impact of cyberattack type and contextual factors on perceived safety: A scenario-based study,
+Transportation Research Part F: Traffic Psychology and Behaviour,
+Volume 116,
+2026,
+103405,
+ISSN 1369-8478,
+https://doi.org/10.1016/j.trf.2025.103405.
+(https://www.sciencedirect.com/science/article/pii/S1369847825003602)
+Abstract: Connected and Automated shuttles are increasingly accessible on public roads. These vehicles, will be characterized by extensive connectivity, enabling them to make driving decisions and share information. This connectivity will increase exposure to malicious attacks, which could lead to accidents, thereby causing psychological or physical harm to passengers. However, the effects of such attacks on passengers remain understudied. This study explored the effect of the type of cyberattack (target, consequences, alert message source) and contextual factors (social presence, traffic density) on perceived safety. A total of 420 participants were exposed to scenarios in which a character had a ride in an automated shuttle under different conditions and rated their level of perceived safety. Results highlighted that the target of the attack, consequences of the attack, alert message source and traffic density influenced perceived safety, except for social presence. Perceived safety scores were the greatest when the target of the attack was the passenger’s mobile phone, when the consequences of the attack were mild, when the alert message was provided by the vehicle’s antivirus, when the traffic density was low, with few vulnerable road users crossing the road. Cluster analyses highlighted three passenger profiles: alarmed, pondered and relaxed. This cluster formation was linked to sociodemographic characteristics, anxiety levels as car passengers and subjective cybersecurity knowledge. This research contributes to understanding passengers’ reactions to cyberattacks in public transport. Future studies should focus on cyberattacks’ impact on trust, acceptance, and on the specific information to provide passengers with during such events.
+Keywords: Connected and automated shuttles; Public transport; Cybersecurity; Cyberattacks; Perceived safety; Anxiety
+
+Sabato Nocera, Simone Romano, Rita Francese, Francesco Casertano, Giuseppe Scanniello,
+Securing web apps with ChatGPT: A teaching plan for undergraduate students,
+Journal of Systems and Software,
+Volume 241,
+2026,
+112971,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2026.112971.
+(https://www.sciencedirect.com/science/article/pii/S0164121226002049)
+Abstract: Software security is a pressing concern for the industry, yet Computer Science (CS) graduates often lack practical skills in secure programming. At the same time, Large Language Models (LLMs), such as ChatGPT, are rapidly being adopted by developers, including for security-related tasks, though their unregulated use raises concerns in practice. In this paper, we report on the design, enactment, and reflection of a teaching plan for undergraduate students in CS that integrates industrial expertise, academic instruction, and the use of ChatGPT to fix vulnerabilities in e-commerce web apps. We involved 105 students and combined lessons delivered by security practitioners and academics with laboratory and homework assignments in which students fixed real vulnerabilities with or without the aid of ChatGPT. The experience gained from the enactment of our teaching plan shows that students using ChatGPT were able to fix significantly more vulnerabilities, but also introduced more incorrect fixes, highlighting both opportunities and risks. When supported by ChatGPT, the overall process for fixing vulnerabilities was perceived as easier. Moreover, most students valued the experience, reporting improved knowledge on securing web apps. Overall, this paper contributes an educational experience report that illustrates how LLMs can be integrated into the teaching of secure web development and discusses implications on the integration of ChatGPT into teaching secure web development. For example, a lecturer should make clear that ChatGPT provides a valuable support for vulnerability fixing, even if it is not a silver bullet.
+Keywords: Software engineering education; Teaching secure development; Software vulnerabilities; Generative artificial intelligence; Large language models; ChatGPT
+
+Wenzhen Mai, Mohamud Saeed Ambashe, Chukwuka Christian Ohueri,
+Ethically Embedding AI in E-Commerce Defense:,
+International Journal of Technoethics,
+Volume 17, Issue 1,
+2026,
+,
+ISSN 1947-3451,
+https://doi.org/10.4018/IJT.412671.
+(https://www.sciencedirect.com/science/article/pii/S1947345126000016)
+Abstract: ABSTRACT
+Existing human resources training programs in most e-commerce companies fail to adequately prepare employees to use emerging technologies effectively against the growing sophistication of card-not-present (CNP; a type of fraud in which a stolen credit card or debit card is used for transactions conducted without the physical card) fraud. To fill the gap, this study proposes an artificial intelligence-enabled gamified training framework (AI-GTF; a system combining AI techniques with gamified learning methods to improve user engagement) to enhance the capabilities of e-commerce workforces for CNP fraud detection. A mixed-method research design is applied to achieve the research aim. Questionnaire data collected from 295 e-commerce workforces across Asia were analyzed using exploratory factor analysis. As a result, key components of AI-GTF were established to effectively detect CNP fraud in e-commerce. Afterwards, an interview was conducted with 10 e-commerce human resources personnel, ascertaining relevance, usability, and perceived usefulness of the proposed AI-GTF in terms of enhancing the capabilities of e-commerce workforces for CNP fraud detection. This study advances human resources practices that enhance the ability to detect sophisticated CNP fraud activities in timely manner, addressing critical organizational risks in e-commerce.
+Keywords: e-commerce; Artificial Intelligence; Human Resource Management; Workforce Upskilling; Gamification
+
+Arif Perdana, Hee Jhee Jiow,
+Crypto-Cognitive Exploitation: Integrating Cognitive, Social, and Technological perspectives on cryptocurrency fraud,
+Telematics and Informatics,
+Volume 95,
+2024,
+102191,
+ISSN 0736-5853,
+https://doi.org/10.1016/j.tele.2024.102191.
+(https://www.sciencedirect.com/science/article/pii/S0736585324000959)
+Abstract: The rising prominence of cryptocurrency in global finance has unfortunately rendered it a prime target for scams, leading to significant financial losses. This study employs Cognitive Vulnerability Theory and the Social Engineering Approach to examine the dimensions, consequences, and prevention strategies of cryptocurrency scams. We analyzed data from the U.S. Department of Financial Protection and Innovation (DFPI), focusing on the dimensions of scams within the digital landscape and the efficacy of digital strategies and regulations in mitigating them. Our findings reveal seven critical dimensions of cryptocurrency scams and introduce the “Crypto-Cognitive Exploitation Model” (CCEM), which integrates theoretical insights with the unique aspects of these scams. Quantitative analysis indicates that fraudulent trading platform scams are the most prevalent, often intertwined with pig butchering scams, highlighting the complex, multifaceted nature of these fraudulent activities. We demonstrate the practical application of our recommendations, bridging theory and practice in scam mitigation. The study concludes with strategic recommendations for tailored digital approaches and enhanced regulatory mechanisms to combat evolving deceptive practices.
+Keywords: Cryptocurrency; Cognitive Vulnerability Theory; Social Engineering Approach; Crypto Scam; Decentralized Finance
+
+Márk Miskolczi,
+The illusion of reality: How AI-generated images (AIGIs) are fooling social media users,
+Computers in Human Behavior,
+Volume 176,
+2026,
+108876,
+ISSN 0747-5632,
+https://doi.org/10.1016/j.chb.2025.108876.
+(https://www.sciencedirect.com/science/article/pii/S0747563225003231)
+Abstract: This study investigates the deceptive impact of AI-generated images [AIGIs] on social media, focusing on content features, user engagement, and underlying psychological mechanisms. By analyzing Facebook pages and user reactions [n = 8922], this research addressing a significantly underexplored research area, identifies key AIGI attributes and examines the most common user reactions. Findings reveal that cognitive biases play a remarkable role in amplifying the deceptive power of AIGIs, fostering users’ trust in fabricated content. The study explains a novel method for detecting AIGIs and AI bots in social media environment, and with the extension of Grounded Theory [GT] coding process, a robust framework for future research is also presented. Highlighting the growing threat of AIGIs in suppressing reality perception, this study calls for rapid regulatory measures, increased digital literacy and systematic monitoring to tackle the spread of the phenomenon.
+Keywords: AI-Generated images [AIGIs]; Social media; Grounded Theory [GT]; Cognitive biases; User deception
+
+Anna Cartwright, Edward Cartwright,
+Impact of employee cybersecurity training on knowledge of best practice for secure passwords and use of public Wi-Fi,
+Computers & Security,
+Volume 170,
+2026,
+105004,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.105004.
+(https://www.sciencedirect.com/science/article/pii/S016740482600180X)
+Abstract: There is widely recognized challenge to improve cybersecurity awareness and understanding in the workforce. In this paper we assess the impact of cybersecurity training in the workplace on an individual’s awareness of basic cybersecurity best practice. We report the results of a survey (n=965) of individuals resident in the UK, who’s cybersecurity knowledge was assessed on two key dimensions: secure passwords and use of public Wi-Fi. Despite using a forgiving definition of best practice we find that only 8.6% of participants correctly identified best practice. Around a half of participants had received cybersecurity training through their current employer with a mix of online training, in-person training and training outside the workplace. We find that those who received online training were significantly less likely to identify best practice than those with no training. Those who received in-person training and training outside the workplace were no more likely to identify best practice than those with no training. We also measured participants self-assessed familiarity with cybersecurity and confidence in spotting a phishing attack. We find a positive relationship between training and self-assessed familiarity and confidence. Our results, therefore, suggest that training typical training in use increases confidence without improving awareness or end-user behavior.
+Keywords: Training; Cybersecurity; Online training; Awareness; Passwords; Public Wi-Fi
+
+Syahida Hassan, Rahayu Ahmad, Norliza Katuk, Norhasyimatul Naquiah Ghazali, Jazzanul Azriq Aripin, Fahimi Ali,
+Staying One Step Ahead: Exploring Protection Motivation Theory to Combat Cyber-fraud Among E-services Users.,
+Procedia Computer Science,
+Volume 234,
+2024,
+Pages 1364-1371,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.04.011.
+(https://www.sciencedirect.com/science/article/pii/S187705092400680X)
+Abstract: Cyber fraud cases have been on the rise globally, with Malaysia experiencing a surge during the COVID-19 pandemic, which highlights the need for increased awareness among consumers. The use of e-services by fraudsters presents an ever-increasing challenge as it becomes harder to detect such activities, with victims suffering various losses, such as financial, psychological, and trust-related. This study aimed to investigate the factors that influence the intention of e-services users to protect themselves against cyber fraud using the Protection Motivation Theory (PMT) and Structural Equation Modelling. The results show that cybersecurity efficacy, source credibility, and response efficacy positively influence protection behaviour, while perceived vulnerability does not. The study's contribution is the operationalization of the cybersecurity efficacy construct into two components: knowledge and skills.
+Keywords: Protection Motivation Theory; Cyberfraud; e-Services
+
+Marta F. Arroyabe, Carlos F.A. Arranz, Ignacio Fernandez De Arroyabe, Juan Carlos Fernandez de Arroyabe,
+Revealing the realities of cybercrime in small and medium enterprises: Understanding fear and taxonomic perspectives,
+Computers & Security,
+Volume 141,
+2024,
+103826,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2024.103826.
+(https://www.sciencedirect.com/science/article/pii/S0167404824001275)
+Abstract: This paper investigates cybercrime in Small and Medium Enterprises (SMEs) using Cyberspace Theory as a theoretical framework for a comprehensive analysis. Cyberspace Theory enables a thorough examination of cybercrime in SMEs, covering motives and consequences of cyber incidents, and identifying existing gaps. The study also delves into SMEs' perception of cybercrime fear, interpreting fear as their concern for cybercrime risk and its potential consequences. Drawing from a robust European Union database comprising 12,863 SMEs across member countries, our research contributes by establishing a taxonomy based on SMEs' perceptions of cybercrime fear. Understanding SMEs' views on cybercrime is crucial for enhancing cybersecurity measures and comprehending the broader economic and social implications of cybercrime.
+Keywords: Cybercrime; SMEs; Cyberspace Theory; Fear; Taxonomy
+
+Attiya Khan, Muhammad Rizwan, Ovidiu Bagdasar, Abdulatif Alabdulatif, Sulaiman Alamro, Abdullah Alnajim,
+Deep Learning-Driven Anomaly Detection for IoMT-Based Smart Healthcare Systems,
+CMES - Computer Modeling in Engineering and Sciences,
+Volume 141, Issue 3,
+2024,
+Pages 2121-2141,
+ISSN 1526-1492,
+https://doi.org/10.32604/cmes.2024.054380.
+(https://www.sciencedirect.com/science/article/pii/S152614922400300X)
+Abstract: The Internet of Medical Things (IoMT) is an emerging technology that combines the Internet of Things (IoT) into the healthcare sector, which brings remarkable benefits to facilitate remote patient monitoring and reduce treatment costs. As IoMT devices become more scalable, Smart Healthcare Systems (SHS) have become increasingly vulnerable to cyberattacks. Intrusion Detection Systems (IDS) play a crucial role in maintaining network security. An IDS monitors systems or networks for suspicious activities or potential threats, safeguarding internal networks. This paper presents the development of an IDS based on deep learning techniques utilizing benchmark datasets. We propose a multilayer perceptron-based framework for intrusion detection within the smart healthcare domain. The primary objective of our work is to protect smart healthcare devices and networks from malicious attacks and security risks. We employ the NSL-KDD and UNSW-NB15 intrusion detection datasets to evaluate our proposed security framework. The proposed framework achieved an accuracy of 95.0674%, surpassing that of comparable deep learning models in smart healthcare while also reducing the false positive rate. Experimental results indicate the feasibility of using a multilayer perceptron, achieving superior performance against cybersecurity threats in the smart healthcare domain.
+Keywords: Anomaly detection; deep learning; Internet of Things (IoT); health care
+
+Sefora Tunc, Angelica M. Tinga, Monique Tabak, Femke Nijboer,
+Co-designing a solution against late-life loneliness with older adults through journalistic research in a newspaper,
+Design Studies,
+Volume 97,
+2025,
+101302,
+ISSN 0142-694X,
+https://doi.org/10.1016/j.destud.2025.101302.
+(https://www.sciencedirect.com/science/article/pii/S0142694X25000146)
+Abstract: This paper presents a comprehensive reference for an innovative low-contact co-design approach, aimed at mitigating sample bias commonly found in traditional co-design workshops for eHealth technologies. By partnering with a regional newspaper (134 000 readers), we engaged the broader public in the co-design process, to tackle the issue of late-life loneliness. We employed co-design fiction, dilemma-driven, and empathic design methods, integrating these within journalistic content to prompt the reader responses. This initiative attracted 77 responses, including 34 from older adults (65+ years), 27 of whom shared personal experiences with loneliness. Our findings highlight the potential of low-contact, co-design via newspapers to foster inclusive participation, overcoming the limitations of conventional workshops, and enabling engagement with a more representative population sample.
+Keywords: design methods; inclusive design; collaborative design; participatory design; eHealth
+
+Saowakhon Nookhao, Supaporn Kiattisin, Vipa Thananant,
+The role of technology readiness motivators, positive and negative impact toward smart farming technology adoption: Insight from Thai farmers,
+International Journal of Information Management Data Insights,
+Volume 5, Issue 2,
+2025,
+100380,
+ISSN 2667-0968,
+https://doi.org/10.1016/j.jjimei.2025.100380.
+(https://www.sciencedirect.com/science/article/pii/S2667096825000618)
+Abstract: Smart farming technology (SFT) supports agriculture 4.0, driving the achievement of sustainable development goals to ensure food security while combating climate change. This study examines the role of motivators and its direct and indirect impacts on SFT acceptance in Thailand. Data were collected from 400 Thai farmers using a questionnaire and analyzes by Structural Equation Model. The study found that farmers with positive attitudes and an innovative mindset are more likely to accept SFT, with an indirect influence through perceived ease of use and perceived usefulness, which act as mediating variables. In terms of direct influence, perceived usefulness has the highest positive direct influence, while perceived cost has the highest negative direct influence on the adoption of SFT by Thai farmers. The results will be beneficial for government agencies and relevant organizations involved in the development of sustainable smart agriculture, particularly for developing countries with agricultural contexts similar to Thailand.
+Keywords: Precision agriculture; Sustainable development; Smart farming; Technology readiness; Technology acceptance
+
+Monica Therese Whitty, Amin Sakzad,
+The evolution of investment cyber scams: vulnerability and victim blaming in the cryptocurrency era,
+Computers & Security,
+Volume 168,
+2026,
+104950,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2026.104950.
+(https://www.sciencedirect.com/science/article/pii/S0167404826001264)
+Abstract: Investment cyber scams are an increasingly significant cybersecurity threat, which remains insufficiently understood. Drawing on a nationally representative sample of Australian adults (n = 2019), this study explored the prevalence, evolution, and predictors of investment cyber scam victimisation between 2015 and 2025. Over the past decade, 2.6% (approximately 550, 000) of Australian adults reported falling victim to such scams, a figure surpassing official reports and indicating underreporting. These findings likely reflect trends in other nations. The research considered the Digital Divide theory (which refers to disparities between individuals and groups’ access and effective use of digital technologies) as a possible explanation for scam vulnerability. Contrary to expectations, greater cryptocurrency knowledge and investment experience were linked to higher risk, with men more likely to be victims. This suggests that expertise may create an illusion of invulnerability, rather than protect against scams. Exposure and optimism bias are, therefore, more important predictors. The study also tracked changes in scam tactics over time, noting the rise of cryptocurrency-based scams, platform-embedded frauds, and hybrid relational scams that combine investment opportunities with relationship-building tactics. Patterns of victimisation aligned with major cryptocurrency market boom-bust cycles, highlighting how technological and economic shifts create recurring windows of opportunity for cybercriminals. Analysis of victim attributions revealed that participants most blamed themselves and the appearance of legitimacy and trust as central to their victimisation, rather than the criminal or bad luck. These findings emphasise the need for cybersecurity responses that move beyond awareness campaigns toward exposure-aware, behaviourally informed, and platform-level interventions.
+Keywords: Investment cyber scams; Relational cybercrimes; Cryptocurrency scams; Digital Divide theory; Cryptocurrency market; Victim attributions; Self-blame; Routine activities theory; Optimism bias; Underreporting
+
+Matúš Madleňák, Samuel Hubočan,
+Phishing 2.0: Human Ability to Detect AI-Generated Content,
+Transportation Research Procedia,
+Volume 93,
+2026,
+Pages 1125-1132,
+ISSN 2352-1465,
+https://doi.org/10.1016/j.trpro.2025.12.051.
+(https://www.sciencedirect.com/science/article/pii/S235214652500938X)
+Abstract: Developments of artificial intelligence (AI) have significantly impacted cybersecurity and helped innovate various types of cyberattacks, including phishing. Traditional phishing attacks have evolved into a new phenomenon called Phishing 2.0, which uses AI to generate persuasive and personalised content, making it harder to differentiate from legitimate messages. This article focuses on the ability of humans to detect AI-generated content, which is a key component of Phishing 2.0. Through a 12-question survey that included examples of different types of media (human portraits, emails, SMS messages, and fictitious company logos), we analysed respondents’ ability to detect AI-generated content versus human-generated content. The survey was conducted among selected persons involved in critical infrastructure security, transport security, crisis management, and security management. The survey results show that although respondents were able to correctly detect AI-generated content in the vast majority of cases, success rates varied across media types. This paper highlights the need to improve users’ ability to detect AI-generated content, which would reduce the risk of phishing 2.0 attacks being successful.
+Keywords: Phishing; Phishing 2.0; Artificial intelligence; AI-Generated Content; Human Detection Ability; Cybersecurity
+
+Liliana Ribeiro, Inês Sousa Guedes, Carla Sofia Cardoso,
+Which factors predict susceptibility to phishing? An empirical study,
+Computers & Security,
+Volume 136,
+2024,
+103558,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103558.
+(https://www.sciencedirect.com/science/article/pii/S0167404823004686)
+Abstract: Phishing is a cybercrime in active growth that victimizes a large number of individuals and organizations. To explore which individual and contextual factors predict phishing susceptibility, an online survey was developed, and participants were invited to participate through institutional email from the University of Porto and social networks. The total sample was constituted of 449 individuals. Results showed that subjects that perceive to have phishing detection self-efficacy and those that have greater use of services in Internet routine activities were more susceptible to phishing. Technology competencies and other individual variables do not predict phishing susceptibility in our sample. Furthermore, the majority of factors (individual and contextual) tested do not predict phishing susceptibility. So, more studies are needed to understand which factors influence this susceptibility, and regarding that how individuals can protect themselves. Finally, potential applications of this research include replication in other countries/contexts, and/or the application of the survey together with other innovative tools.
+Keywords: Phishing; Susceptibility; Self-efficacy; Detection; Online activities
+
+Luigi Gallo, Danilo Gentile, Saverio Ruggiero, Alessio Botta, Giorgio Ventre,
+The human factor in phishing: Collecting and analyzing user behavior when reading emails,
+Computers & Security,
+Volume 139,
+2024,
+103671,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103671.
+(https://www.sciencedirect.com/science/article/pii/S0167404823005813)
+Abstract: Phishing emails are constantly increasing their sophistication, and typical countermeasures struggle at addressing them. Attackers target our cognitive vulnerabilities with a varied set of techniques, and each of us, not trained enough or simply in the wrong moment, can be deceived and put an entire organization in trouble. To date, no study has evaluated the behavior of users when confronted with phishing emails characterized by a diverse set of features and attack strategies. We created a system called Spamley from these observations, which has the main aim of collecting and sharing data regarding such user behavior. Spamley is also meant to disseminate awareness among users. To reach these goals, we firstly analyzed the wide scientific literature on phishing. Our analysis shows that the focus of studies on phishing has more and more shifted from technical to human-oriented aspects. Building on this analysis we designed, implemented, and deployed a system comprising a web application to test user awareness about phishing, featuring a survey to identify the most interesting characteristics of users, and fueled by a large and varied set of test emails engineered to solicit the several possible cognitive vulnerabilities we all have. We describe in details the design and implementation choices, the lessons we learned, and the way we filled the gap in the available related work. Finally, we use real data from our first 500 users to show how data collected can be used for several important analyses, including which characteristics of the emails are more relevant for which cognitive vulnerability of specific groups of users. Results obtained can guide the development of novel email clients as well as tailored training programmes. Data collected is available to the scientific community for conducting further studies on the important and still unsolved issue of email phishing.
+Keywords: Cybersecurity; Phishing email; Social engineering; Cognitive vulnerability; Security awareness; Human factor
+
+Fariza Rashid, Ben Doyle, Soyeon Caren Han, Suranga Seneviratne,
+Phishing URL detection generalisation using Unsupervised Domain Adaptation,
+Computer Networks,
+Volume 245,
+2024,
+110398,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2024.110398.
+(https://www.sciencedirect.com/science/article/pii/S1389128624002305)
+Abstract: Phishing attacks are a prevailing problem in cybersecurity. In many data breaches, the initial entry can be traced back to phishing. URL-based phishing detection is one of the many ways of phishing attempt detection where solely the properties of the URLs are used to decide whether a given URL is phishing or not. While there are multiple existing works that use machine learning and deep learning to detect phishing URLs, in this paper, we show that such methods lack generalisation (i.e., they work effectively only when the test sets are split from the same training dataset). This is a significant issue since the vast majority of phishing attempts are short-lived and use freshly created domain names. Also, many network vantage points and middleboxes record URLs in slightly different formats and as such, URL data collected at various companies may be different. To address this, we propose an Unsupervised Domain Adaptation-based framework to increase the model transferability between datasets. We evaluate our approach using three datasets and show that the increase in cross-dataset F1 score performance is 0.06 on average and in some cases approximately as high as 0.2.
+Keywords: Phishing detection; Unsupervised domain adaptation; URL classification
+
+Quang N.M.,
+A method for measuring women climate vulnerability: a case study in Vietnam’s Mekong Delta,
+International Journal of Climate Change Strategies and Management,
+Volume 14, Issue 2,
+2022,
+Pages 101-124,
+ISSN 1756-8692,
+https://doi.org/10.1108/IJCCSM-05-2021-0047.
+(https://www.sciencedirect.com/science/article/pii/S1756869222000242)
+Abstract: Purpose
+Across societies, gendered climate response decisions remain top-down and have limited progress because the influenced risk dynamics and their interrelations are not adequately understood. This study aims to address this gap by proposing an interdisciplinary innovative method, called women climate vulnerability (WCV) index, for measuring and comparing a diverse range of risks that threaten to undermine the adaptive capacity and resilience of rural women.
+Design/methodology/approach
+This paper builds on the literature to identify 12 risk categories across physical, economic and political sectors that affect rural women. These categories and attendant 51 risk indicators form the WCV index. A case study in Ben Tre Province (Vietnam) was used to demonstrate the application of the WCV methodology to rural contexts. The authors combined empirical, survey and secondary data from different sources to form data on the indicators. Structured expert judgment was used to address data gaps. Empirical and expert data were combined using a few weighting steps and a comprehensive coding system was developed to ensure objective evaluation.
+Findings
+The WCV assessment results reveal a reasonably worrisome picture of women’s vulnerability in Ben Tre as top highest-likelihood and deepest-impact risks predominate in physical and economic risk sectors. Stability, human security and governance categories have lowest scores, demonstrating a fairly politically favourable condition in the province. The medium risk scores captured in land and infrastructure categories reveal promising determinants of the adaptation of women in this rural province. The results demonstrate the usefulness of the WCV index in collecting bottom-up data, evaluating a wide variety of risks that rural women face and pinpointing priority areas that need to be addressed.
+Originality/value
+The WCV is systematic, customisable and localised. It combines field research and empirical data through structured expert judgment, thus enables researchers to fill data gaps and to do evidence-based assessment about diverse risk vulnerabilities. By doing so, the WCV index gives critical insights into the challenges that rural women face. This enables local governments to better understand cross-sectoral risks, pinpoint priority areas of action and timely channel funding and policy resources to support women where they need it most.
+Keywords: Women climate vulnerability; Climate risk assessment; Mekong Delta; Gender inequality; Women adaptive capacity; Climate adaptation
+
+Sunil Chaudhary, Vasileios Gkioulos, Sokratis Katsikas,
+A quest for research and knowledge gaps in cybersecurity awareness for small and medium-sized enterprises,
+Computer Science Review,
+Volume 50,
+2023,
+100592,
+ISSN 1574-0137,
+https://doi.org/10.1016/j.cosrev.2023.100592.
+(https://www.sciencedirect.com/science/article/pii/S157401372300059X)
+Abstract: The proliferation of information and communication technologies in enterprises enables them to develop new business models and enhance their operational and commercial activities. Nevertheless, this practice also introduces new cybersecurity risks and vulnerabilities. This may not be an issue for large organizations with the resources and mature cybersecurity programs in place; the situation with small and medium-sized enterprises (SMEs) is different since they often lack the resources, expertise, and incentives to prioritize cybersecurity. In such cases, cybersecurity awareness can be a critical component of cyberdefense. However, research studies dealing with cybersecurity awareness or related domains exclusively for SMEs are rare, indicating a pressing need for research addressing the cybersecurity awareness requirements of SMEs. Prior to that, though, it is crucial to identify which aspects of cybersecurity awareness require further research in order to adapt or conform to the needs of SMEs. In this study, we conducted a systematic literature review that focused on cybersecurity awareness, prioritizing those performed with a particular focus on SMEs. The study seeks to analyze and evaluate such studies primarily to determine knowledge and research gaps in the cybersecurity awareness field for SMEs, thus providing a direction for future research.
+Keywords: Cybersecurity awareness; Small and medium-sized enterprises; Systematic literature review; Research and knowledge gaps
+
+Tatyana Stojnic, A.S.M. Kayes, Wenny Rahayu, Mohammad Jabed Morshed Chowdhury,
+A comprehensive literature review of cyber threats and vulnerabilities in IoT-driven satellite networks: Research challenges and future directions,
+Computer Networks,
+Volume 272,
+2025,
+111678,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2025.111678.
+(https://www.sciencedirect.com/science/article/pii/S1389128625006450)
+Abstract: Satellite communications play an increasingly important role in a number of different industries with the rise of the Internet of Things (IoT). IoT-driven satellite (‘IoT-Satellite’ in short) networks have a number of vulnerabilities that can make them targets of common cyber attacks such as jamming and spoofing. These attacks can potentially be highly disruptive to the services they support. This paper presents a comprehensive survey of cyber threats and vulnerabilities with a focus on application areas in IoT-Satellite networks. Cyber threats include spoofing, jamming, malware and denial-of-service (DoS) attacks. Vulnerabilities in IoT-Driven satellite include deficits in encryption, access control and vulnerabilities in commercial off-the-shelf (COTS) parts. Subsequently, proposed in-depth solutions are also discussed in this paper. Proposed solutions include zero-trust security, software-defined networking, dynamic and context-based access control, blockchain and artificial intelligence (AI) approaches. While there are limited surveys specifically addressing IoT-driven satellite networks, we identify relevant studies and compare them with our work. Based on these findings we describe open research issues and potential future areas of research. The study suggests that further research is needed to develop a security framework for IoT-driven satellite networks, addressing prevalent cyber attacks and mitigating strategies.
+Keywords: Satellite communications; Space security; Cyber threats; Cyber attacks; Vulnerabilities; Internet of Things (IoT); IoT-Satellite networks
+
+Sergio Elías Uribe-Sierra, Andrea Bianchetto, Alejandra Toscana-Aparicio,
+Open-pit mining and latent rural depopulation and corporate energy transition,
+The Extractive Industries and Society,
+Volume 27,
+2026,
+101967,
+ISSN 2214-790X,
+https://doi.org/10.1016/j.exis.2026.101967.
+(https://www.sciencedirect.com/science/article/pii/S2214790X26001164)
+Abstract: Corporate energy transition implies expansion of open-pit mining projects to obtain critical minerals in countries of the Global South, which increases biophysical and social risks in diverse rural territories. This causes demographic declines which are verifiable in population censuses or the configuration of scenarios prone to future depopulation in what is called latent rural depopulation. The objective was to analyze the local narratives of the advance of open-pit mining in a territory and the propensity to abandon it. A qualitative and prospective method was used in three locations in Chile where mining projects have not materialized: Dominga, Vizcachitas and Módulo Penco. Results show narratives of mining threats to social, economic and environmental viability and the continuity of local livelihoods. Concerns arise about air, soil and water contamination, the complication of the water crisis and impacts on livelihood activities such as fishing and agriculture. There are also concerns about the arrival of foreign workers, associated with the disruption of social fabric, security concerns, and the cost of living. These elements result in scenarios where people consider the possibility of migrating. The groups most likely to migrate are young people and middle-class families, while older adults and vulnerable people face greater difficulties in relocating. Therefore, latent rural depopulation is a crucial concept to study the contrasts between "green growth" and the realities in the extraction localities, evidencing limitations in the decarbonization strategy and the need to build socio-ecologically fairer transitions for local populations.
+Keywords: Latent rural depopulation; Critical minerals; Open-pit mining; Extractivism; Corporate energy transition; Local narratives; Socio-environmental risks
+
+Nii Barnor Jonathan Barnor, Eric Ansong, Sheena Lovia Boateng,
+Cybercrime and socioeconomic realities: Perpetrators’ perspectives from Ghana,
+Journal of Economic Criminology,
+Volume 11,
+2026,
+100205,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2025.100205.
+(https://www.sciencedirect.com/science/article/pii/S2949791425000818)
+Abstract: This study, grounded in Rational Choice Theory, explores the strategies and decision-making processes of online romance fraud perpetrators in Ghana. Using a qualitative approach, thirteen individuals involved in such fraud were interviewed through purposive and snowball sampling. Data were analysed using Miles and Huberman’s transcendental realism. Findings reveal that perpetrators use deceptive online personas, emotional manipulation, and victims as intermediaries in broader cybercrimes like e-commerce fraud, identity theft, and credit card fraud. Their actions reflect rational evaluations of risk and reward, shaped by socio-economic factors such as poverty, unemployment, and lack of education. The study underscores the need for targeted policy interventions and offers rare insights from the perpetrators’ perspective in a developing country context.
+Keywords: Romance Fraud; E-commerce fraud; Identity theft; Credit card fraud; Perpetrators
+
+Khulud Salem Alshudukhi, Sijjad Ali, Mamoona Humayun, Omar Alruwaili,
+Next-Generation Lightweight Explainable AI for Cybersecurity: A Review on Transparency and Real-Time Threat Mitigation,
+CMES - Computer Modeling in Engineering and Sciences,
+Volume 145, Issue 3,
+2025,
+Pages 3029-3085,
+ISSN 1526-1492,
+https://doi.org/10.32604/cmes.2025.073705.
+(https://www.sciencedirect.com/science/article/pii/S1526149225004321)
+Abstract: Problem: The integration of Artificial Intelligence (AI) into cybersecurity, while enhancing threat detection, is hampered by the “black box” nature of complex models, eroding trust, accountability, and regulatory compliance. Explainable AI (XAI) aims to resolve this opacity but introduces a critical new vulnerability: the adversarial exploitation of model explanations themselves. Gap: Current research lacks a comprehensive synthesis of this dual role of XAI in cybersecurity—as both a tool for transparency and a potential attack vector. There is a pressing need to systematically analyze the trade-offs between interpretability and security, evaluate defense mechanisms, and outline a path for developing robust, next-generation XAI frameworks. Solution: This review provides a systematic examination of XAI techniques (e.g., SHAP, LIME, Grad-CAM) and their applications in intrusion detection, malware analysis, and fraud prevention. It critically evaluates the security risks posed by XAI, including model inversion and explanation-guided evasion attacks, and assesses corresponding defense strategies such as adversarially robust training, differential privacy, and secure-XAI deployment patterns. Contribution: The primary contributions of this work are: (1) a comparative analysis of XAI methods tailored for cybersecurity contexts; (2) an identification of the critical trade-off between model interpretability and security robustness; (3) a synthesis of defense mechanisms to mitigate XAI-specific vulnerabilities; and (4) a forward-looking perspective proposing future research directions, including quantum-safe XAI, hybrid neuro-symbolic models, and the integration of XAI into Zero Trust Architectures. This review serves as a foundational resource for developing transparent, trustworthy, and resilient AI-driven cybersecurity systems.
+Keywords: Explainable AI (XAI); cybersecurity; adversarial robustness; privacy-preserving techniques; regulatory compliance; zero trust architecture
+
+Yunxiao Zhang, Pasquale Malacaria, George Loukas, Emmanouil Panaousis,
+CROSS: A framework for cyber risk optimisation in smart homes,
+Computers & Security,
+Volume 130,
+2023,
+103250,
+ISSN 0167-4048,
+https://doi.org/10.1016/j.cose.2023.103250.
+(https://www.sciencedirect.com/science/article/pii/S0167404823001608)
+Abstract: This work introduces a decision support framework, called Cyber Risk Optimiser for Smart homeS (CROSS), which advises both smart home users and smart home service providers on how to select an optimal portfolio of cyber security controls to counteract cyber attacks in a smart home including traditional cyber attacks and adversarial machine learning attacks. CROSS is based on a multi-objective bi-level two-stage optimisation. In stage-one optimisation, the problem is modelled as a multi-leader-follower game that considers both security and economic objectives, where the provider selects a security portfolio to protect both itself and its users, while rational attackers target the weakest path. Stage-two optimisation is a Stackelberg security game that focuses on additional user security controls under the remit of smart home users. While CROSS can potentially be applied to other similar use cases, in this paper, our aim is to address threats against artificial intelligence (AI) applications as the use of AI in smart Internet of Things (IoT) devices introduces new cyber threats to home environments. Specifically, we have implemented and assessed CROSS in a smart heating use case in a prototypical AI-enabled IoT environment that combines characteristics and vulnerabilities currently present on existing commercial off-the-shelf (COTS) devices, demonstrating the selection of optimal decisions.
+Keywords: Smart home security; Mathematical optimisation; Security controls; IoT; Artificial intelligence
+
+Suaad Alarifi, Elham Al Qahtani,
+Cybersecurity in context: Perceptions, behaviors, and lived experiences in Saudi Arabia,
+Journal of Economic Criminology,
+Volume 12,
+2026,
+100217,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2026.100217.
+(https://www.sciencedirect.com/science/article/pii/S2949791426000126)
+Abstract: Saudi Arabia is currently experiencing rapid technological, social, and economic transformation associated with its ongoing digitalization efforts. Protecting individuals’ valuable data is therefore essential for ensuring safe digital progress. Cyberattacks, particularly those based on social engineering, are often shaped by local context and culture in order to exploit trust. This emphasizes the need for culturally aware cybersecurity research, particularly in highly collectivist societies like the Saudis, where ongoing changes require evidence-based guidance to ensure safe and effective progress. Understanding the behaviors, perceptions, and concerns of individuals, as well as sources of cybersecurity advice is essential. This study involved in-depth face-to-face interviews with 33 Saudis and analyzed 12 real-life phishing experiences using a narrative inquiry approach. Participants showed various levels of security vigilance; most recognized common threats like viruses but lacked understanding of more advanced practices such as multi-factor authentication. We found that some risky behaviors were common, such as sharing passwords; participants expressed frustration and difficulty remembering passwords; the decision to share was often driven by convenience and priorities. From the narrative, we identified cultural factors such as avoiding reporting incidents, possibly due to shame, social pressure, or a lack of trust, which must be considered when designing effective, localized cybersecurity strategies.
+Keywords: Cybersecurity perceptions; Qualitative interviews; Culture and cybersecurity; Security behaviors
+
+Semi Yulianto, Benfano Soewito, Ford Lumban Gaol, Aditya Kurniawan,
+Enhancing cybersecurity resilience through advanced red-teaming exercises and MITRE ATT&CK framework integration: A paradigm shift in cybersecurity assessment,
+Cyber Security and Applications,
+Volume 3,
+2025,
+100077,
+ISSN 2772-9184,
+https://doi.org/10.1016/j.csa.2024.100077.
+(https://www.sciencedirect.com/science/article/pii/S2772918424000432)
+Abstract: As cybersecurity threats evolve alarmingly, conventional defense strategies are becoming increasingly ineffective. In response to this urgent challenge, our study presents a transformative approach to red-teaming exercises by integrating the MITRE ATT&CK framework. This innovative integration leverages real-world attacker tactics and behaviors to create highly realistic scenarios that rigorously test defenses and uncover previously unidentified vulnerabilities. Our comprehensive evaluation demonstrates a significant enhancement in the realism and effectiveness of red-teaming, leading to improved vulnerability identification and the generation of actionable insights for proactive remediation. This study uniquely contributes by providing a structured, data-driven methodology that aligns current defenses with emerging threat tactics and promotes continuous improvement in cybersecurity resilience. Such advancements are essential for organizations seeking to stay ahead of attackers and maintain robust cyber defenses in dynamic threat environments. The significance of this study lies in offering a structured approach to strengthen cybersecurity resilience against evolving threats and providing a model for continual defense enhancement. Future research should investigate the impact of this integration on long-term cybersecurity strategies.
+Keywords: Cybersecurity; Cyber resilience; Red-teaming exercises; MITRE ATT&CK framework; Continuous defense improvement
+
+Emma Mouncey, Simona Ciobotaru,
+Phishing scams on social media: An evaluation of cyber awareness education on impact and effectiveness,
+Journal of Economic Criminology,
+Volume 7,
+2025,
+100125,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2025.100125.
+(https://www.sciencedirect.com/science/article/pii/S2949791425000016)
+Abstract: The threat of phishing scams is rising, with increasingly deceptive techniques targeting social media platforms such as Instagram. Many users remain unaware of these risks, leaving them vulnerable. However, little research explores the impact of phishing education on social media, particularly Instagram. This study surveyed 73 Instagram users regarding their awareness of phishing scams and anti-phishing education. Responses were analysed using descriptive statistics, linear regression, and content analysis to assess the perceived usefulness of phishing education and factors influencing engagement. Results indicate that phishing education enhances digital literacy, which users find valuable for their Instagram safety. Those who had completed training reported it as beneficial, regardless of the time since training. However, barriers such as time constraints and perceptions that training is boring or irrelevant were noted. The study discusses potential implications, including compulsory training and the use of digital nudges and micro-training to increase user awareness and engagement.
+Keywords: Phishing; Digital literacy; Education; Instagram; Social media; User centered survey
+
+Ke Yin,
+Dissecting the Success Factors of Telecom Fraud Deterrence:,
+International Journal of Digital Crime and Forensics,
+Volume 17, Issue 1,
+2025,
+,
+ISSN 1941-6210,
+https://doi.org/10.4018/IJDCF.391904.
+(https://www.sciencedirect.com/science/article/pii/S1941621025000039)
+Abstract: ABSTRACT
+With the rising prevalence of telecom fraud, identifying key factors influencing deterrence has become essential for enhancing anti-fraud strategies. This study adopts a victim-centered approach and examines 35 representative cases using a triadic “actor–environment–interaction” framework. Applying Necessary Condition Analysis and fuzzy-set Qualitative Comparative Analysis, it uncovers multiple configurations associated with successful deterrence. Results indicate that deterrence effectiveness does not rely on a single condition but emerges from complex causal combinations. Intervener professionalism and timely response are central in several pathways, while factors like case complexity and victim susceptibility also shape outcomes under certain conditions. Grounded in Complex Adaptive Systems theory, the study highlights the dynamic, non-linear nature of fraud deterrence and provides evidence-based recommendations for precision-oriented intervention strategies.
+Keywords: Telecom Fraud; Deterrence Effectiveness; Complex Adaptive Systems; Anti-Fraud Intervention; Configurational Analysis
+
+Hamed Taherdoost,
+A Critical Review on Cybersecurity Awareness Frameworks and Training Models,
+Procedia Computer Science,
+Volume 235,
+2024,
+Pages 1649-1663,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2024.04.156.
+(https://www.sciencedirect.com/science/article/pii/S1877050924008329)
+Abstract: Due to its inherent weaknesses, protecting data and maintaining its integrity is crucial in the changing world of cybersecurity. This evaluation employs a quantitative methodology to evaluate several cybersecurity awareness and training approaches to illuminate their efficacy in lowering costs and security incidents for a company while enhancing cyber resilience and security posture. Our thorough research, which is supported by actual evidence, emphasizes the real advantages of clear cybersecurity awareness and training activities. These measures enable businesses to drastically reduce security incidents and realize verifiable cost reductions. Additionally, these initiatives act as accelerators for improving overall cyber resilience, therefore bolstering an organization’s security posture. This in-depth analysis offers a data-driven perspective on these models’ respective capabilities and highlights the critical role that strategic cybersecurity education and awareness play in defending against a constantly changing threat environment.
+Keywords: Cybersecurity; Awareness; Frameworks; Education; Training; SecurityLifecycle
+
+Rawan A. Alsharida, Mostafa Al-Emran, Mohammed A. Al-Sharafi,
+Factors driving cybersecurity behavior in virtual reality: Evidence from SEM-ANN approach,
+Technology in Society,
+Volume 86,
+2026,
+103317,
+ISSN 0160-791X,
+https://doi.org/10.1016/j.techsoc.2026.103317.
+(https://www.sciencedirect.com/science/article/pii/S0160791X26001065)
+Abstract: Despite the growing adoption of virtual reality (VR) in education, health, and gaming, empirical research on users’ cybersecurity behaviors remains scarce, leaving a critical gap in understanding how threat perceptions and individual propensities shape protective actions in these immersive spaces. This study aims to address this void by extending the Technology Threat Avoidance Theory (TTAT) with privacy concerns and perceived awareness to examine the determinants of cybersecurity behavior among VR users. Data were collected from 297 VR users and analyzed using a hybrid partial least squares-structural equation modeling (PLS-SEM) and artificial neural network (ANN) approach. The PLS-SEM results confirmed the impact of perceived severity, perceived vulnerability, distrust propensity, and risk propensity on perceived threats. Privacy concerns, perceived awareness, and perceived threats were found to significantly affect cybersecurity behavior. The ANN analysis ranked perceived threats as the most influential factor affecting cybersecurity behavior, with a normalized importance of 100%. By refining TTAT for VR contexts, this research provides theoretical advancements and practical guidance for various stakeholders to enhance user trust, reduce vulnerabilities, and promote safer adoption of immersive technologies.
+Keywords: Cybersecurity behavior; Virtual reality; TTAT; Privacy concerns; Awareness; SEM-ANN
+
+Mark Button, Vasileios Karagiannopoulos, David Shepherd, Annie Kirby, Julak Lee, Joon Bae Suh, Jeyong Jung, Chol Soo Koh,
+Practitioner perspectives on what works in preventing fraud against older adults,
+Journal of Economic Criminology,
+Volume 12,
+2026,
+100213,
+ISSN 2949-7914,
+https://doi.org/10.1016/j.jeconc.2026.100213.
+(https://www.sciencedirect.com/science/article/pii/S2949791426000084)
+Abstract: Fraud is one of the most common crimes experienced by older adults in the UK and compared to younger generations, has disproportionate impact. It is becoming an increasingly critical public policy issue. However, there has been very little research evaluating what works in fraud prevention. This paper provides a unique insight into what works in preventing scams against the elderly population. Using both interviews (n = 17) and a survey (n = 334) to collect the perceptions of experts, the research rates the effectiveness of prevention methods organised into a taxonomy of four strategic themes: digital technology interventions, education, third-party control, and partnerships. Based on the experts’ perceptions, the most effective methods are digital technologies that block scam communications, interventions by trained bank and care professionals, high specificity education, and coordinated partnerships to deliver prevention strategies. As well as actionable insights, the paper offers recommendations for further research.
+Keywords: Fraud; Prevention; Older adults; What works
+
+Kosmas Pipyros, Sotiroula Liasidou,
+A new cybersecurity risk assessment framework for the hospitality industry: techniques and methods for enhanced data protection and threat mitigation,
+Worldwide Hospitality and Tourism Themes,
+Volume 17, Issue 1,
+2025,
+Pages 48-61,
+ISSN 1755-4217,
+https://doi.org/10.1108/WHATT-12-2024-0296.
+(https://www.sciencedirect.com/science/article/pii/S1755421725000145)
+Abstract: Purpose
+The purpose of this research is to emphasize the importance of cybersecurity in the hospitality industry and to propose a particular cybersecurity framework of best practices and techniques to mitigate vulnerabilities and prevent cyberattacks in hotels.
+Design/methodology/approach
+Exploratory research was conducted through semi-structured interviews with hotel managers. The interview content enables the retrieval of real-case cybersecurity incidents, identifies hotels’ vulnerabilities and suggests a new methodological approach to conduct risk assessment in the hospitality industry to mitigate threats and ensure cybersecurity and data protection.
+Findings
+Research results show that hotels need to prioritize cybersecurity and limit cyber threats. To achieve this, hotels must develop effective risk assessment methods and mechanisms followed by implementing the necessary technical and organizational measures to mitigate threats and vulnerabilities, prevent malicious cyberattacks and ensure information security.
+Originality/value
+This research highlights a new methodological approach to perform effective risk assessment in the hospitality industry as well as a framework of cybersecurity methods and techniques to implement effective controls and mitigate cybersecurity risks.
+Keywords: Hotels’ vulnerabilities; Cybersecurity; Risk-assessment; Semi-structured interviews
+
+Rawan Alraddadi, Mohammad Alshayeb, Sajjad Mahmood, Mahmood Niazi,
+Enhancing cybersecurity in smart and cognitive cities: A systematic mapping of AI-based techniques,
+Array,
+Volume 28,
+2025,
+100606,
+ISSN 2590-0056,
+https://doi.org/10.1016/j.array.2025.100606.
+(https://www.sciencedirect.com/science/article/pii/S2590005625002334)
+Abstract: The rapid development of smart and cognitive cities has led to significant advancements in urban technology, but also introduced new cybersecurity challenges. This issue is aggravated in cognitive cities, where citizens act not only as service recipients but also as active data generators, heightening the need for human-centric security frameworks. This review examines the application of AI-based techniques to enhance cybersecurity, with a particular focus on human-centric concerns in smart and cognitive urban environments. We conducted a systematic mapping study and identified 173 studies on AI-based threat detection techniques, where qualitative data was collected and analyzed. These studies were analyzed and categorized according to the Cyber Security Body of Knowledge (CyBOK) framework. The findings reveal that while network security is the most extensively studied area in the CyBOK, critical domains such as human factors remain underexplored. We observed that most AI-based techniques concentrate on the detection phase, often using supervised learning, while only a minority incorporate identification, protection, or response phases. AI-driven techniques are often combined with approaches such as federated learning and blockchain, which are pivotal for safeguarding citizen data; however, challenges persist in balancing privacy-preserving methods and detection performance. This review provides valuable insights into AI-driven cybersecurity techniques. It provides a novel CyBOK-based mapping of threats, while also identifying opportunities for future research, including the development of real-world datasets tailored to cognitive cities and the refinement of human-centric solutions. These contributions offer a foundation for researchers, practitioners, and policymakers to enhance the security of smart and cognitive cities.
+Keywords: Smart cities; Cognitive cities; Cybersecurity; AI; Privacy-preserving; Systematic review
