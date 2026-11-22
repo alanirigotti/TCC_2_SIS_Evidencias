@@ -18,16 +18,13 @@ Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de 
 
 | Caminho | Conteúdo |
 |---|---|
-| `03. Revisão Bibliográfica/relatório tcc II e strings de busca.xlsx` | Diário da pesquisa, strings de busca, filtros e lista dos 60 títulos priorizados (aba `Artigos SAT`) |
-| `03. Revisão Bibliográfica/Dados Brutos/` | Exportações das bases (IEEE Xplore, Web of Science, ScienceDirect) por eixo |
-| `03. Revisão Bibliográfica/Código R Dados Brutos/` | Scripts R de consolidação (`código/`), entradas compactadas (`dados brutos/`) e bases consolidadas (`saída/`) |
-| `03. Revisão Bibliográfica/SAT/` | Prompts, planilhas de classificação por eixo e bases com países usadas no R |
-| `03. Revisão Bibliográfica/Fichamento/` | Tabelas comparativas dos estudos |
-| `03. Revisão Bibliográfica/Prisma Flow Diagram/` | Fluxogramas PRISMA 2020 por eixo (DOCX e PDF) e rascunhos do fluxo consolidado |
-| `03. Revisão Bibliográfica/Arquivados/` | Exportações do Biblioshiny que originaram as Figuras 5 a 7 e versões anteriores dos scripts |
-| `auditoria/` | Conferência entre as evidências e o texto do TCC, com matrizes de rastreabilidade |
+| `Revisão Bibliográfica/Dados Brutos/` | Exportações das bases (IEEE Xplore, Web of Science, ScienceDirect) por eixo |
+| `Revisão Bibliográfica/Código R Dados Brutos/` | Scripts R de consolidação (`código/`), entradas compactadas (`dados brutos/`) e bases consolidadas (`saída/`) |
+| `Revisão Bibliográfica/SAT/` | Prompts, planilhas de classificação por eixo e bases com países usadas no R |
+| `Revisão Bibliográfica/Fichamento/` | Tabelas comparativas dos estudos |
+| `Revisão Bibliográfica/Prisma Flow Diagram/` | Fluxogramas PRISMA 2020 por eixo (DOCX e PDF) e rascunhos do fluxo consolidado |
 
-Os PDFs dos artigos analisados não são distribuídos. A correspondência entre títulos, DOIs e arquivos está em `auditoria/09_matriz_rastreabilidade_63_v26_2.csv`.
+Os PDFs dos artigos analisados não são distribuídos.
 
 ## Método da revisão
 
@@ -55,8 +52,6 @@ O SAT mede aderência temática do resumo; ele não avalia qualidade metodológi
 | Levantamento exploratório (não usado como denominador) | 1.843 | 1.100 | 385 | 3.328 |
 | Registros classificados pelo SAT | 88 | 1.046 | 362 | 1.496 |
 | Títulos priorizados | 20 | 20 | 20 | 60 |
-
-**Observação sobre nomes de arquivos.** Os arquivos e pastas chamados `Scopus` (nos eixos IA e idosos e em `Tema1_Scopus_QRCode.bib`) contêm exportações da **ScienceDirect**. O nome é legado; a origem é confirmada pelas URLs dos registros e pela coluna de base das planilhas SAT.
 
 ## Como reproduzir a consolidação
 
