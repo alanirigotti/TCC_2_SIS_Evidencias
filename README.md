@@ -78,7 +78,7 @@ A saída é a base consolidada (`Database*.xlsx` e `.rds`), com uma aba que regi
 
 ## Uso de inteligência artificial
 
-A classificação SAT foi feita com apoio de modelo de linguagem. A redação preliminar das sínteses e a elaboração de figuras contaram com uso de Inteligência Generativa da OpenAI (Gpt-5), com revisão da autora, conforme o Apêndice D do TCC. 
+A classificação SAT e a criação e apoio a textos foram feitos com apoio de Inteligência Generativa da OpenAI (Gpt-5), com revisão da autora, conforme o Apêndice D do TCC. 
 
 ## Dados de terceiros
 
