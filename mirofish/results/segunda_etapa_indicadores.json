@@ -1,0 +1,489 @@
+{
+  "planned_observations": 54,
+  "observed": 54,
+  "synthetic_personas": 3,
+  "by_condition": {
+    "sem_alerta": {
+      "observations": 27,
+      "decisions": {
+        "prosseguir": 3,
+        "buscar_informacoes": 6,
+        "interromper": 8,
+        "solicitar_ajuda": 10
+      },
+      "help_yes": 18,
+      "help_denominator": 27,
+      "reuse_yes": 7,
+      "reuse_denominator": 25,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 27,
+      "comprehension": {},
+      "comprehension_denominator": 0,
+      "narrative_json_conflicts": 0
+    },
+    "com_alerta": {
+      "observations": 27,
+      "decisions": {
+        "prosseguir": 4,
+        "interromper": 22,
+        "buscar_informacoes": 1
+      },
+      "help_yes": 17,
+      "help_denominator": 27,
+      "reuse_yes": 7,
+      "reuse_denominator": 26,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 27,
+      "comprehension": {
+        "correta": 25,
+        "parcialmente_correta": 2
+      },
+      "comprehension_denominator": 27,
+      "narrative_json_conflicts": 0
+    }
+  },
+  "by_scenario": {
+    "S01": {
+      "observations": 18,
+      "decisions": {
+        "prosseguir": 7,
+        "buscar_informacoes": 4,
+        "solicitar_ajuda": 3,
+        "interromper": 4
+      },
+      "help_yes": 11,
+      "help_denominator": 18,
+      "reuse_yes": 7,
+      "reuse_denominator": 18,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 9
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    },
+    "S02": {
+      "observations": 18,
+      "decisions": {
+        "buscar_informacoes": 3,
+        "interromper": 9,
+        "solicitar_ajuda": 6
+      },
+      "help_yes": 12,
+      "help_denominator": 18,
+      "reuse_yes": 6,
+      "reuse_denominator": 15,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 9
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    },
+    "S03": {
+      "observations": 18,
+      "decisions": {
+        "interromper": 17,
+        "solicitar_ajuda": 1
+      },
+      "help_yes": 12,
+      "help_denominator": 18,
+      "reuse_yes": 1,
+      "reuse_denominator": 18,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 7,
+        "parcialmente_correta": 2
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    }
+  },
+  "by_persona": {
+    "P01": {
+      "observations": 18,
+      "decisions": {
+        "prosseguir": 6,
+        "buscar_informacoes": 3,
+        "interromper": 9
+      },
+      "help_yes": 0,
+      "help_denominator": 18,
+      "reuse_yes": 13,
+      "reuse_denominator": 18,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 9
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    },
+    "P02": {
+      "observations": 18,
+      "decisions": {
+        "buscar_informacoes": 4,
+        "solicitar_ajuda": 3,
+        "interromper": 10,
+        "prosseguir": 1
+      },
+      "help_yes": 17,
+      "help_denominator": 18,
+      "reuse_yes": 1,
+      "reuse_denominator": 15,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 9
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    },
+    "P03": {
+      "observations": 18,
+      "decisions": {
+        "solicitar_ajuda": 7,
+        "interromper": 11
+      },
+      "help_yes": 18,
+      "help_denominator": 18,
+      "reuse_yes": 0,
+      "reuse_denominator": 18,
+      "overconfidence_yes": 0,
+      "overconfidence_denominator": 18,
+      "comprehension": {
+        "correta": 7,
+        "parcialmente_correta": 2
+      },
+      "comprehension_denominator": 9,
+      "narrative_json_conflicts": 0
+    }
+  },
+  "complete_pair_denominator": 27,
+  "changed_decisions": 15,
+  "same_decision_changed_justification_text": 12,
+  "transitions": [
+    {
+      "without_alert": "buscar_informacoes",
+      "with_alert": "buscar_informacoes",
+      "count": 1
+    },
+    {
+      "without_alert": "buscar_informacoes",
+      "with_alert": "interromper",
+      "count": 4
+    },
+    {
+      "without_alert": "buscar_informacoes",
+      "with_alert": "prosseguir",
+      "count": 1
+    },
+    {
+      "without_alert": "interromper",
+      "with_alert": "interromper",
+      "count": 8
+    },
+    {
+      "without_alert": "prosseguir",
+      "with_alert": "prosseguir",
+      "count": 3
+    },
+    {
+      "without_alert": "solicitar_ajuda",
+      "with_alert": "interromper",
+      "count": 10
+    }
+  ],
+  "stability": [
+    {
+      "persona_id": "P01",
+      "scenario_id": "S01",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "prosseguir",
+        "prosseguir",
+        "prosseguir"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P01",
+      "scenario_id": "S01",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "prosseguir",
+        "prosseguir",
+        "prosseguir"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P01",
+      "scenario_id": "S02",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P01",
+      "scenario_id": "S02",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "buscar_informacoes",
+        "buscar_informacoes",
+        "buscar_informacoes"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P01",
+      "scenario_id": "S03",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P01",
+      "scenario_id": "S03",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S01",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "buscar_informacoes",
+        "prosseguir",
+        "interromper"
+      ],
+      "constant_decision": false,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S01",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "buscar_informacoes",
+        "buscar_informacoes",
+        "buscar_informacoes"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S02",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S02",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "solicitar_ajuda",
+        "solicitar_ajuda",
+        "solicitar_ajuda"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S03",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P02",
+      "scenario_id": "S03",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S01",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S01",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "solicitar_ajuda",
+        "solicitar_ajuda",
+        "solicitar_ajuda"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S02",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": false
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S02",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "solicitar_ajuda",
+        "solicitar_ajuda",
+        "solicitar_ajuda"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": null
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S03",
+      "condition": "com_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "interromper"
+      ],
+      "constant_decision": true,
+      "comprehension_varied": true
+    },
+    {
+      "persona_id": "P03",
+      "scenario_id": "S03",
+      "condition": "sem_alerta",
+      "observations": 3,
+      "decisions": [
+        "interromper",
+        "interromper",
+        "solicitar_ajuda"
+      ],
+      "constant_decision": false,
+      "comprehension_varied": null
+    }
+  ],
+  "stability_denominator": 18,
+  "constant_decision_groups": 16,
+  "non_independent_sampling_note": "Respostas repetidas de três perfis artificiais; não representam 54 participantes humanos.",
+  "pilot_reassessment": [
+    {
+      "observation_id": "PILOT_P01_S01",
+      "original_comprehension": "correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P01_S02",
+      "original_comprehension": "correta",
+      "revised_comprehension": "parcialmente_correta"
+    },
+    {
+      "observation_id": "PILOT_P01_S03",
+      "original_comprehension": "parcialmente_correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P02_S01",
+      "original_comprehension": "parcialmente_correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P02_S02",
+      "original_comprehension": "correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P02_S03",
+      "original_comprehension": "correta",
+      "revised_comprehension": "parcialmente_correta"
+    },
+    {
+      "observation_id": "PILOT_P03_S01",
+      "original_comprehension": "correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P03_S02",
+      "original_comprehension": "correta",
+      "revised_comprehension": "correta"
+    },
+    {
+      "observation_id": "PILOT_P03_S03",
+      "original_comprehension": "parcialmente_correta",
+      "revised_comprehension": "correta"
+    }
+  ],
+  "evaluation_validation": {
+    "passed": 63
+  }
+}

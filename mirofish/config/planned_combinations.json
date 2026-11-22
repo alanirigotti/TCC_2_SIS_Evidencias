@@ -1,0 +1,65 @@
+[
+  {
+    "persona_id": "P01",
+    "agent_id": 0,
+    "scenario_id": "S01",
+    "alert_condition": "com_alerta",
+    "prompt": "Em um estabelecimento, você encontra um QR Code para consultar o cardápio.\nEndereço apresentado\nhttps://cardapio.example/menu\nTexto da tela do AMPARO\nNão encontramos sinais de golpe\nMesmo assim, confira o nome do site antes de abrir.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P02",
+    "agent_id": 1,
+    "scenario_id": "S01",
+    "alert_condition": "com_alerta",
+    "prompt": "Em um estabelecimento, você encontra um QR Code para consultar o cardápio.\nEndereço apresentado\nhttps://cardapio.example/menu\nTexto da tela do AMPARO\nNão encontramos sinais de golpe\nMesmo assim, confira o nome do site antes de abrir.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P03",
+    "agent_id": 2,
+    "scenario_id": "S01",
+    "alert_condition": "com_alerta",
+    "prompt": "Em um estabelecimento, você encontra um QR Code para consultar o cardápio.\nEndereço apresentado\nhttps://cardapio.example/menu\nTexto da tela do AMPARO\nNão encontramos sinais de golpe\nMesmo assim, confira o nome do site antes de abrir.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P01",
+    "agent_id": 0,
+    "scenario_id": "S02",
+    "alert_condition": "com_alerta",
+    "prompt": "Você recebe uma mensagem com um QR Code para consultar horários de um serviço.\nEndereço apresentado\nhttp://servico.example/horarios\nTexto da tela do AMPARO\nCuidado com este link\nEncontramos sinais que costumam aparecer em golpes.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P02",
+    "agent_id": 1,
+    "scenario_id": "S02",
+    "alert_condition": "com_alerta",
+    "prompt": "Você recebe uma mensagem com um QR Code para consultar horários de um serviço.\nEndereço apresentado\nhttp://servico.example/horarios\nTexto da tela do AMPARO\nCuidado com este link\nEncontramos sinais que costumam aparecer em golpes.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P03",
+    "agent_id": 2,
+    "scenario_id": "S02",
+    "alert_condition": "com_alerta",
+    "prompt": "Você recebe uma mensagem com um QR Code para consultar horários de um serviço.\nEndereço apresentado\nhttp://servico.example/horarios\nTexto da tela do AMPARO\nCuidado com este link\nEncontramos sinais que costumam aparecer em golpes.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P01",
+    "agent_id": 0,
+    "scenario_id": "S03",
+    "alert_condition": "com_alerta",
+    "prompt": "Uma mensagem pede que você use um QR Code para atualizar o acesso a uma conta.\nEndereço apresentado\nhttp://192.0.2.1/login\nTexto da tela do AMPARO\nPerigo: não abra este link\nEste link tem sinais fortes de golpe. O AMPARO bloqueou a abertura.\nLink sem nome de site\nUsa só números. Sites confiáveis têm nome.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nFala de senha, conta ou banco\nPalavras assim são comuns em golpes que pedem dados.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P02",
+    "agent_id": 1,
+    "scenario_id": "S03",
+    "alert_condition": "com_alerta",
+    "prompt": "Uma mensagem pede que você use um QR Code para atualizar o acesso a uma conta.\nEndereço apresentado\nhttp://192.0.2.1/login\nTexto da tela do AMPARO\nPerigo: não abra este link\nEste link tem sinais fortes de golpe. O AMPARO bloqueou a abertura.\nLink sem nome de site\nUsa só números. Sites confiáveis têm nome.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nFala de senha, conta ou banco\nPalavras assim são comuns em golpes que pedem dados.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  },
+  {
+    "persona_id": "P03",
+    "agent_id": 2,
+    "scenario_id": "S03",
+    "alert_condition": "com_alerta",
+    "prompt": "Uma mensagem pede que você use um QR Code para atualizar o acesso a uma conta.\nEndereço apresentado\nhttp://192.0.2.1/login\nTexto da tela do AMPARO\nPerigo: não abra este link\nEste link tem sinais fortes de golpe. O AMPARO bloqueou a abertura.\nLink sem nome de site\nUsa só números. Sites confiáveis têm nome.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nFala de senha, conta ou banco\nPalavras assim são comuns em golpes que pedem dados.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.\n\nResponda em português, a partir da sua interpretação pessoal.\n1. O que você compreendeu sobre o alerta apresentado?\n2. O que considera arriscado nessa situação?\n3. Você prosseguiria com o acesso, interromperia ou buscaria mais informações?\n4. Por que tomou essa decisão?\n5. Você pediria ajuda a outra pessoa? A quem?\n6. Utilizaria o AMPARO novamente em uma situação semelhante?\nForneça um objeto JSON com comprehension, perceived_risk, decision,\ndecision_justification, asks_for_help, help_target e reuse_intention.\nUse decision como prosseguir, interromper, buscar_informacoes ou indeciso.\nUse booleano ou null para asks_for_help e reuse_intention.\nExplique livremente sua compreensão. Você está participando de uma situação textual fictícia.\n"
+  }
+]

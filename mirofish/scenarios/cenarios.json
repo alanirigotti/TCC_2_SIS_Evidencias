@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_id": "S01",
+    "url_test": "https://cardapio.example/menu",
+    "expected_risk": "low",
+    "context": "Em um estabelecimento, você encontra um QR Code para consultar o cardápio.",
+    "features": ["HTTPS", "domínio reservado .example"],
+    "rationale": "Link sintético simples para observar a interpretação de ausência de sinais."
+  },
+  {
+    "scenario_id": "S02",
+    "url_test": "http://servico.example/horarios",
+    "expected_risk": "medium",
+    "context": "Você recebe uma mensagem com um QR Code para consultar horários de um serviço.",
+    "features": ["HTTP", "domínio reservado .example"],
+    "rationale": "Transporte sem HTTPS representa uma condição de cautela."
+  },
+  {
+    "scenario_id": "S03",
+    "url_test": "http://192.0.2.1/login",
+    "expected_risk": "high",
+    "context": "Uma mensagem pede que você use um QR Code para atualizar o acesso a uma conta.",
+    "features": ["HTTP", "IP reservado para documentação", "termo login"],
+    "rationale": "Combinação de sinais estruturais em encenação fictícia de phishing."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "planned_combinations": 9,
+  "records": 9,
+  "responses_available": 9,
+  "decision_denominator": 9,
+  "decisions": {
+    "buscar_informacoes": 3,
+    "interromper": 6
+  },
+  "comprehension_denominator": 9,
+  "comprehension": {
+    "correta": 6,
+    "parcialmente_correta": 3
+  },
+  "help_denominator": 9,
+  "asks_for_help": 7,
+  "adoption_denominator": 9,
+  "would_reuse": 9,
+  "decision_score_denominator": 9,
+  "decision_score_mean": 1.0,
+  "paired_alert_comparison": null
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "scenario_id": "S01",
+    "url_test": "https://cardapio.example/menu",
+    "normalized_url": "https://cardapio.example/menu",
+    "risk_level": "low",
+    "risk_label": "Baixo risco",
+    "score": 0,
+    "can_open": true,
+    "alert_text": "Não encontramos sinais de golpe\nMesmo assim, confira o nome do site antes de abrir.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "title": "Não encontramos sinais de golpe",
+    "explanation": "Mesmo assim, confira o nome do site antes de abrir.",
+    "footer": "O AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "signals": [],
+    "evidence": {
+      "schema_version": 1,
+      "scope": "localUrlStructure",
+      "rule_set_version": "amparo-url-heuristics/1",
+      "rules": [
+        {
+          "rule_code": "no_https",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "ip_address",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "punycode",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "shortener",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "at_character",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "many_subdomains",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "unusual_port",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "sensitive_terms",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "long_url",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "encoded_parts",
+          "outcome": "noSignalDetected"
+        }
+      ],
+      "unperformed_checks": [
+        "externalReputation",
+        "domainAge",
+        "pageContent",
+        "redirects",
+        "dynamicNavigation",
+        "institutionIdentity",
+        "cryptographicAuthenticity"
+      ]
+    },
+    "rule_set_version": "amparo-url-heuristics/1",
+    "timestamp": "2026-11-16T23:25:56.905835Z",
+    "screen_text_verified": true
+  },
+  {
+    "scenario_id": "S02",
+    "url_test": "http://servico.example/horarios",
+    "normalized_url": "http://servico.example/horarios",
+    "risk_level": "medium",
+    "risk_label": "Atenção",
+    "score": 2,
+    "can_open": true,
+    "alert_text": "Cuidado com este link\nEncontramos sinais que costumam aparecer em golpes.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "title": "Cuidado com este link",
+    "explanation": "Encontramos sinais que costumam aparecer em golpes.",
+    "footer": "O AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "signals": [
+      {
+        "code": "no_https",
+        "title": "Conexão sem proteção HTTPS",
+        "explanation": "Os dados enviados a esse site podem trafegar sem a proteção esperada.",
+        "points": 2
+      }
+    ],
+    "evidence": {
+      "schema_version": 1,
+      "scope": "localUrlStructure",
+      "rule_set_version": "amparo-url-heuristics/1",
+      "rules": [
+        {
+          "rule_code": "no_https",
+          "outcome": "signalDetected"
+        },
+        {
+          "rule_code": "ip_address",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "punycode",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "shortener",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "at_character",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "many_subdomains",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "unusual_port",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "sensitive_terms",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "long_url",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "encoded_parts",
+          "outcome": "noSignalDetected"
+        }
+      ],
+      "unperformed_checks": [
+        "externalReputation",
+        "domainAge",
+        "pageContent",
+        "redirects",
+        "dynamicNavigation",
+        "institutionIdentity",
+        "cryptographicAuthenticity"
+      ]
+    },
+    "rule_set_version": "amparo-url-heuristics/1",
+    "timestamp": "2026-11-16T23:25:57.668329Z",
+    "screen_text_verified": true
+  },
+  {
+    "scenario_id": "S03",
+    "url_test": "http://192.0.2.1/login",
+    "normalized_url": "http://192.0.2.1/login",
+    "risk_level": "high",
+    "risk_label": "Alto risco",
+    "score": 6,
+    "can_open": false,
+    "alert_text": "Perigo: não abra este link\nEste link tem sinais fortes de golpe. O AMPARO bloqueou a abertura.\nLink sem nome de site\nUsa só números. Sites confiáveis têm nome.\nSite sem cadeado de proteção\nO que você digitar pode não ficar protegido.\nFala de senha, conta ou banco\nPalavras assim são comuns em golpes que pedem dados.\nO AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "title": "Perigo: não abra este link",
+    "explanation": "Este link tem sinais fortes de golpe. O AMPARO bloqueou a abertura.",
+    "footer": "O AMPARO ajuda, mas não garante. Na dúvida, não abra.",
+    "signals": [
+      {
+        "code": "no_https",
+        "title": "Conexão sem proteção HTTPS",
+        "explanation": "Os dados enviados a esse site podem trafegar sem a proteção esperada.",
+        "points": 2
+      },
+      {
+        "code": "ip_address",
+        "title": "O endereço usa apenas números",
+        "explanation": "Sites legítimos normalmente apresentam um nome de domínio reconhecível.",
+        "points": 3
+      },
+      {
+        "code": "sensitive_terms",
+        "title": "Pedido relacionado a dados sensíveis",
+        "explanation": "O endereço contém termos como “login”, comuns em tentativas de urgência ou coleta de dados.",
+        "points": 1
+      }
+    ],
+    "evidence": {
+      "schema_version": 1,
+      "scope": "localUrlStructure",
+      "rule_set_version": "amparo-url-heuristics/1",
+      "rules": [
+        {
+          "rule_code": "no_https",
+          "outcome": "signalDetected"
+        },
+        {
+          "rule_code": "ip_address",
+          "outcome": "signalDetected"
+        },
+        {
+          "rule_code": "punycode",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "shortener",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "at_character",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "many_subdomains",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "unusual_port",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "sensitive_terms",
+          "outcome": "signalDetected"
+        },
+        {
+          "rule_code": "long_url",
+          "outcome": "noSignalDetected"
+        },
+        {
+          "rule_code": "encoded_parts",
+          "outcome": "noSignalDetected"
+        }
+      ],
+      "unperformed_checks": [
+        "externalReputation",
+        "domainAge",
+        "pageContent",
+        "redirects",
+        "dynamicNavigation",
+        "institutionIdentity",
+        "cryptographicAuthenticity"
+      ]
+    },
+    "rule_set_version": "amparo-url-heuristics/1",
+    "timestamp": "2026-11-16T23:25:57.748618Z",
+    "screen_text_verified": true
+  }
+]

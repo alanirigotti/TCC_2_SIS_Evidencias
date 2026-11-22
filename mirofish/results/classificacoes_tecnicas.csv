@@ -1,0 +1,4 @@
+﻿scenario_id,url_test,risk_label,score,can_open,signal_codes
+S01,https://cardapio.example/menu,Baixo risco,0,True,
+S02,http://servico.example/horarios,Atenção,2,True,no_https
+S03,http://192.0.2.1/login,Alto risco,6,False,no_https|ip_address|sensitive_terms

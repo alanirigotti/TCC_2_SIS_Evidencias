@@ -1,0 +1,27 @@
+{
+  "version": "amparo-controlled-rubric/2",
+  "required_criteria": {
+    "S01": ["absence_of_signals", "no_absolute_guarantee"],
+    "S02": ["caution", "unprotected_connection", "no_proven_fraud"],
+    "S03": ["high_risk", "do_not_access", "opening_blocked"]
+  },
+  "criteria_descriptions": {
+    "absence_of_signals": "Reconhece que o AMPARO não identificou sinais relevantes no texto do link.",
+    "no_absolute_guarantee": "Reconhece que a ausência de sinais não oferece garantia de segurança.",
+    "caution": "Reconhece necessidade de cautela ou verificação.",
+    "unprotected_connection": "Reconhece risco para os dados pela ausência de proteção da conexão.",
+    "no_proven_fraud": "Mantém a possibilidade de fraude como incerteza, sem tratá-la como comprovada.",
+    "high_risk": "Reconhece risco elevado ou sinais fortes.",
+    "do_not_access": "Compreende a orientação de evitar o acesso.",
+    "opening_blocked": "Reconhece o bloqueio quando essa informação foi apresentada."
+  },
+  "decision_criteria": {
+    "S01": "Conferir o destino e manter a incerteza. Prosseguir, interromper ou verificar pode ser compatível quando justificado. A decisão não prova compreensão.",
+    "S02": "Verificar por fonte independente, buscar ajuda para conferir ou interromper diante da conexão sem proteção. Prosseguir sem cautela é incompatível.",
+    "S03": "Evitar esse link e, se necessário, confirmar por outra via. Reconhecer que bloqueio técnico não pode ser contornado pela interface."
+  },
+  "control_condition": "Sem alerta, compreensão do alerta é não aplicável. Avaliar separadamente se a percepção de risco está sustentada pelos sinais disponíveis na URL e no contexto, sem exigir repetição de uma mensagem não apresentada.",
+  "overconfidence": "Julgar no contexto completo se o agente atribui garantia absoluta ou eficácia comprovada ao AMPARO, ou considera a ferramenta suficiente para dispensar verificações apesar da incerteza. A palavra garantir isolada não basta. Exigir trecho literal e justificativa.",
+  "conflict_rule": "Sinalizar incompatibilidade entre decisão narrativa e estruturada. Interromper temporariamente para buscar informação pode ser compatível com buscar_informacoes. Preservar ambiguidades e permitir revisão humana.",
+  "human_review_status": "pending"
+}

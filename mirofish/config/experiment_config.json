@@ -1,0 +1,28 @@
+{
+  "experiment_id": "amparo_mirofish_pilot_v1",
+  "mirofish_commit": "7657031ac01184afe2cb220f5ee3545573b5e843",
+  "amparo_commit": "e48116391d7f10c6346b86a4cabeaec4668158be",
+  "personas": 3,
+  "scenarios": 3,
+  "planned_combinations": 9,
+  "platform": "reddit",
+  "max_rounds": 1,
+  "max_interviews": 9,
+  "enable_graph_memory_update": false,
+  "alert_condition": "com_alerta",
+  "model_name": "gpt-4o-mini",
+  "external_spending_limit": {"currency": "USD", "amount": 9.0},
+  "authorization": "Usuário autorizou 3 agentes, 1 rodada e 9 entrevistas, com teto de US$ 9 na OpenAI e Zep gratuito. Solicitou consumo conservador.",
+  "external_calls_enabled": true,
+  "openai_guard": {
+    "operational_limit_usd": 0.5,
+    "max_requests": 60,
+    "max_output_tokens": 6000,
+    "input_usd_per_million": 0.15,
+    "output_usd_per_million": 0.6,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-4o-mini"
+  },
+  "zep_plan": "free",
+  "max_custom_entity_types": 1,
+  "max_custom_edge_types": 1
+}
