@@ -12,9 +12,7 @@ Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de 
 | **Instituição** | Universidade Regional de Blumenau (FURB) |
 | **Ano** | 2026 |
 | **Licença** | [CC BY 4.0](LICENSE), com as exceções indicadas em [Dados de terceiros](#dados-de-terceiros) |
-| **Código do aplicativo** | [`alanirigotti/TCC_2_SIS`](https://github.com/alanirigotti/TCC_2_SIS/tree/publicacao-tcc), branch `publicacao-tcc` |
-
-O trabalho desenvolve o **AMPARO**, aplicativo móvel que analisa preventivamente endereços obtidos por QR Codes e apresenta alertas compreensíveis a pessoas idosas. Este repositório reúne apenas a revisão bibliográfica: buscas, tratamento dos registros, priorização pelo Score de Aderência Temática (SAT), fluxogramas e a conferência entre essas evidências e o texto do TCC. O código do aplicativo e o experimento de avaliação com o MiroFish estão em [`alanirigotti/TCC_2_SIS`](https://github.com/alanirigotti/TCC_2_SIS/tree/publicacao-tcc), branch `publicacao-tcc` (licença MIT).
+| **Código do aplicativo** | https://github.com/alanirigotti/amparo-app/ - O aplicativo AMPARO também está disponível para acesso e instalação por meio da Google Play Store: https://play.google.com/store/apps/details?id=com.projetoamparo.app |
 
 ## Estrutura
 
@@ -83,13 +81,9 @@ pasta_saida <- "saída/QRCode"
 
 A saída é a base consolidada (`Database*.xlsx` e `.rds`), com uma aba que registra os duplicados removidos.
 
-## Auditoria
-
-A pasta `auditoria/` registra a conferência entre as evidências e o texto do TCC: procedência de cada estudo, arquivos com problema (nome trocado, conteúdo de outro artigo, ausência de texto extraível), recorte temporal e limitações. Os documentos vigentes e os históricos estão indicados em [`auditoria/README.md`](auditoria/README.md).
-
 ## Uso de inteligência artificial
 
-A classificação SAT foi feita com apoio de modelo de linguagem. A redação preliminar das sínteses e a elaboração de figuras contaram com o ChatGPT (OpenAI) e o Claude (Anthropic), com revisão da autora, conforme o Apêndice D do TCC. A auditoria desta pasta também foi conduzida com apoio do Claude.
+A classificação SAT foi feita com apoio de modelo de linguagem. A redação preliminar das sínteses e a elaboração de figuras contaram com uso de Inteligência Generativa da OpenAI (Gpt-5), com revisão da autora, conforme o Apêndice D do TCC. 
 
 ## Dados de terceiros
 
