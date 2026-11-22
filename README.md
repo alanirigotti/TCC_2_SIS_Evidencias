@@ -92,6 +92,6 @@ As respostas individuais do questionário da pesquisa aplicada (Apêndice C do T
 
 ## Como citar
 
-OLIVEIRA, Alani Rigotti de. **Revisão bibliográfica — TCC II AMPARO**: evidências e auditoria. Blumenau: Universidade Regional de Blumenau, 2026. Repositório de dados. Orientador: Marcos Antônio Mattedi.
+OLIVEIRA, Alani Rigotti de. Evidências do Trabalho de Conclusão de Curso em Sistemas de Informação. Blumenau: Universidade Regional de Blumenau, 2026. Repositório de dados. Orientador: Prof. Dr. Marcos Antônio Mattedi.
 
 Os metadados de citação estão em [`CITATION.cff`](CITATION.cff).
