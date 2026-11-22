@@ -38,7 +38,7 @@ Os PDFs dos artigos analisados não são distribuídos.
 
 O SAT mede aderência temática do resumo; ele não avalia qualidade metodológica. A classificação foi feita com apoio de modelo de linguagem, em procedimento *one-shot*. Os 20 títulos de maior pontuação em cada eixo foram priorizados para leitura integral.
 
-**Corpus da síntese (versão v26.2 do TCC).**
+**Corpus da síntese**
 
 | Eixo | Origem | Estudos |
 |---|---|---:|
@@ -82,7 +82,7 @@ A classificação SAT e a criação e apoio a textos foram feitos com apoio de I
 
 ## Dados de terceiros
 
-A licença CC BY 4.0 cobre o material produzido pela autora: planilhas de acompanhamento, classificações SAT, fichamentos, scripts, fluxogramas e documentos de auditoria. **Não** cobre:
+A licença CC BY 4.0 cobre o material produzido pela autora: classificações SAT, fichamentos, scripts, fluxogramas e documentos de auditoria. **Não** cobre:
 
 - as exportações das bases bibliográficas (Web of Science, ScienceDirect e IEEE Xplore), sujeitas aos termos de uso de cada fornecedor;
 - os resumos e metadados dos artigos reproduzidos nas planilhas e bases consolidadas, que pertencem aos respectivos autores e editoras;
