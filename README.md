@@ -2,7 +2,7 @@
 
 Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de Curso:
 
-> **AGENTES INTELIGENTES PARA MITIGAÇÃO DE PHISHING EM POPULAÇÃO IDOSA:** arquitetura de inclusão e segurança digital diante de desafios demográficos, econômicos e tecnológicos
+> **AGENTES INTELIGENTES PARA MITIGAÇÃO DE PHISHING EM POPULAÇÃO IDOSA:** MVP de arquitetura de inclusão e segurança digital diante de desafios demográficos, econômicos e tecnológicos
 
 | | |
 |---|---|
