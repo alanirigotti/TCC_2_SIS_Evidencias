@@ -1,8 +1,8 @@
 # AMPARO — Evidências do TCC
 
-Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de Curso:
+Evidências complementares do Trabalho de Conclusão de Curso:
 
- > **AMPARO: Agente reativo de mediação calibrada da decisão contra quishing para pessoas idosas**
+> **AMPARO: Agente reativo de mediação calibrada da decisão contra quishing para pessoas idosas**
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ Os PDFs dos artigos analisados não são distribuídos.
 
 **Eixos e bases.** A revisão foi organizada em três eixos: detecção de *phishing* em QR Codes; Inteligência Artificial e agentes aplicados ao *phishing*; e *phishing* e vulnerabilidade da população idosa. As buscas usaram IEEE Xplore, Web of Science e ScienceDirect, com recorte de 2022 a 2026; os filtros efetivamente aplicados variaram entre eixos e bases (ver planilha de acompanhamento e seção 2.1.7 do TCC).
 
-**Consolidação.** Os scripts R unificam as exportações de cada eixo e removem duplicados com `mergeDbSources(..., remove.duplicated = TRUE)` (pacote *bibliometrix*).
+**Consolidação.** Para o SAT, a correspondência foi por DOI ou, na falta dele, título normalizado; em QR Codes, os 88 registros foram classificados incluindo seis repetidos. Para a bibliometria, os scripts R empregam `mergeDbSources(..., remove.duplicated = TRUE)` do pacote *bibliometrix*. Os conjuntos têm finalidades e contagens distintas. Parte das entradas foi convertida ou unificada com apoio de IA; não são todas exportações originais.
 
 **Priorização (SAT).** Cada resumo recebeu nota 0, 0,5 ou 1 em seis dimensões, combinadas pela fórmula:
 
@@ -52,9 +52,12 @@ As 17 referências complementares sobre envelhecimento, tecnologias assistivas, 
 
 | Etapa | QR | IA | Idosos | Total |
 |---|---:|---:|---:|---:|
-| Levantamento exploratório (não usado como denominador) | 1.843 | 1.100 | 385 | 3.328 |
+| Identificação pelas strings do Quadro 2 | 88 | 1.100 | 385 | 1.573 |
 | Registros classificados pelo SAT | 88 | 1.046 | 362 | 1.496 |
+| Base bibliométrica após consolidação R | 82 | 1.026 | 383 | 1.491 |
 | Títulos priorizados | 20 | 20 | 20 | 60 |
+
+A busca exploratória inicial do eixo QR Codes (1.843 registros) foi substituída pelas strings específicas e não integra a identificação do fluxograma final; suas exportações não foram preservadas. Antes do SAT, foram consolidadas 54 duplicatas em IA e excluídos 21 registros de 2021 e duas duplicatas no eixo idosos.
 
 ## Classificação SAT
 
@@ -64,15 +67,17 @@ As 17 referências complementares sobre envelhecimento, tecnologias assistivas, 
 | IA e phishing | 1.046 | 118 | 51 | 47 | 830 |
 | Idosos e phishing | 362 | 11 | 1 | 49 | 301 |
 
-Faixas: alta (0,80 a 1,00), moderada (0,60 a 0,79), baixa (0,40 a 0,59), não aderente (0,00 a 0,39), conforme a apresentação do TCC. Os valores completos devem ser mantidos para ordenação.
+Faixas operacionais: alta (0,80 ≤ SAT ≤ 1,00), moderada (0,60 ≤ SAT < 0,80), baixa (0,40 ≤ SAT < 0,60) e não aderente (0 ≤ SAT < 0,40). A apresentação na monografia usa duas casas decimais. Os valores completos devem ser mantidos para ordenação.
 
 Os PDFs preexistentes dos prompts e as planilhas de resultados são preservados. As versões Markdown alinhadas à monografia, datadas de 17/12/2026, são documentação posterior à execução e não substituem os instrumentos históricos.
+
+**Instrumentos documentais:** [QR Codes](Revisão%20Bibliográfica/SAT/Prompt/SAT_EIXO_1_QR_CODES.md) · [IA e phishing](Revisão%20Bibliográfica/SAT/Prompt/SAT_EIXO_2_IA_PHISHING.md) · [Idosos e phishing](Revisão%20Bibliográfica/SAT/Prompt/SAT_EIXO_3_IDOSOS_PHISHING.md).
 
 Plataforma SAT: https://github.com/alanirigotti/sat-platform.
 
 ## Como reproduzir a consolidação
 
-Requisitos: R 4.6 ou superior e os pacotes `bibliometrix`, `writexl` e `readxl`. As versões usadas estão em `saída/*/Versoes_R*.txt`.
+Ambiente registrado: R 4.6.1 e os pacotes `bibliometrix`, `writexl` e `readxl`. As versões usadas estão em `saída/*/Versoes_R*.txt`.
 
 Os scripts vigentes ficam em `Revisão Bibliográfica/Código R Dados Brutos/código/`:
 
@@ -91,7 +96,13 @@ zip_entrada <- "dados brutos/QRCode.zip"
 pasta_saida <- "saída/QRCode"
 ```
 
+Os scripts não repetem os filtros de busca nem a triagem SAT. A pasta denominada `Scopus` nos arquivos de IA contém exportações ScienceDirect. Execute em uma cópia de trabalho para preservar as saídas históricas.
+
 A saída é a base consolidada (`Database*.xlsx` e `.rds`), com uma aba que registra os duplicados removidos.
+
+## Materiais complementares
+
+Os fichamentos e fluxogramas por eixo são registros de trabalho, incluindo versões preliminares. Para as contagens definitivas da síntese e do fluxo de seleção, consultar a monografia (Figura 5 e seções 2.1.3–2.1.7). A simulação MiroFish é complementar, com personas sintéticas, e não constitui avaliação empírica de eficácia. A avaliação quantitativa do detector em base rotulada de URLs reais não foi concluída.
 
 ## Uso de inteligência artificial
 
@@ -99,7 +110,7 @@ A aplicação do SAT utilizou o GPT-5 da OpenAI, na interface web do ChatGPT, en
 
 ## Dados de terceiros
 
-A licença CC BY 4.0 cobre o material produzido pela autora: classificações SAT, fichamentos, scripts, fluxogramas e documentos de auditoria. **Não** cobre:
+A licença CC BY 4.0 cobre o material produzido pela autora: classificações SAT, fichamentos, scripts, fluxogramas e documentação própria. **Não** cobre:
 
 - as exportações das bases bibliográficas (Web of Science, ScienceDirect e IEEE Xplore), sujeitas aos termos de uso de cada fornecedor;
 - os resumos e metadados dos artigos reproduzidos nas planilhas e bases consolidadas, que pertencem aos respectivos autores e editoras;
