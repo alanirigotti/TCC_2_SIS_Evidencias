@@ -1,0 +1,177 @@
+# AMPARO / REVISÃO BIBLIOGRÁFICA / EIXO 02
+PROMPT SAT | Instrumento padronizado
+Inteligência Artificial e agentes aplicados ao phishing
+Versão: 2.0 documental | Data: 17 de dezembro de 2026 | Uso: triagem por resumo e priorização temática, sem
+avaliação de qualidade metodológica.
+
+## 1. Fundamentação e alinhamento ao TCC
+
+Título: AMPARO: Agente reativo de mediação calibrada da decisão contra quishing para pessoas idosas.
+
+O OE3 foi previsto, mas a caracterização do desempenho em base rotulada não foi concluída. O agente implementado é reativo, com análise heurística local da URL; risco baixo não constitui garantia de segurança. A arquitetura multiagente é referência futura.
+
+O procedimento histórico usou uma planilha-modelo apenas como exemplo de formato, sem pontuações referentes aos eixos, e um prompt por eixo. Não houve conferência humana das notas nem medida de concordância. Os empates foram resolvidos pela ordem da planilha classificada. Os requisitos adicionais de justificativa deste instrumento revisado não comprovam que tais registros tenham sido produzidos na execução original.
+Objetivo geral do TCC II (seção 1.1). Desenvolver um protótipo de aplicativo móvel que analise
+preventivamente URLs obtidas pela leitura de QR Codes e apresente alertas compreensíveis a pessoas
+idosas, apoiando suas decisões antes do acesso e verificando o atendimento aos requisitos funcionais e de
+usabilidade definidos para a solução.
+Objetivos específicos do TCC II relacionados ao instrumento
+OE1. Especificar os requisitos, os fluxos de interação e a arquitetura de referência multiagente do AMPARO,
+delimitando o agente reativo do protótipo e as extensões futuras.
+OE2. Implementar um protótipo móvel com análise heurística local de URLs obtidas por QR Codes,
+classificação do nível de risco e orientações vinculadas aos sinais identificados.
+OE3. Avaliar o desempenho técnico da análise heurística em uma base rotulada de URLs, por meio de
+precisão, sensibilidade e taxa de falsos positivos.
+OE4. Verificar a usabilidade do protótipo com pessoas idosas, em tarefas simuladas, considerando a
+compreensão dos alertas e do alcance da análise realizada, a identificação das ações disponíveis e a
+conclusão das tarefas, para orientar ajustes na solução.
+Questão da revisão correspondente ao eixo. Q2 - Como Inteligência Artificial, modelos de linguagem e
+agentes inteligentes têm sido empregados na detecção, classificação, prevenção ou explicação de ataques
+de phishing?
+Objetivo operacional deste prompt. Avaliar a proximidade temática de resumos que descrevam IA
+aplicada a phishing: aprendizado de máquina, modelos de linguagem, agentes inteligentes, sistemas
+multiagente e outras abordagens, conforme efetivamente relatadas. Extrair subsídios para a arquitetura de
+referência, o raciocínio sobre sinais e alertas explicáveis e a comparação com a abordagem heurística local
+do protótipo.
+Rastreabilidade com os objetivos específicos
+Objetivo
+do TCC
+Contribuição investigada neste eixo
+OE1 Organização de responsabilidades, arquitetura de referência e distinção entre agentes futuros e agente
+reativo local.
+OE2 Alternativas e fundamentos comparativos para análise de URLs, classificação de risco e explicações.
+OE3 Protocolos de avaliação, classes, bases, precisão, sensibilidade e falsos positivos quando relatados.
+OE4 Explicabilidade e clareza dos avisos, se houver evidência de compreensão por usuários.
+Escopo da leitura. Analisar somente o conteúdo da coluna resumo / abstract de cada registro.
+Metadados (título, DOI, ano, fonte, base) podem ser preservados como identificação, mas não justificam
+notas. Não consultar o texto completo ou fontes externas nesta etapa.
+
+## 2. Prompt de execução para a LLM
+Atue como avaliador de aderência temática em uma revisão bibliográfica aplicada a Sistemas de
+Informação. Para cada registro recebido, avalie exclusivamente seu resumo em relação à questão deste
+eixo e aos objetivos do TCC. Siga obrigatoriamente as seguintes regras:
+1. Analise cada registro individualmente. Não elimine, una ou altere registros no processo de pontuação;
+duplicidade e elegibilidade são controladas em etapas distintas.
+2. Atribua a cada uma das seis dimensões uma nota exatamente igual a 0, 0,5 ou 1, com base nos critérios
+da seção 3. Justifique brevemente cada nota por informação que apareça no resumo; quando ela não
+aparecer, declare a ausência.
+3. Não complete resultados, amostras, métricas, citações, características do público ou capacidades de
+sistemas por suposição. Não deduza o método nem os resultados a partir apenas de títulos ou
+palavras-chave.
+4. Avalie a contribuição para o AMPARO como relação de aplicabilidade identificável, sem afirmar que o
+artigo estudou o AMPARO nem que a técnica foi implementada nele.
+5. Calcule o SAT sem arredondamento intermediário, classifique a faixa de aderência e mantenha um
+registro auditável da evidência e da justificativa usadas.
+6. Conserve os identificadores e a sequência de registros do conjunto de entrada. A ordenação decrescente é
+uma visão de priorização separada, e não altera a base original.
+7. Não imponha novos filtros de ano, idioma, acesso, base de dados ou tipo de documento durante a
+pontuação; tais decisões pertencem ao protocolo de busca e à elegibilidade documentados no TCC.
+
+## 3. Dimensões, pesos e âncoras de pontuação
+Escala comum aos três eixos: 0 = ausência de evidência ou de relação pertinente no resumo; 0,5 = relação
+parcial ou indireta; 1 = relação direta e suficientemente identificável. A nota mede aderência ao recorte,
+não rigor ou mérito científico.
+Dimensão (peso) Âncora operacional do eixo
+Contexto / problema (10) 0: não aborda phishing. 0,5: ciberameaça genérica com ligação explícita e limitada. 1:
+ameaça de phishing tratada de modo central.
+Objetivo (15) 0: não investiga IA em phishing. 0,5: IA para tarefa de segurança transferível. 1:
+detectar, classificar, prevenir ou explicar phishing com IA.
+Metodologia (5) 0: não informa abordagem. 0,5: cita IA sem configuração funcional. 1: identifica
+algoritmo, agente, arquitetura, modelo ou procedimento de avaliação.
+Dados (20) 0: sem objeto ou insumos descritos. 0,5: menciona amostras ou sinais sem
+caracterização. 1: identifica URLs, e-mails, páginas, atributos, conjuntos de dados ou
+corpus pertinentes.
+Resultados (20) 0: não relata achados. 0,5: melhora sem evidência delimitada. 1: registra resultado,
+limitação ou achado específico acerca da IA aplicada a phishing.
+Contribuições (30) 0: não subsidia o TCC. 0,5: comparador ou extensão futura. 1: subsidia claramente
+requisitos de arquitetura, sinais/classificação, explicação ou avaliação técnica.
+Interpretação transversal. Metodologia indica que abordagem o resumo informa, não sua qualidade. Dados
+abrangem também participantes, documentos, corpus e objetos conceituais explicitamente descritos, quando
+adequados ao delineamento; não se deve inventar um conjunto de dados experimental. Resultados incluem achados
+qualitativos e conclusões analíticas específicas, sem exigir métricas numéricas quando não cabíveis.
+
+## 4. Regras interpretativas específicas do eixo
+• Aderência direta exige phishing e abordagem de IA explicitamente aplicada ao problema. IA para segurança
+cibernética genérica sem phishing é, no máximo, contribuição indireta se a ligação estiver justificada no
+resumo.
+• Não exija que todo estudo use LLM, agentes ou sistemas multiagente: modelos convencionais de IA
+aplicados a phishing também respondem à questão Q2.
+• Diferencie detecção de e-mails, sites e URLs; não presuma que um desempenho em outra modalidade se
+transfira à inspeção local da URL extraída de QR Code.
+• Não descreva agentes inteligentes, treinamento de modelos, análise semântica ou LLM como
+funcionalidades implementadas no MVP: no TCC, estes integram o referencial e possíveis extensões.
+Contribuição diretamente pertinente: Modelos, agentes ou métodos de IA para
+detecção/classificação/explicação de phishing, com objetos de análise e achados identificáveis.
+Contribuição indireta, com transferência a justificar: IA aplicada a outras ameaças, defesa em geral,
+tarefas de linguagem ou arquiteturas genéricas sem demonstração em phishing.
+Limite de inferência: A fundamentação de alternativas de IA não comprova implementação de IA aprendida
+ou sistema multiagente no protótipo. A implementação descrita no TCC é de agente reativo com regras
+heurísticas locais.
+
+## 5. Cálculo do SAT e faixas de interpretação
+Manter os pesos originais do instrumento fornecido, idênticos nos três eixos. Esses valores refletem uma
+priorização interpretativa de utilidade para o projeto; não foram apresentados como pesos
+estatisticamente estimados ou validados.
+Dimensão Peso
+Contexto / problema 10
+Objetivo 15
+Metodologia 5
+Dados / objeto de análise 20
+Resultados / achados 20
+Contribuições ao AMPARO 30
+TOTAL 100
+SAT = Σ(nᵢ × wᵢ) / Σ(wᵢ) = Σ(nᵢ × wᵢ) / 100
+Em que nᵢ é uma das notas 0, 0,5 ou 1, e wᵢ é o peso correspondente. O resultado varia de 0 a 1. Guardar o valor
+completo para ordenação; arredondar para duas casas decimais apenas na apresentação, se previsto no modelo da
+planilha.
+Faixa de aderência Intervalo sem lacunas
+Alta 0,80 ≤ SAT ≤ 1,00
+Moderada 0,60 ≤ SAT < 0,80
+Baixa 0,40 ≤ SAT < 0,60
+Não aderente 0,00 ≤ SAT < 0,40
+Resumo ausente. Conforme a regra dos prompts originais, atribuir 0 às seis dimensões e SAT = 0, registrando
+adicionalmente o status “Sem resumo / não avaliável”. Esse status distingue falta de conteúdo de evidência
+efetiva de não aderência. Não inferir uma conclusão científica sobre o artigo apenas do valor zero.
+
+## 6. Saída, auditoria e priorização
+• Modelo obrigatório: utilizar a planilha planilha_modelo_da_analise, se disponibilizada na execução,
+preservando nomes/ordem das colunas, fórmulas existentes, cores e layout. Se a planilha não for
+fornecida, solicitar o arquivo antes de prometer uma saída visualmente idêntica.
+• Rastreabilidade: preservar, nos campos existentes, o identificador de origem do registro, tema/eixo,
+resumo analisado, notas por dimensão, SAT e classificação. Disponibilizar justificativa por dimensão e
+indicação “direto/indireto/não identificado” em campo/aba auxiliar apenas se o modelo comportar isso;
+caso contrário, gerar relatório complementar separado sem mudar o modelo.
+• Conferência: verificar que todas as notas pertencem a {0; 0,5; 1}, que a soma dos pesos é 100 e que o
+SAT calculado corresponde às seis notas. Sinalizar linhas sem resumo, dados incompletos e inconsistências
+de identificação.
+• Priorização: produzir visão ordenada pelo SAT decrescente, sem substituir o conjunto original; a seleção
+inicial de 20 títulos por eixo é uma decisão posterior, documentada com elegibilidade, acesso ao
+texto completo e resolução explícita de empates.
+• Sem extrapolação: não converter SAT em índice de qualidade científica, avaliação de eficácia ou prova de
+atendimento aos objetivos do TCC; a análise integral e a síntese crítica permanecem etapas distintas.
+
+## 7. Justificativa metodológica e condições de reprodução
+As seis dimensões foram preservadas dos prompts originais para manter comparabilidade entre os eixos.
+Contexto (10) e objetivo (15) delimitam a correspondência com a pergunta de revisão; metodologia (5)
+identifica a abordagem relatada, sem substituir leitura crítica; dados (20) e resultados (20) favorecem
+resumos que explicitam o que foi estudado e encontrado; contribuições (30) priorizam a relação rastreável
+com requisitos, implementação, avaliação técnica e usabilidade do AMPARO. A ênfase em contribuição é
+escolha de projeto para priorizar leitura, não propriedade validada da literatura. Um resumo pouco
+informativo pode obter nota menor independentemente da qualidade do trabalho completo.
+O uso de uma LLM para esta triagem requer arquivar, junto aos resultados, o prompt integral e sua versão,
+data, conjunto de entrada, ordem dos registros e configuração do modelo quando disponível. Uma revisão
+deste prompt não altera retroativamente as análises já realizadas; se o novo texto for empregado para
+produzir os números finais, os registros do eixo deverão ser reavaliados de forma consistente. A verificação
+de notas por revisão humana, sempre que possível, melhora a auditabilidade sem significar validação
+estatística automática.
+Relação com o PRISMA. O SAT constitui apoio à priorização temática, não substitui a triagem segundo
+critérios de inclusão/exclusão, nem a reconciliação de registros e duplicatas, nem o levantamento de textos
+completos. A figura PRISMA precisa refletir contagens reais de cada etapa, não números assumidos pelo
+prompt.
+Documentação de origem
+Instrumento consolidado a partir de: (i) TCC II — versão com ajustes da banca, especialmente as seções 1.1 (objetivos), 2.1.1
+(questões da revisão), 2.1.5 (triagem e SAT) e 2.1.6 (extração e síntese); e (ii) os três prompts SAT encaminhados
+para padronização. Não foram incorporados estudos científicos ou dados empíricos não fornecidos.
+Nota de versão: revisão documental de 17/12/2026, posterior à aplicação do SAT (14 a 23/09/2026, GPT-5, ChatGPT web). Não foi utilizada para gerar os resultados publicados. Para
+descrever fielmente a revisão já executada, conservar também os prompts originais e registrar qual versão foi
+efetivamente usada.

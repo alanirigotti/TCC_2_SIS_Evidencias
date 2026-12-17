@@ -1,8 +1,8 @@
-# Revisão bibliográfica
+# AMPARO — Evidências do TCC
 
 Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de Curso:
 
-> **AGENTES INTELIGENTES PARA MITIGAÇÃO DE PHISHING EM POPULAÇÃO IDOSA:** MVP de arquitetura de inclusão e segurança digital diante de desafios demográficos, econômicos e tecnológicos
+ > **AMPARO: Agente reativo de mediação calibrada da decisão contra quishing para pessoas idosas**
 
 | | |
 |---|---|
@@ -22,13 +22,14 @@ Evidências e auditoria da revisão bibliográfica do Trabalho de Conclusão de 
 | `Revisão Bibliográfica/Código R Dados Brutos/` | Scripts R de consolidação (`código/`), entradas compactadas (`dados brutos/`) e bases consolidadas (`saída/`) |
 | `Revisão Bibliográfica/SAT/` | Prompts, planilhas de classificação por eixo e bases com países usadas no R |
 | `Revisão Bibliográfica/Fichamento/` | Tabelas comparativas dos estudos |
-| `Revisão Bibliográfica/Prisma Flow Diagram/` | Fluxogramas PRISMA 2020 por eixo (DOCX e PDF) e rascunhos do fluxo consolidado |
+| `Revisão Bibliográfica/Prisma Flow Diagram/` | Fluxogramas PRISMA 2020 por eixo (DOCX e PDF) e versões do fluxo consolidado |
+| `mirofish/` | Simulação exploratória, protocolos, código e resultados; não substitui avaliação com participantes |
 
 Os PDFs dos artigos analisados não são distribuídos.
 
 ## Método da revisão
 
-**Eixos e bases.** A revisão foi organizada em três eixos: detecção de *phishing* em QR Codes; Inteligência Artificial e agentes aplicados ao *phishing*; e *phishing* e vulnerabilidade da população idosa. As buscas usaram IEEE Xplore, Web of Science e ScienceDirect, com artigos em inglês publicados entre 2022 e 2026 (aba `Filtros` da planilha de acompanhamento).
+**Eixos e bases.** A revisão foi organizada em três eixos: detecção de *phishing* em QR Codes; Inteligência Artificial e agentes aplicados ao *phishing*; e *phishing* e vulnerabilidade da população idosa. As buscas usaram IEEE Xplore, Web of Science e ScienceDirect, com recorte de 2022 a 2026; os filtros efetivamente aplicados variaram entre eixos e bases (ver planilha de acompanhamento e seção 2.1.7 do TCC).
 
 **Consolidação.** Os scripts R unificam as exportações de cada eixo e removem duplicados com `mergeDbSources(..., remove.duplicated = TRUE)` (pacote *bibliometrix*).
 
@@ -36,7 +37,7 @@ Os PDFs dos artigos analisados não são distribuídos.
 
 `SAT = (10·Contexto + 15·Objetivo + 5·Metodologia + 20·Dados + 20·Resultados + 30·Contribuições) / 100`
 
-O SAT mede aderência temática do resumo; ele não avalia qualidade metodológica. A classificação foi feita com apoio de modelo de linguagem, em procedimento *one-shot*. Os 20 títulos de maior pontuação em cada eixo foram priorizados para leitura integral.
+O SAT mede aderência temática do resumo; ele não avalia qualidade metodológica. A classificação foi feita com um prompt por eixo e uma planilha-modelo que exemplificava apenas o formato de saída, sem pontuações dos eixos desta revisão (*one-shot*, nesse sentido restrito). Resumos ausentes receberam zero. Empates foram resolvidos pela ordem da planilha classificada, sem critério substantivo adicional. Os 20 títulos de maior pontuação em cada eixo foram priorizados para leitura integral.
 
 **Corpus da síntese**
 
@@ -44,8 +45,10 @@ O SAT mede aderência temática do resumo; ele não avalia qualidade metodológi
 |---|---|---:|
 | QR Codes | 20 títulos SAT − 3 repetidos entre bases − 2 não obtidos + 3 substituições (posições 21 a 23) | 18 |
 | Inteligência Artificial | 20 títulos SAT − 3 sem texto válido | 17 |
-| População idosa | 11 títulos SAT de aderência alta ou moderada com texto completo + 17 estudos do acervo da revisão integrativa do TCC I | 28 |
-| **Total** | | **63** |
+| População idosa | 11 dos 12 títulos de aderência alta ou moderada, com texto completo disponível; oito títulos de baixa aderência não incorporados | 11 |
+| **Total** | | **46** |
+
+As 17 referências complementares sobre envelhecimento, tecnologias assistivas, agentes e educação em segurança digital não integram o corpus de 46 estudos.
 
 | Etapa | QR | IA | Idosos | Total |
 |---|---:|---:|---:|---:|
@@ -53,11 +56,25 @@ O SAT mede aderência temática do resumo; ele não avalia qualidade metodológi
 | Registros classificados pelo SAT | 88 | 1.046 | 362 | 1.496 |
 | Títulos priorizados | 20 | 20 | 20 | 60 |
 
+## Classificação SAT
+
+| Eixo | Registros | Alta | Moderada | Baixa | Não aderente |
+|---|---:|---:|---:|---:|---:|
+| QR Codes | 88 | 16 | 2 | 28 | 42 |
+| IA e phishing | 1.046 | 118 | 51 | 47 | 830 |
+| Idosos e phishing | 362 | 11 | 1 | 49 | 301 |
+
+Faixas: alta (0,80 a 1,00), moderada (0,60 a 0,79), baixa (0,40 a 0,59), não aderente (0,00 a 0,39), conforme a apresentação do TCC. Os valores completos devem ser mantidos para ordenação.
+
+Os PDFs preexistentes dos prompts e as planilhas de resultados são preservados. As versões Markdown alinhadas à monografia, datadas de 17/12/2026, são documentação posterior à execução e não substituem os instrumentos históricos.
+
+Plataforma SAT: https://github.com/alanirigotti/sat-platform.
+
 ## Como reproduzir a consolidação
 
 Requisitos: R 4.6 ou superior e os pacotes `bibliometrix`, `writexl` e `readxl`. As versões usadas estão em `saída/*/Versoes_R*.txt`.
 
-Os scripts vigentes ficam em `03. Revisão Bibliográfica/Código R Dados Brutos/código/`:
+Os scripts vigentes ficam em `Revisão Bibliográfica/Código R Dados Brutos/código/`:
 
 | Eixo | Script |
 |---|---|
@@ -78,7 +95,7 @@ A saída é a base consolidada (`Database*.xlsx` e `.rds`), com uma aba que regi
 
 ## Uso de inteligência artificial
 
-A classificação SAT e a criação e apoio a textos foram feitos com apoio de Inteligência Generativa da OpenAI (Gpt-5), com revisão da autora, conforme o Apêndice D do TCC. 
+A aplicação do SAT utilizou o GPT-5 da OpenAI, na interface web do ChatGPT, entre 14 e 23 de setembro de 2026, conforme o Apêndice D. As pontuações não foram conferidas por avaliação humana nem submetidas a medida de concordância. A leitura e a revisão das sínteses foram realizadas pela autora com apoio de ferramentas de IA generativa. 
 
 ## Dados de terceiros
 
